@@ -1,0 +1,1471 @@
+employee_id,age,gender,marital_status,education,education_field,department,job_role,job_level,monthly_income,overtime,business_travel,distance_from_home,years_at_company,years_in_current_role,years_since_last_promotion,years_with_current_manager,total_working_years,num_companies_worked,training_times_last_year,percent_salary_hike,stock_option_level,job_satisfaction,environment_satisfaction,relationship_satisfaction,work_life_balance,job_involvement,performance_rating,attrition
+1,41,Female,Single,Associate's Degree,Life Sciences,Sales,Sales Executive,2,5993,Yes,Rarely,1,6,4,0,5,8,8,0,11,0,4,2,1,1,3,3,Yes
+2,49,Male,Married,High School,Life Sciences,R&D,Data Scientist,2,5130,No,Frequently,8,10,7,1,7,10,1,3,23,1,2,3,4,3,2,4,No
+4,37,Male,Single,Associate's Degree,Other,R&D,Team Lead,1,2090,Yes,Rarely,2,0,0,0,0,7,6,3,15,0,3,4,2,3,2,3,Yes
+5,33,Female,Married,Master's Degree,Life Sciences,R&D,Data Scientist,1,2909,Yes,Frequently,3,8,7,3,0,8,1,3,11,0,3,4,3,3,3,3,No
+7,27,Male,Married,High School,Medical,R&D,Team Lead,1,3468,No,Rarely,2,2,2,2,2,6,9,3,12,1,2,1,4,3,3,3,No
+8,32,Male,Single,Associate's Degree,Life Sciences,R&D,Team Lead,1,3068,No,Frequently,2,7,7,3,6,8,0,2,13,0,2,4,3,2,3,3,No
+10,59,Female,Married,Bachelor's Degree,Medical,R&D,Team Lead,1,2670,Yes,Rarely,3,1,0,0,0,12,4,3,20,3,4,3,1,2,4,4,No
+11,30,Male,Divorced,High School,Life Sciences,R&D,Team Lead,1,2693,No,Rarely,24,1,0,0,0,1,1,2,22,1,2,4,2,3,3,4,No
+12,38,Male,Single,Bachelor's Degree,Life Sciences,R&D,Manufacturing Director,3,9526,No,Frequently,23,9,7,1,8,10,0,2,21,0,2,4,2,3,2,4,No
+13,36,Male,Married,Bachelor's Degree,Medical,R&D,Operations Analyst,2,5237,No,Rarely,27,7,7,7,7,17,6,3,13,2,3,3,2,2,3,3,No
+14,35,Male,Married,Bachelor's Degree,Medical,R&D,Team Lead,1,2426,No,Rarely,16,5,4,0,3,6,0,5,13,1,2,1,3,3,4,3,No
+15,29,Female,Single,Associate's Degree,Life Sciences,R&D,Team Lead,2,4193,Yes,Rarely,15,9,5,0,8,10,0,3,12,0,2,4,4,3,2,3,No
+16,31,Male,Divorced,High School,Life Sciences,R&D,Data Scientist,1,2911,No,Rarely,26,5,2,4,3,5,1,1,17,1,2,1,4,2,3,3,No
+18,34,Male,Divorced,Associate's Degree,Medical,R&D,Team Lead,1,2661,No,Rarely,19,2,2,1,2,3,0,2,11,1,4,2,3,3,3,3,No
+19,28,Male,Single,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,2028,Yes,Rarely,24,4,2,0,3,6,5,4,14,0,2,3,2,3,2,3,Yes
+20,29,Female,Divorced,Master's Degree,Life Sciences,R&D,Manufacturing Director,3,9980,No,Rarely,21,10,9,8,8,10,1,1,11,1,2,2,3,3,4,3,No
+21,32,Male,Divorced,Associate's Degree,Life Sciences,R&D,Data Scientist,1,3298,Yes,Rarely,5,6,2,0,5,7,0,5,12,2,2,1,4,2,4,3,No
+22,22,Male,Divorced,Associate's Degree,Medical,R&D,Team Lead,1,2935,Yes,None,16,1,0,0,0,1,1,2,13,2,4,4,2,2,4,3,No
+23,53,Female,Married,Master's Degree,Life Sciences,Sales,Store Manager,4,15427,No,Rarely,2,25,8,3,7,31,2,3,16,0,2,1,3,3,2,3,No
+24,38,Male,Single,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,3944,Yes,Rarely,2,3,2,1,2,6,5,3,11,0,2,4,3,3,3,3,No
+26,24,Female,Divorced,Associate's Degree,Other,R&D,Manufacturing Director,2,4011,No,None,11,4,2,1,3,5,0,5,18,1,3,1,4,2,4,3,No
+27,36,Male,Single,Master's Degree,Life Sciences,Sales,Sales Representative,1,3407,No,Rarely,9,5,3,0,3,10,7,4,23,0,2,3,2,3,2,4,Yes
+28,34,Female,Single,Master's Degree,Life Sciences,R&D,Customer Service Specialist,3,11994,No,Rarely,7,12,6,2,11,13,0,4,11,0,2,1,3,3,3,3,No
+30,21,Male,Single,Associate's Degree,Life Sciences,R&D,Data Scientist,1,1232,No,Rarely,15,0,0,0,0,0,1,6,14,0,2,3,4,3,3,3,No
+31,34,Male,Single,High School,Medical,R&D,Data Scientist,1,2960,No,Rarely,6,4,2,1,3,8,2,2,11,0,4,2,3,3,3,3,Yes
+32,53,Female,Divorced,Bachelor's Degree,Other,R&D,Store Manager,5,19094,No,Rarely,5,14,13,4,8,26,4,3,11,1,3,3,4,2,3,3,No
+33,32,Female,Single,High School,Life Sciences,R&D,Data Scientist,1,3919,Yes,Frequently,16,10,2,6,7,10,1,5,22,0,2,2,2,3,1,4,Yes
+35,42,Male,Married,Master's Degree,Marketing,Sales,Sales Executive,2,6825,No,Rarely,8,9,7,4,2,10,0,2,11,1,3,3,4,3,3,3,No
+36,44,Female,Married,Master's Degree,Medical,R&D,Operations Analyst,3,10248,No,Rarely,7,22,6,5,17,24,3,4,14,1,4,1,4,3,2,3,No
+38,46,Female,Single,Master's Degree,Marketing,Sales,Store Manager,5,18947,No,Rarely,2,2,2,2,1,22,3,2,12,0,4,2,4,2,3,3,No
+39,33,Male,Single,Bachelor's Degree,Medical,R&D,Team Lead,1,2496,No,Rarely,2,1,1,0,0,7,4,3,11,0,4,3,4,3,3,3,No
+40,44,Male,Married,Master's Degree,Other,R&D,Operations Analyst,2,6465,Yes,Rarely,10,4,2,1,3,9,2,5,13,0,4,4,4,4,3,3,No
+41,30,Male,Single,Associate's Degree,Medical,R&D,Team Lead,1,2206,No,Rarely,9,10,0,1,8,10,1,5,13,0,3,4,1,3,2,3,No
+42,39,Male,Married,Bachelor's Degree,Technical Degree,Sales,Sales Representative,2,2086,No,Rarely,5,1,0,0,0,19,3,6,14,1,4,4,3,4,3,3,Yes
+45,24,Male,Married,Bachelor's Degree,Medical,R&D,Data Scientist,1,2293,Yes,Rarely,1,2,0,2,0,6,2,2,16,1,4,2,1,2,3,3,Yes
+46,43,Female,Divorced,Associate's Degree,Medical,R&D,Data Scientist,1,2645,No,Rarely,2,5,3,1,4,6,1,3,12,2,3,4,4,2,4,3,No
+47,50,Male,Married,Associate's Degree,Marketing,Sales,Sales Representative,1,2683,Yes,Rarely,3,3,2,0,2,3,1,2,14,0,3,1,3,3,2,3,Yes
+49,35,Female,Married,Bachelor's Degree,Marketing,Sales,Sales Representative,1,2014,No,Rarely,2,2,2,2,2,2,1,3,13,0,4,4,1,3,3,3,No
+51,36,Female,Married,Master's Degree,Life Sciences,R&D,Data Scientist,1,3419,Yes,Rarely,5,1,1,0,0,6,9,3,14,1,2,2,4,4,2,3,No
+52,33,Female,Married,Bachelor's Degree,Life Sciences,Sales,Sales Executive,2,5376,No,Frequently,1,5,3,1,3,10,2,3,19,2,2,3,1,3,4,3,No
+53,35,Male,Divorced,Associate's Degree,Other,R&D,Team Lead,1,1951,No,Rarely,4,1,0,0,0,1,1,3,12,1,4,3,3,3,3,3,No
+54,27,Female,Divorced,Master's Degree,Life Sciences,R&D,Team Lead,1,2341,No,Rarely,2,1,0,0,0,1,1,6,13,1,2,4,4,3,3,3,No
+55,26,Male,Single,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,2293,No,Rarely,25,1,0,0,1,1,1,2,12,0,2,1,3,2,1,3,Yes
+56,27,Male,Single,Bachelor's Degree,Life Sciences,Sales,Sales Executive,3,8726,No,Frequently,8,9,8,1,7,9,1,0,15,0,2,4,4,3,3,3,No
+57,30,Female,Single,Associate's Degree,Medical,R&D,Team Lead,2,4011,No,Frequently,1,12,8,3,7,12,1,2,23,0,4,3,4,3,3,4,No
+58,41,Female,Married,Bachelor's Degree,Technical Degree,R&D,Customer Service Specialist,5,19545,No,Rarely,12,22,15,15,8,23,1,0,12,0,3,2,4,3,3,3,Yes
+60,34,Male,Single,Master's Degree,Marketing,Sales,Sales Executive,2,4568,No,None,23,9,5,8,7,10,0,2,20,0,3,2,3,3,3,4,No
+61,37,Male,Married,Associate's Degree,Life Sciences,R&D,Data Scientist,1,3022,No,Rarely,19,1,0,0,0,8,4,1,21,0,2,2,1,3,3,4,No
+62,46,Male,Single,Master's Degree,Marketing,Sales,Sales Executive,2,5772,Yes,Frequently,5,9,6,0,8,14,4,4,21,0,4,1,3,3,3,4,No
+63,35,Male,Married,High School,Life Sciences,R&D,Team Lead,1,2269,No,Rarely,8,1,0,0,1,1,1,2,19,0,2,4,4,3,4,3,No
+64,48,Male,Single,Associate's Degree,Life Sciences,R&D,Team Lead,3,5381,Yes,Rarely,1,1,0,0,0,23,9,2,13,0,2,1,4,3,2,3,Yes
+65,28,Male,Single,Master's Degree,Technical Degree,R&D,Team Lead,1,3441,Yes,Rarely,5,2,2,2,2,2,1,3,13,0,3,3,3,2,3,3,Yes
+68,44,Female,Divorced,Doctoral Degree,Marketing,Sales,Sales Executive,2,5454,Yes,Rarely,1,4,3,1,3,9,5,2,21,1,4,2,3,2,3,4,No
+70,35,Male,Married,Associate's Degree,Medical,R&D,Operations Analyst,3,9884,Yes,None,11,4,0,2,3,10,2,3,13,1,4,3,3,3,2,3,No
+72,26,Female,Married,Bachelor's Degree,Marketing,Sales,Sales Executive,2,4157,Yes,Rarely,23,2,2,0,0,5,7,2,19,1,4,3,3,2,2,3,No
+73,33,Female,Single,Associate's Degree,Life Sciences,R&D,Customer Service Specialist,3,13458,Yes,Frequently,1,15,14,8,12,15,1,1,12,0,2,1,3,3,3,3,No
+74,35,Male,Married,Doctoral Degree,Life Sciences,Sales,Sales Executive,3,9069,No,Frequently,18,9,8,1,8,9,1,3,22,1,2,2,4,2,3,4,No
+75,35,Female,Married,Master's Degree,Medical,R&D,Team Lead,1,4014,Yes,Rarely,23,2,2,2,2,4,3,3,15,1,4,3,3,3,3,3,No
+76,31,Male,Divorced,Master's Degree,Life Sciences,R&D,Team Lead,2,5915,No,Rarely,7,7,7,1,7,10,3,3,22,1,2,4,4,2,3,4,No
+77,37,Male,Divorced,Master's Degree,Life Sciences,R&D,Manufacturing Director,2,5993,No,Rarely,1,7,5,0,7,7,1,2,18,1,2,1,3,4,2,3,No
+78,32,Male,Married,Bachelor's Degree,Medical,R&D,Manufacturing Director,2,6162,Yes,Rarely,1,9,8,7,8,9,1,3,22,1,4,1,2,3,3,4,No
+79,38,Female,Single,Doctoral Degree,Life Sciences,R&D,Team Lead,2,2406,No,Frequently,29,10,3,9,9,10,1,2,11,0,2,4,4,3,3,3,No
+80,50,Female,Divorced,Associate's Degree,Medical,R&D,Customer Service Specialist,5,18740,Yes,Rarely,7,27,3,13,8,29,5,2,12,1,3,2,4,2,2,3,No
+81,59,Female,Single,Bachelor's Degree,Life Sciences,Sales,Sales Executive,3,7637,No,Rarely,25,21,16,7,9,28,7,3,11,0,2,1,4,2,3,3,No
+83,36,Female,Divorced,Bachelor's Degree,Technical Degree,R&D,Operations Analyst,3,10096,No,Rarely,8,17,14,12,8,17,1,2,13,3,3,3,2,3,3,3,No
+84,55,Female,Divorced,Bachelor's Degree,Medical,R&D,Store Manager,4,14756,Yes,Rarely,8,5,0,0,2,21,2,2,14,3,3,4,3,3,3,3,No
+85,36,Male,Single,Bachelor's Degree,Life Sciences,R&D,Manufacturing Director,2,6499,No,Frequently,11,6,5,0,3,6,1,3,13,0,2,2,3,3,2,3,No
+86,45,Male,Divorced,Bachelor's Degree,Life Sciences,R&D,Data Scientist,3,9724,No,Rarely,7,1,0,0,0,25,2,2,17,1,2,2,3,3,3,3,No
+88,35,Male,Married,Bachelor's Degree,Medical,R&D,Data Scientist,1,2194,No,Frequently,1,3,2,1,2,5,4,2,13,1,4,2,4,2,3,3,No
+90,36,Male,Married,Bachelor's Degree,Medical,R&D,Data Scientist,1,3388,Yes,Rarely,9,1,0,0,0,2,0,0,17,1,3,4,1,2,2,3,Yes
+91,59,Female,Single,High School,Life Sciences,Sales,Sales Executive,2,5473,No,Frequently,1,4,3,1,3,20,7,2,11,0,2,1,4,2,2,3,No
+94,29,Male,Married,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2703,No,Rarely,2,5,4,0,4,6,0,3,23,1,2,3,4,3,3,4,No
+95,31,Male,Single,Master's Degree,Medical,R&D,Data Scientist,1,2501,No,Rarely,1,1,1,1,0,1,1,4,17,0,3,3,2,3,3,3,No
+96,32,Male,Married,Bachelor's Degree,Life Sciences,R&D,Data Scientist,2,6220,No,Rarely,1,10,4,0,9,10,1,3,17,2,2,2,2,3,3,3,No
+97,36,Female,Married,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,3038,No,Rarely,6,1,0,0,0,5,3,3,12,0,2,2,2,3,4,3,No
+98,31,Female,Single,Master's Degree,Life Sciences,R&D,Manufacturing Director,2,4424,No,Rarely,8,11,7,1,8,11,1,2,23,0,2,3,4,3,3,4,No
+100,35,Male,Single,Master's Degree,Marketing,Sales,Sales Executive,2,4312,No,Rarely,1,15,13,2,8,16,0,2,14,0,4,3,2,3,2,3,No
+101,45,Male,Married,Master's Degree,Other,R&D,Customer Service Specialist,3,13245,Yes,Rarely,6,0,0,0,0,17,4,3,14,0,4,4,2,4,3,3,No
+102,37,Male,Single,Master's Degree,Medical,R&D,Customer Service Specialist,3,13664,No,Rarely,7,5,2,0,2,16,4,3,13,0,3,1,1,4,3,3,No
+103,46,Male,Divorced,Associate's Degree,Medical,HR,Human Resources,2,5021,Yes,Rarely,5,4,2,0,2,16,8,2,22,1,3,2,4,3,3,4,No
+104,30,Male,Married,High School,Life Sciences,R&D,Team Lead,2,5126,Yes,Rarely,1,10,8,3,0,10,1,1,12,2,2,4,3,2,2,3,No
+105,35,Male,Single,Bachelor's Degree,Medical,R&D,Data Scientist,1,2859,No,Rarely,1,6,4,0,4,6,1,3,18,0,3,2,1,3,2,3,No
+106,55,Male,Married,Associate's Degree,Life Sciences,Sales,Sales Executive,3,10239,No,Rarely,1,1,0,1,0,24,3,4,14,1,2,1,4,3,3,3,No
+107,38,Female,Divorced,Bachelor's Degree,Medical,R&D,Data Scientist,2,5329,Yes,None,6,13,11,1,9,17,7,3,12,3,4,2,4,3,1,3,No
+110,34,Male,Married,Associate's Degree,Medical,R&D,Manufacturing Director,2,4325,No,Rarely,1,5,2,1,3,5,1,2,15,0,3,1,3,3,3,3,No
+112,56,Male,Single,Bachelor's Degree,Life Sciences,R&D,Manufacturing Director,3,7260,No,Rarely,7,6,4,0,2,37,4,3,11,0,2,4,1,2,1,3,No
+113,23,Male,Divorced,High School,Technical Degree,Sales,Sales Representative,1,2322,No,Rarely,2,0,0,0,0,3,3,3,13,1,4,3,3,3,3,3,No
+116,51,Male,Married,Master's Degree,Life Sciences,R&D,Team Lead,1,2075,No,Rarely,9,4,2,0,3,10,3,4,23,2,2,4,2,3,3,4,No
+117,30,Male,Married,Bachelor's Degree,Life Sciences,R&D,Operations Analyst,2,4152,No,Rarely,2,11,10,10,8,11,1,3,19,3,2,3,1,3,2,3,No
+118,46,Male,Single,Associate's Degree,Medical,Sales,Sales Executive,3,9619,No,Rarely,9,9,8,4,7,9,1,3,16,0,4,3,4,3,2,3,Yes
+119,40,Male,Married,Master's Degree,Life Sciences,R&D,Operations Analyst,4,13503,No,Frequently,1,22,3,11,11,22,1,3,22,1,2,3,4,2,2,4,No
+120,51,Male,Single,Master's Degree,Marketing,Sales,Sales Executive,2,5441,Yes,Rarely,21,10,7,1,0,11,0,2,22,0,4,3,4,1,3,4,No
+121,30,Female,Divorced,Associate's Degree,Medical,Sales,Sales Executive,2,5209,Yes,Rarely,4,11,8,2,7,11,1,4,12,3,3,3,2,2,2,3,No
+124,46,Male,Married,Bachelor's Degree,Medical,R&D,Operations Analyst,3,10673,Yes,Frequently,1,10,9,9,5,21,2,5,13,1,4,3,3,2,2,3,No
+125,32,Male,Single,Master's Degree,Medical,Sales,Sales Executive,2,5010,No,Rarely,6,11,8,5,7,12,1,0,16,0,3,2,1,3,3,3,No
+126,54,Female,Married,Master's Degree,Technical Degree,R&D,Customer Service Specialist,3,13549,No,Rarely,2,4,3,0,3,16,9,5,12,1,3,1,1,1,3,3,No
+128,24,Female,Married,Associate's Degree,Other,Sales,Sales Executive,2,4999,No,Rarely,3,3,2,0,2,4,0,2,21,1,3,1,1,2,3,4,No
+129,28,Male,Married,Bachelor's Degree,Medical,Sales,Sales Executive,2,4221,No,None,4,5,4,0,4,5,1,3,15,0,3,2,2,4,3,3,No
+131,58,Male,Single,Master's Degree,Medical,Sales,Sales Executive,4,13872,No,Rarely,10,37,10,1,8,38,0,1,13,0,3,4,3,2,3,3,No
+132,44,Male,Married,Bachelor's Degree,Medical,R&D,Team Lead,2,2042,No,None,23,3,2,1,2,17,4,3,12,1,3,2,3,4,3,3,No
+133,37,Male,Divorced,Master's Degree,Human Resources,HR,Human Resources,1,2073,Yes,Rarely,6,3,2,0,2,7,4,3,22,0,4,3,4,3,3,4,Yes
+134,32,Male,Single,High School,Life Sciences,R&D,Data Scientist,1,2956,No,Rarely,1,1,0,0,0,1,1,2,13,0,2,4,4,3,3,3,No
+137,20,Female,Single,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,2926,Yes,Frequently,6,1,0,1,0,1,1,5,18,0,2,4,2,3,2,3,Yes
+138,34,Female,Single,Master's Degree,Other,R&D,Data Scientist,2,4809,No,Rarely,6,16,13,2,10,16,1,3,14,0,3,1,3,3,3,3,No
+139,37,Male,Divorced,Associate's Degree,Life Sciences,R&D,Operations Analyst,2,5163,No,None,2,1,0,0,0,17,5,2,14,1,2,3,4,4,2,3,No
+140,59,Female,Married,Master's Degree,Human Resources,HR,Store Manager,5,18844,No,None,2,3,2,2,2,30,9,3,21,1,4,3,4,3,2,4,No
+141,50,Female,Married,Bachelor's Degree,Life Sciences,R&D,Customer Service Specialist,5,18172,Yes,Frequently,1,8,3,0,7,28,3,1,19,0,2,1,1,2,3,3,No
+142,25,Male,Single,Bachelor's Degree,Marketing,Sales,Sales Executive,2,5744,Yes,Rarely,5,6,4,0,3,6,1,1,11,0,3,3,4,3,2,3,Yes
+143,25,Male,Married,High School,Medical,R&D,Data Scientist,1,2889,No,Rarely,7,2,2,2,1,2,1,2,11,2,4,4,3,3,2,3,No
+144,22,Female,Single,Bachelor's Degree,Medical,R&D,Team Lead,1,2871,No,Rarely,15,0,0,0,0,1,1,5,15,0,4,2,3,3,3,3,No
+145,51,Female,Single,Master's Degree,Medical,R&D,Operations Analyst,3,7484,No,Frequently,1,13,12,12,8,23,3,1,20,0,4,1,3,2,2,4,No
+147,34,Male,Single,Bachelor's Degree,Life Sciences,R&D,Team Lead,2,6074,Yes,Frequently,7,9,7,0,6,9,1,3,24,0,2,1,4,3,1,4,Yes
+148,54,Female,Single,Bachelor's Degree,Human Resources,HR,Store Manager,4,17328,Yes,None,26,5,3,4,4,23,2,3,12,0,4,4,3,3,4,3,No
+150,24,Male,Married,High School,Life Sciences,R&D,Team Lead,1,2774,No,Rarely,18,5,3,1,2,6,0,2,12,1,2,2,3,3,3,3,No
+151,34,Female,Divorced,Master's Degree,Life Sciences,R&D,Data Scientist,2,4505,No,Rarely,6,1,0,0,0,12,6,3,15,1,2,3,3,3,2,3,No
+152,37,Male,Single,Bachelor's Degree,Life Sciences,Sales,Sales Executive,3,7428,No,Rarely,3,5,3,1,3,12,2,3,12,0,2,3,1,3,3,3,No
+153,34,Female,Single,Bachelor's Degree,Medical,R&D,Store Manager,3,11631,No,Rarely,5,11,10,5,8,14,2,6,12,0,4,3,4,3,2,3,No
+154,36,Female,Married,Associate's Degree,Technical Degree,Sales,Sales Executive,3,9738,No,Frequently,11,9,7,2,8,10,0,6,14,1,4,2,3,3,3,3,No
+155,36,Female,Divorced,Associate's Degree,Life Sciences,R&D,Team Lead,1,2835,No,Rarely,3,1,0,0,0,7,5,2,22,1,2,1,1,3,3,4,No
+158,43,Male,Married,Associate's Degree,Life Sciences,Sales,Store Manager,4,16959,Yes,Frequently,26,25,12,4,12,25,1,3,12,2,2,3,4,4,3,3,No
+159,30,Male,Divorced,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2613,No,Frequently,23,10,7,0,9,10,1,2,25,3,2,1,3,2,1,4,No
+160,33,Male,Married,Associate's Degree,Marketing,Sales,Sales Executive,2,6146,No,None,22,7,7,0,7,8,0,2,13,1,3,3,1,4,3,3,No
+161,56,Female,Married,Master's Degree,Life Sciences,R&D,Data Scientist,1,4963,Yes,Rarely,14,5,4,4,3,7,9,2,18,3,2,2,1,3,3,3,Yes
+162,51,Male,Single,Bachelor's Degree,Life Sciences,R&D,Customer Service Specialist,5,19537,No,Rarely,6,20,18,15,15,23,7,5,13,0,2,1,3,3,3,3,No
+163,31,Male,Married,Master's Degree,Life Sciences,Sales,Sales Executive,2,6172,Yes,Rarely,6,7,7,7,7,12,4,3,18,0,2,2,2,2,1,3,Yes
+164,26,Female,Married,Bachelor's Degree,Other,R&D,Data Scientist,1,2368,No,Rarely,6,5,4,4,3,5,1,3,19,0,3,3,3,2,2,3,No
+165,58,Female,Married,Master's Degree,Medical,R&D,Operations Analyst,3,10312,No,Rarely,23,40,10,15,6,40,1,3,12,1,4,4,4,2,3,3,Yes
+167,19,Male,Single,High School,Marketing,Sales,Sales Representative,1,1675,Yes,Rarely,22,0,0,0,0,0,1,2,19,0,3,4,4,2,3,3,Yes
+169,22,Male,Married,High School,Technical Degree,R&D,Team Lead,1,2523,No,Rarely,2,2,1,2,1,3,0,2,14,1,4,3,3,3,3,3,No
+170,49,Female,Married,Master's Degree,Medical,R&D,Manufacturing Director,2,6567,No,Rarely,20,15,11,5,11,16,1,2,14,0,1,3,3,2,3,3,No
+171,43,Female,Single,Bachelor's Degree,Medical,R&D,Data Scientist,1,4739,No,Frequently,28,3,2,1,2,18,4,2,12,0,3,2,4,3,4,3,No
+174,50,Female,Single,Bachelor's Degree,Marketing,Sales,Sales Executive,3,9208,No,Frequently,12,2,2,2,1,16,4,3,11,0,4,3,4,3,3,3,No
+175,31,Female,Married,Bachelor's Degree,Life Sciences,Sales,Sales Executive,2,4559,Yes,Rarely,20,2,2,2,2,4,3,2,11,1,2,2,3,3,1,3,Yes
+176,41,Male,Divorced,High School,Life Sciences,Sales,Sales Executive,3,8189,Yes,Rarely,9,9,7,0,7,12,3,2,13,1,2,3,3,3,3,3,No
+177,26,Female,Married,High School,Life Sciences,HR,Human Resources,1,2942,No,Rarely,25,8,7,5,7,8,1,3,23,1,2,3,4,3,3,4,No
+178,36,Male,Divorced,Associate's Degree,Medical,R&D,Manufacturing Director,2,4941,No,Rarely,6,3,2,0,1,7,6,0,20,2,3,2,4,3,3,4,No
+179,51,Male,Single,Master's Degree,Life Sciences,R&D,Manufacturing Director,3,10650,No,Frequently,8,4,2,0,3,18,2,2,15,0,2,1,4,3,1,3,Yes
+182,39,Female,Married,Master's Degree,Life Sciences,Sales,Sales Executive,2,5902,No,Rarely,4,15,11,5,9,17,4,1,14,1,2,4,3,4,2,3,No
+183,25,Male,Married,Bachelor's Degree,Life Sciences,Sales,Sales Executive,2,8639,No,Rarely,28,2,2,2,2,6,2,3,18,0,2,1,4,3,2,3,No
+184,30,Male,Married,Bachelor's Degree,Human Resources,HR,Human Resources,2,6347,Yes,Rarely,9,11,9,4,7,12,0,2,19,0,4,3,4,1,3,3,No
+190,32,Female,Single,Bachelor's Degree,Medical,R&D,Team Lead,1,4200,No,Rarely,9,5,4,0,4,10,7,2,22,0,1,1,1,4,3,4,Yes
+192,45,Male,Single,Bachelor's Degree,Medical,R&D,Data Scientist,1,3452,No,Rarely,29,6,5,0,3,9,5,2,13,0,4,3,2,2,3,3,No
+193,38,Female,Single,Doctoral Degree,Technical Degree,R&D,Data Scientist,2,4317,Yes,Rarely,3,3,2,2,2,19,3,2,20,0,3,4,2,3,3,4,No
+194,30,Female,Single,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2632,No,Rarely,18,5,4,0,4,5,1,4,14,0,2,1,3,2,3,3,No
+195,32,Male,Divorced,Associate's Degree,Medical,Sales,Sales Executive,2,4668,No,Frequently,9,8,7,0,7,9,0,2,17,3,4,4,4,4,1,3,No
+197,30,Female,Divorced,Bachelor's Degree,Technical Degree,R&D,Data Scientist,1,3204,No,Rarely,5,3,2,2,2,8,5,3,14,1,4,4,4,3,3,3,No
+198,30,Male,Single,High School,Medical,R&D,Team Lead,1,2720,No,Rarely,2,5,3,1,2,6,0,3,13,0,4,2,4,3,2,3,No
+199,41,Male,Divorced,Bachelor's Degree,Life Sciences,R&D,Store Manager,4,17181,No,Frequently,10,7,6,7,7,21,4,2,13,1,2,4,2,2,2,3,No
+200,41,Male,Married,Master's Degree,Life Sciences,R&D,Team Lead,1,2238,No,Rarely,9,5,0,1,4,7,2,2,21,1,2,3,4,3,3,4,No
+201,19,Female,Single,High School,Medical,R&D,Team Lead,1,1483,No,Rarely,3,1,0,0,0,1,1,3,14,0,3,2,4,3,3,3,No
+202,40,Female,Divorced,Bachelor's Degree,Medical,R&D,Data Scientist,2,5605,No,Frequently,26,20,7,2,13,20,1,2,11,1,3,2,1,3,3,3,No
+204,35,Male,Married,Doctoral Degree,Marketing,Sales,Sales Executive,3,7295,No,Rarely,1,10,8,0,6,10,1,3,13,2,3,3,1,3,3,3,No
+205,53,Male,Married,Associate's Degree,Marketing,Sales,Sales Representative,2,2306,Yes,Rarely,6,7,7,4,5,13,2,3,20,1,3,2,4,1,3,4,No
+206,45,Male,Divorced,Bachelor's Degree,Life Sciences,R&D,Team Lead,2,2348,No,Rarely,9,17,9,0,15,20,8,2,18,1,2,2,3,1,3,3,No
+207,32,Female,Single,Bachelor's Degree,Marketing,Sales,Sales Executive,3,8998,No,Frequently,8,9,8,3,7,9,1,2,14,0,4,2,4,3,3,3,No
+208,29,Male,Married,High School,Technical Degree,R&D,Manufacturing Director,2,4319,No,None,1,10,7,0,9,10,1,1,13,1,4,4,1,3,3,3,No
+211,51,Male,Married,Master's Degree,Medical,R&D,Manufacturing Director,2,6132,No,Rarely,7,1,0,0,0,10,2,2,17,0,3,2,3,3,2,3,No
+214,58,Female,Married,Bachelor's Degree,Medical,R&D,Data Scientist,1,3346,Yes,Rarely,9,1,0,0,0,9,4,3,20,1,3,2,2,2,2,4,No
+215,40,Male,Married,Master's Degree,Marketing,Sales,Sales Executive,3,10855,No,Rarely,4,12,11,2,11,15,7,2,11,1,4,3,1,2,2,3,No
+216,34,Female,Married,Master's Degree,Marketing,Sales,Sales Representative,1,2231,No,Frequently,2,4,3,1,2,6,6,3,18,1,3,3,4,3,3,3,No
+217,22,Male,Married,High School,Medical,R&D,Data Scientist,1,2323,No,Rarely,19,2,2,2,2,2,1,6,24,2,4,3,1,3,3,4,No
+218,27,Male,Divorced,Bachelor's Degree,Medical,R&D,Data Scientist,1,2024,No,None,9,2,2,2,2,6,6,1,18,1,3,4,4,1,3,3,No
+221,28,Male,Married,Bachelor's Degree,Medical,R&D,Data Scientist,1,2713,No,Rarely,21,5,2,0,2,5,1,2,11,1,4,3,3,1,3,3,No
+223,57,Male,Divorced,Associate's Degree,Life Sciences,R&D,Operations Analyst,3,9439,Yes,Rarely,24,5,3,1,4,12,3,2,16,1,2,3,2,1,4,3,No
+224,27,Male,Divorced,Bachelor's Degree,Medical,R&D,Data Scientist,1,2566,Yes,None,3,1,1,0,1,1,1,2,15,1,3,3,4,2,2,3,No
+226,50,Female,Single,Bachelor's Degree,Life Sciences,R&D,Store Manager,5,19926,No,Rarely,11,5,4,4,4,21,3,5,15,0,2,3,2,3,3,3,No
+227,41,Male,Divorced,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2451,No,Rarely,14,9,8,1,8,13,4,2,12,1,2,1,1,3,3,3,No
+228,30,Female,Married,Bachelor's Degree,Life Sciences,Sales,Sales Executive,3,9419,No,Rarely,5,10,9,7,4,12,2,2,12,1,2,2,3,3,3,3,No
+230,38,Female,Single,Master's Degree,Life Sciences,Sales,Sales Executive,2,8686,No,Rarely,1,8,3,0,7,12,4,2,22,0,2,1,3,4,2,4,No
+231,32,Male,Single,Doctoral Degree,Life Sciences,R&D,Data Scientist,1,3038,No,Rarely,6,5,4,1,4,8,3,2,20,0,2,3,1,3,3,4,No
+233,27,Male,Married,Bachelor's Degree,Technical Degree,R&D,Data Scientist,1,3058,Yes,Rarely,17,5,2,1,1,6,0,3,16,1,4,3,4,2,3,3,No
+235,19,Female,Single,High School,Technical Degree,Sales,Sales Representative,1,2325,No,Frequently,1,0,0,0,0,1,0,5,21,0,4,3,1,4,1,4,Yes
+238,36,Male,Single,Associate's Degree,Medical,R&D,Team Lead,1,2088,No,Frequently,3,8,7,7,2,13,4,3,12,0,3,4,3,2,3,3,No
+239,30,Male,Divorced,Bachelor's Degree,Medical,R&D,Team Lead,2,3072,No,None,9,12,9,6,10,12,1,4,11,2,1,3,3,3,3,3,No
+240,45,Female,Divorced,Associate's Degree,Life Sciences,Sales,Sales Executive,2,5006,Yes,Rarely,4,5,4,0,3,9,4,3,11,1,2,3,1,4,3,3,No
+241,56,Female,Divorced,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,4257,Yes,Rarely,8,2,2,2,2,19,4,3,18,1,2,3,3,3,3,3,No
+242,33,Male,Single,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2500,No,Rarely,2,3,1,0,2,4,0,2,14,0,2,3,1,4,3,3,No
+243,19,Male,Single,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,1102,No,Rarely,2,1,0,1,0,1,1,3,22,0,2,2,3,2,2,4,Yes
+244,46,Female,Divorced,Associate's Degree,Marketing,Sales,Sales Executive,3,10453,No,Rarely,1,24,13,15,7,24,1,2,25,3,1,2,3,3,3,4,No
+245,38,Female,Single,Associate's Degree,Life Sciences,R&D,Team Lead,1,2288,No,Rarely,9,2,2,2,1,2,1,3,12,0,2,3,3,3,3,3,No
+246,31,Female,Married,High School,Medical,R&D,Data Scientist,1,3929,Yes,Rarely,12,4,2,0,2,7,8,0,23,1,4,3,3,3,3,4,No
+247,34,Female,Single,Associate's Degree,Medical,R&D,Data Scientist,1,2311,No,Rarely,27,3,2,1,2,9,2,3,15,0,3,4,4,3,3,3,No
+248,41,Female,Single,Associate's Degree,Marketing,Sales,Sales Representative,1,3140,Yes,Rarely,20,4,3,0,2,4,1,5,22,0,3,2,4,2,3,4,Yes
+249,50,Male,Married,Bachelor's Degree,Medical,R&D,Team Lead,1,3690,No,Rarely,1,3,2,0,2,5,2,2,15,1,3,3,4,2,2,3,No
+250,53,Female,Divorced,Associate's Degree,Medical,R&D,Manufacturing Director,2,4450,No,Rarely,13,4,2,1,3,5,1,3,11,2,3,4,3,3,4,3,No
+252,33,Female,Married,Bachelor's Degree,Medical,R&D,Data Scientist,1,2756,No,Rarely,14,8,7,1,6,8,1,5,13,1,3,4,4,3,3,3,No
+253,40,Female,Married,High School,Medical,R&D,Store Manager,5,19033,No,Rarely,4,20,8,9,9,21,1,2,14,1,3,4,2,3,3,3,No
+254,55,Male,Single,Master's Degree,Medical,R&D,Customer Service Specialist,5,18722,No,Rarely,14,24,15,2,15,36,8,3,11,0,3,3,4,3,4,3,No
+256,34,Male,Married,High School,Life Sciences,R&D,Manufacturing Director,2,9547,No,Frequently,2,10,9,1,9,10,1,2,17,0,2,4,3,2,2,3,No
+258,51,Female,Single,Bachelor's Degree,Medical,R&D,Operations Analyst,4,13734,No,Rarely,3,7,7,1,0,21,3,6,18,0,3,4,3,3,3,3,No
+259,52,Male,Married,Master's Degree,Life Sciences,R&D,Store Manager,5,19999,No,Rarely,1,33,18,11,9,34,0,5,14,1,2,3,1,3,2,3,No
+260,27,Female,Single,Bachelor's Degree,Medical,R&D,Data Scientist,1,2279,No,Rarely,9,7,7,0,3,7,1,2,16,0,3,4,4,2,3,3,No
+261,35,Male,Married,Associate's Degree,Life Sciences,R&D,Manufacturing Director,2,5916,Yes,Rarely,23,1,0,0,1,8,3,1,13,0,2,2,1,3,2,3,Yes
+262,43,Male,Divorced,Bachelor's Degree,Medical,R&D,Data Scientist,1,2089,No,None,7,5,4,2,2,7,4,3,14,3,4,4,4,4,4,3,No
+264,45,Male,Married,Associate's Degree,Medical,R&D,Store Manager,4,16792,No,None,2,20,8,11,8,22,9,1,23,1,4,1,4,3,2,4,No
+267,37,Male,Married,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,3564,Yes,Rarely,21,8,7,1,7,8,1,3,12,1,2,2,1,2,4,3,No
+269,35,Female,Single,Bachelor's Degree,Medical,R&D,Team Lead,2,4425,No,Frequently,2,6,2,1,2,10,5,5,11,0,3,2,4,3,3,3,No
+270,42,Female,Divorced,Associate's Degree,Medical,R&D,Manufacturing Director,2,5265,No,None,21,5,3,0,2,11,2,5,16,1,3,3,2,3,3,3,No
+271,38,Male,Married,Master's Degree,Life Sciences,R&D,Manufacturing Director,2,6553,No,Rarely,2,1,0,0,0,14,9,3,14,0,2,4,2,3,3,3,No
+273,38,Male,Married,Bachelor's Degree,Technical Degree,R&D,Manufacturing Director,2,6261,No,Rarely,29,7,7,1,7,9,3,3,18,1,4,4,1,1,3,3,No
+274,27,Male,Married,High School,Technical Degree,R&D,Manufacturing Director,2,4298,No,Frequently,1,2,2,2,0,6,5,1,19,1,4,3,3,3,2,3,No
+275,49,Male,Divorced,Master's Degree,Life Sciences,R&D,Manufacturing Director,2,6804,Yes,None,18,7,7,1,7,7,1,0,15,2,2,4,1,3,3,3,No
+277,34,Male,Divorced,Master's Degree,Medical,R&D,Data Scientist,1,3815,Yes,Frequently,10,5,3,2,0,5,1,4,17,1,3,4,4,4,3,3,No
+281,40,Male,Married,Associate's Degree,Medical,R&D,Team Lead,2,2741,Yes,Rarely,19,7,2,3,7,15,8,2,15,1,4,3,3,4,3,3,No
+282,38,Male,Married,High School,Medical,R&D,Operations Analyst,2,6673,Yes,Rarely,29,1,0,0,0,17,7,2,19,0,3,2,2,3,3,3,Yes
+283,29,Female,Married,Bachelor's Degree,Marketing,Sales,Sales Executive,3,7639,No,Rarely,27,10,4,1,9,10,1,3,22,3,4,2,4,2,3,4,Yes
+284,22,Male,Divorced,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2328,Yes,Rarely,5,4,2,2,2,4,1,2,16,1,2,4,1,2,4,3,No
+286,36,Female,Single,High School,Medical,R&D,Team Lead,1,2153,No,Frequently,18,8,1,1,7,8,1,2,13,0,4,2,1,3,3,3,No
+287,40,Male,Married,Doctoral Degree,Life Sciences,R&D,Operations Analyst,2,4876,No,None,9,3,2,0,2,5,9,5,14,1,2,4,4,1,2,3,No
+288,46,Male,Divorced,Master's Degree,Medical,R&D,Operations Analyst,3,9396,No,Rarely,1,4,2,0,3,17,7,3,16,1,3,4,3,3,3,3,No
+291,32,Male,Married,Master's Degree,Medical,Sales,Sales Executive,3,10400,No,Rarely,4,14,8,9,8,14,1,2,11,0,4,4,3,2,1,3,Yes
+292,30,Male,Single,High School,Life Sciences,R&D,Manufacturing Director,3,8474,No,None,1,11,8,5,8,12,1,2,22,0,2,3,3,3,2,4,No
+293,27,Female,Single,Bachelor's Degree,Life Sciences,Sales,Sales Executive,2,9981,No,Frequently,20,7,7,0,7,7,1,2,14,0,2,4,4,3,3,3,No
+296,51,Male,Married,Master's Degree,Life Sciences,R&D,Customer Service Specialist,3,12490,No,Rarely,8,10,9,4,7,16,5,5,16,2,2,2,4,1,2,3,No
+297,30,Female,Single,Bachelor's Degree,Technical Degree,R&D,Data Scientist,1,2657,Yes,Rarely,3,5,2,0,4,8,5,5,11,0,4,4,3,3,3,3,Yes
+298,41,Female,Single,Bachelor's Degree,Life Sciences,Sales,Store Manager,3,13591,Yes,Rarely,6,1,0,0,0,16,3,3,18,0,2,4,3,3,3,3,No
+299,30,Female,Single,Master's Degree,Marketing,Sales,Sales Executive,2,6696,No,Frequently,26,6,3,0,1,9,5,5,15,0,3,3,3,2,2,3,Yes
+300,29,Male,Single,Bachelor's Degree,Technical Degree,R&D,Data Scientist,1,2058,No,Rarely,1,6,2,1,5,7,0,1,14,0,4,3,4,2,3,3,Yes
+302,45,Female,Single,Bachelor's Degree,Medical,Sales,Sales Executive,3,8865,No,None,6,19,7,12,8,23,6,2,12,0,4,4,4,3,2,3,No
+303,54,Female,Married,Bachelor's Degree,Marketing,Sales,Sales Executive,2,5940,No,Rarely,3,6,2,0,5,16,2,4,14,1,1,4,4,3,3,3,No
+304,36,Male,Single,Associate's Degree,Life Sciences,R&D,Team Lead,2,5914,No,Rarely,5,13,11,3,7,16,8,3,16,0,2,4,4,4,3,3,No
+305,33,Female,Married,Master's Degree,Medical,R&D,Data Scientist,1,2622,No,Rarely,4,3,2,1,1,7,6,3,21,0,3,3,4,3,2,4,No
+306,37,Male,Divorced,Bachelor's Degree,Other,R&D,Customer Service Specialist,3,12185,Yes,Frequently,11,10,8,0,7,10,1,1,14,3,4,2,3,3,3,3,No
+307,38,Male,Divorced,Bachelor's Degree,Life Sciences,Sales,Sales Executive,3,10609,No,Rarely,3,16,10,5,13,17,0,6,12,2,2,1,3,2,3,3,No
+308,31,Male,Married,Master's Degree,Medical,R&D,Manufacturing Director,2,4345,No,None,1,5,4,1,4,6,0,2,12,1,3,3,4,3,1,3,No
+309,59,Male,Married,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2177,No,Rarely,3,1,0,0,0,7,3,6,17,1,2,3,1,3,2,3,No
+311,37,Male,Divorced,Master's Degree,Marketing,Sales,Sales Representative,1,2793,No,Frequently,4,9,8,5,8,13,4,2,17,1,1,1,3,3,3,3,No
+312,29,Female,Married,High School,Medical,Sales,Sales Executive,3,7918,No,Frequently,1,11,10,4,1,11,1,5,14,1,4,2,4,3,3,3,No
+314,35,Female,Single,Bachelor's Degree,Marketing,Sales,Sales Executive,3,8789,No,Frequently,1,10,7,0,8,10,1,3,14,0,1,3,1,4,3,3,No
+315,29,Male,Single,High School,Medical,R&D,Data Scientist,1,2389,Yes,Rarely,18,4,3,0,1,4,1,3,13,0,4,3,3,2,2,3,Yes
+316,52,Female,Single,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,3212,No,Rarely,2,2,2,2,2,6,7,3,15,0,2,3,2,2,2,3,No
+319,42,Male,Married,Associate's Degree,Technical Degree,R&D,Store Manager,5,19232,No,Rarely,4,22,17,11,15,22,1,3,11,0,4,3,4,3,3,3,No
+321,59,Male,Married,Associate's Degree,Medical,HR,Human Resources,1,2267,No,Rarely,6,2,2,2,2,7,8,2,17,0,3,2,4,2,3,3,No
+323,50,Female,Divorced,Master's Degree,Medical,Sales,Store Manager,5,19517,No,Rarely,1,7,0,0,6,32,3,3,11,1,4,4,3,2,3,3,No
+325,33,Male,Married,Bachelor's Degree,Medical,R&D,Team Lead,1,2436,Yes,Rarely,14,5,4,0,4,8,5,2,13,1,4,3,3,1,3,3,Yes
+327,43,Female,Married,Bachelor's Degree,Marketing,Sales,Store Manager,4,16064,Yes,Rarely,16,17,13,1,9,22,5,3,22,1,1,4,3,3,3,4,No
+328,33,Female,Married,Associate's Degree,Life Sciences,R&D,Team Lead,1,2707,No,Rarely,2,9,7,1,7,13,7,3,20,0,2,1,1,4,3,4,Yes
+329,52,Male,Single,Master's Degree,Life Sciences,Sales,Store Manager,5,19068,Yes,None,2,33,7,15,12,33,1,2,18,0,2,1,4,4,2,3,No
+330,32,Female,Married,Associate's Degree,Life Sciences,Sales,Sales Representative,1,3931,No,Rarely,4,4,3,1,2,6,2,5,11,1,2,3,1,3,3,3,No
+331,32,Male,Single,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,3730,Yes,Rarely,1,3,2,1,2,4,0,2,14,0,2,4,4,1,2,3,Yes
+332,39,Female,Divorced,Master's Degree,Medical,R&D,Team Lead,1,2232,No,Rarely,1,3,2,1,2,7,7,1,14,3,3,3,3,3,3,3,No
+333,32,Male,Married,Master's Degree,Marketing,Sales,Sales Executive,2,4465,No,None,26,3,2,2,2,4,0,2,18,0,1,3,1,3,3,3,No
+334,41,Male,Divorced,Associate's Degree,Life Sciences,R&D,Data Scientist,2,3072,No,Rarely,19,1,0,0,0,17,2,2,16,2,2,3,1,2,3,3,No
+335,40,Male,Divorced,Associate's Degree,Technical Degree,R&D,Data Scientist,2,3319,No,Rarely,24,9,8,4,7,9,1,3,17,2,4,4,1,3,3,3,No
+336,45,Male,Married,Bachelor's Degree,Other,R&D,Store Manager,5,19202,No,Rarely,1,24,0,1,7,25,0,2,11,1,4,3,3,3,4,3,No
+337,31,Male,Divorced,Master's Degree,Medical,R&D,Customer Service Specialist,3,13675,No,Frequently,3,2,2,2,2,9,9,3,12,1,3,2,1,3,3,3,No
+338,33,Female,Married,Master's Degree,Life Sciences,R&D,Data Scientist,1,2911,No,Rarely,5,2,2,0,2,2,1,2,13,1,2,3,3,2,2,3,No
+339,34,Male,Married,Master's Degree,Life Sciences,R&D,Manufacturing Director,2,5957,No,Rarely,2,11,9,5,9,13,6,3,13,1,2,4,2,3,2,3,No
+340,37,Female,Married,Associate's Degree,Medical,R&D,Data Scientist,1,3920,No,Rarely,1,3,1,0,2,17,2,2,14,1,3,3,1,2,2,3,No
+341,45,Male,Married,Master's Degree,Life Sciences,R&D,Manufacturing Director,2,6434,No,Frequently,7,3,2,0,2,9,4,1,17,1,2,1,4,3,4,3,No
+342,37,Male,Divorced,Bachelor's Degree,Medical,R&D,Manufacturing Director,3,10048,No,Frequently,10,1,0,0,0,17,6,5,11,2,3,1,2,3,3,3,Yes
+343,39,Female,Single,Master's Degree,Technical Degree,R&D,Operations Analyst,3,10938,No,Frequently,2,19,6,11,8,20,0,1,25,0,4,4,4,3,3,4,No
+346,29,Male,Single,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2340,No,Rarely,15,6,5,1,5,6,1,1,19,0,2,3,1,3,3,3,No
+347,42,Female,Single,Associate's Degree,Life Sciences,R&D,Data Scientist,2,6545,Yes,Rarely,17,3,2,0,2,10,3,1,13,0,2,4,3,3,4,3,No
+349,29,Male,Divorced,Associate's Degree,Marketing,Sales,Sales Executive,2,6931,No,Rarely,20,3,2,0,2,10,2,2,14,1,1,4,4,3,3,3,No
+350,25,Female,Married,Bachelor's Degree,Life Sciences,R&D,Manufacturing Director,2,4898,No,Rarely,1,4,2,1,2,5,0,3,12,2,2,1,4,3,3,3,No
+351,42,Female,Divorced,Bachelor's Degree,Medical,R&D,Team Lead,1,2593,Yes,Rarely,2,9,6,7,8,10,0,4,11,1,3,4,3,3,2,3,No
+352,40,Male,Divorced,Associate's Degree,Medical,R&D,Customer Service Specialist,5,19436,No,Rarely,2,21,7,3,9,22,0,5,19,1,3,1,4,3,3,3,No
+353,51,Male,Married,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2723,No,Rarely,1,1,0,0,0,1,1,0,11,0,2,3,2,2,3,3,No
+355,31,Male,Single,Associate's Degree,Medical,R&D,Team Lead,1,3479,No,Frequently,29,5,4,1,4,6,0,2,11,0,3,3,2,4,2,3,Yes
+359,32,Male,Married,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,2794,No,Frequently,7,5,1,0,3,5,1,3,20,0,2,2,3,1,4,4,No
+361,38,Male,Married,Associate's Degree,Life Sciences,Sales,Sales Executive,2,5249,No,None,2,8,7,7,5,13,3,0,18,1,2,4,4,3,2,3,No
+362,32,Male,Single,High School,Technical Degree,R&D,Team Lead,2,2176,No,Rarely,2,6,2,0,4,9,4,5,13,0,4,4,4,3,2,3,No
+363,46,Female,Married,Bachelor's Degree,Technical Degree,Sales,Store Manager,4,16872,Yes,Rarely,2,7,7,7,7,28,3,2,12,1,4,4,2,2,1,3,No
+364,28,Male,Single,Master's Degree,Life Sciences,R&D,Team Lead,1,3485,No,Rarely,2,0,0,0,0,5,2,5,11,0,2,1,3,1,3,3,Yes
+366,29,Male,Married,Bachelor's Degree,Medical,Sales,Sales Executive,2,6644,No,Rarely,2,0,0,0,0,10,2,2,19,2,3,1,2,3,2,3,No
+367,31,Male,Married,Bachelor's Degree,Medical,R&D,Operations Analyst,2,5582,No,Rarely,23,9,0,7,8,10,0,2,21,1,4,2,2,3,2,4,No
+369,25,Male,Divorced,Associate's Degree,Life Sciences,R&D,Operations Analyst,2,4000,No,None,5,6,3,1,5,6,1,2,12,2,2,2,4,3,4,3,No
+372,45,Male,Married,Associate's Degree,Medical,R&D,Operations Analyst,4,13496,Yes,Rarely,20,20,7,4,10,21,0,2,14,0,4,3,2,3,3,3,No
+373,36,Male,Married,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,3210,No,Rarely,6,15,13,10,11,16,0,4,11,1,2,4,3,3,3,3,No
+374,55,Male,Single,Bachelor's Degree,Medical,R&D,Store Manager,5,19045,Yes,Rarely,1,36,10,4,13,37,0,2,14,0,3,4,3,3,3,3,No
+376,47,Male,Married,Master's Degree,Life Sciences,R&D,Store Manager,3,11849,Yes,None,29,10,7,9,9,10,1,2,12,1,2,1,4,2,3,3,Yes
+377,28,Male,Married,Bachelor's Degree,Medical,R&D,Data Scientist,1,2070,No,Rarely,9,5,2,0,4,5,1,3,23,1,4,4,4,2,3,4,No
+378,37,Male,Married,Master's Degree,Medical,Sales,Sales Executive,2,6502,No,Rarely,6,5,4,0,1,7,4,5,14,1,4,3,2,4,3,3,No
+379,21,Male,Single,Associate's Degree,Medical,R&D,Data Scientist,1,3230,No,Rarely,3,3,2,1,0,3,1,4,17,0,3,4,1,4,2,3,No
+380,37,Female,Divorced,Master's Degree,Medical,R&D,Customer Service Specialist,3,13603,Yes,None,1,5,2,0,2,15,2,2,18,2,4,1,1,3,3,3,No
+381,35,Female,Divorced,Bachelor's Degree,Life Sciences,R&D,Store Manager,3,11996,No,Rarely,22,7,7,6,2,10,7,6,18,1,2,2,2,2,4,3,No
+382,38,Female,Divorced,Associate's Degree,Medical,Sales,Sales Executive,2,5605,Yes,Rarely,7,8,0,7,7,8,1,3,24,1,3,1,3,3,4,4,No
+384,26,Female,Divorced,Bachelor's Degree,Life Sciences,R&D,Manufacturing Director,2,6397,No,Frequently,1,6,5,1,4,6,1,6,20,1,2,3,1,1,3,4,No
+385,50,Male,Divorced,High School,Life Sciences,R&D,Customer Service Specialist,5,19144,No,Rarely,4,10,4,1,6,28,3,4,14,2,2,1,1,2,3,3,No
+386,53,Male,Married,Master's Degree,Medical,R&D,Customer Service Specialist,4,17584,Yes,Rarely,3,5,3,1,3,21,3,5,16,3,3,3,4,2,3,3,No
+387,42,Male,Married,High School,Life Sciences,Sales,Sales Executive,2,4907,No,Rarely,1,20,16,11,6,20,1,3,25,0,2,2,3,3,3,4,No
+388,29,Male,Single,Associate's Degree,Life Sciences,Sales,Sales Executive,2,4554,No,Frequently,2,10,7,0,9,10,1,3,18,0,2,2,1,2,3,3,No
+389,55,Male,Married,Associate's Degree,Technical Degree,R&D,Team Lead,2,5415,Yes,Rarely,20,10,7,0,8,12,3,4,19,1,4,4,4,3,3,3,No
+390,26,Male,Married,Associate's Degree,Medical,R&D,Operations Analyst,2,4741,Yes,Frequently,11,5,3,3,3,5,1,3,13,1,3,1,3,3,3,3,No
+391,37,Female,Single,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2115,No,Rarely,1,17,12,5,7,17,1,3,12,0,2,4,2,3,3,3,No
+392,44,Male,Divorced,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,3161,Yes,Frequently,24,1,0,0,0,19,3,0,22,1,2,4,4,1,3,4,Yes
+393,38,Male,Divorced,Master's Degree,Life Sciences,R&D,Operations Analyst,2,5745,No,Rarely,23,2,2,1,2,10,9,2,14,1,2,4,2,3,3,3,No
+394,26,Male,Divorced,Master's Degree,Medical,R&D,Team Lead,1,2373,Yes,Rarely,16,3,2,0,2,5,2,2,13,1,3,1,4,3,3,3,Yes
+395,28,Female,Single,Associate's Degree,Life Sciences,R&D,Data Scientist,1,3310,No,Rarely,8,5,3,0,2,5,1,3,21,0,2,4,4,3,3,4,No
+396,49,Female,Single,Master's Degree,Life Sciences,R&D,Customer Service Specialist,5,18665,Yes,Frequently,10,3,2,1,2,22,9,4,11,0,2,3,4,3,3,3,No
+397,36,Male,Single,Bachelor's Degree,Technical Degree,R&D,Data Scientist,2,4485,No,Rarely,3,8,0,7,7,10,4,2,12,0,4,4,4,3,3,3,No
+399,31,Female,Divorced,Bachelor's Degree,Marketing,Sales,Sales Representative,1,2789,No,Frequently,5,2,2,2,2,2,1,5,11,1,1,4,3,2,3,3,No
+401,26,Male,Single,Master's Degree,Marketing,Sales,Sales Executive,2,5828,Yes,Rarely,4,8,7,7,4,8,1,0,12,0,1,4,2,3,2,3,Yes
+403,37,Male,Married,Bachelor's Degree,Medical,R&D,Data Scientist,1,2326,Yes,Frequently,9,4,2,1,2,4,1,3,12,3,4,2,3,2,3,3,No
+404,42,Female,Married,Bachelor's Degree,Marketing,Sales,Sales Executive,4,13525,No,Frequently,26,20,4,4,8,23,5,2,14,1,1,3,4,4,3,3,No
+405,18,Male,Single,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,1420,No,Rarely,3,0,0,0,0,0,1,2,13,0,2,3,3,3,3,3,Yes
+406,35,Male,Married,Bachelor's Degree,Marketing,Sales,Sales Executive,3,8020,No,Rarely,16,11,9,6,9,12,0,3,15,2,1,3,3,2,3,3,No
+407,36,Male,Married,Master's Degree,Life Sciences,R&D,Team Lead,1,3688,No,Frequently,18,1,0,0,0,4,4,2,18,2,2,3,4,3,4,3,No
+408,51,Male,Divorced,Bachelor's Degree,Medical,R&D,Manufacturing Director,2,5482,No,Rarely,2,4,1,1,2,13,5,3,18,1,3,4,4,3,1,3,No
+410,41,Male,Single,Master's Degree,Life Sciences,Sales,Store Manager,4,16015,No,Rarely,2,22,10,0,4,22,1,2,19,0,2,4,2,3,3,3,No
+411,18,Female,Single,Bachelor's Degree,Medical,Sales,Sales Representative,1,1200,No,Rarely,10,0,0,0,0,0,1,2,12,0,3,4,1,3,2,3,No
+412,28,Male,Single,Associate's Degree,Medical,R&D,Operations Analyst,2,5661,No,Rarely,16,8,3,0,7,9,0,2,19,0,3,2,3,3,4,3,No
+416,31,Male,Married,Bachelor's Degree,Technical Degree,Sales,Sales Executive,2,6929,No,Rarely,7,8,7,7,7,10,4,3,11,1,4,4,2,2,4,3,No
+417,39,Male,Divorced,Bachelor's Degree,Medical,R&D,Operations Analyst,3,9613,No,Rarely,1,18,10,3,7,19,0,5,17,3,4,3,1,2,4,3,No
+419,36,Female,Married,Master's Degree,Life Sciences,R&D,Team Lead,2,5674,No,None,24,9,8,0,8,11,7,3,15,1,2,2,3,3,3,3,No
+420,32,Male,Married,Bachelor's Degree,Life Sciences,Sales,Sales Executive,2,5484,No,Rarely,7,13,8,4,8,13,1,3,14,1,2,4,3,2,2,3,No
+421,38,Female,Married,Associate's Degree,Life Sciences,R&D,Customer Service Specialist,3,12061,No,Rarely,25,10,8,0,1,19,3,2,17,1,2,1,3,3,2,3,No
+422,58,Male,Divorced,Master's Degree,Life Sciences,R&D,Operations Analyst,2,5660,Yes,None,1,5,3,1,2,12,2,2,13,1,2,4,4,3,1,3,No
+423,31,Male,Married,Master's Degree,Technical Degree,R&D,Data Scientist,1,4821,Yes,Rarely,5,5,2,0,3,6,0,4,12,1,4,4,3,3,3,3,No
+424,31,Male,Married,Bachelor's Degree,Human Resources,HR,Human Resources,2,6410,No,Rarely,2,2,2,1,0,9,3,1,12,0,3,1,4,3,2,3,No
+425,45,Male,Divorced,Bachelor's Degree,Life Sciences,R&D,Team Lead,3,5210,No,Frequently,7,24,9,9,11,24,1,2,18,1,2,1,1,3,3,3,No
+426,31,Male,Divorced,Master's Degree,Life Sciences,R&D,Data Scientist,1,2695,Yes,Rarely,2,2,2,2,2,3,0,2,18,1,2,3,2,1,3,3,No
+428,33,Female,Married,Master's Degree,Life Sciences,R&D,Store Manager,3,11878,No,Frequently,5,10,6,8,8,12,6,2,11,2,2,4,2,3,3,3,No
+429,39,Male,Married,High School,Medical,R&D,Store Manager,4,17068,Yes,Rarely,10,21,9,11,10,21,1,3,14,0,3,3,4,3,3,3,No
+430,43,Female,Single,Master's Degree,Life Sciences,R&D,Team Lead,1,2455,No,Frequently,10,8,7,1,7,9,0,5,19,0,2,3,1,3,3,3,No
+431,49,Female,Single,Associate's Degree,Technical Degree,R&D,Operations Analyst,4,13964,Yes,Rarely,1,7,1,0,7,25,7,2,12,0,4,4,4,3,2,3,No
+433,52,Male,Married,Master's Degree,Medical,R&D,Data Scientist,2,4941,No,Rarely,8,8,2,7,7,11,2,3,15,0,3,3,1,2,2,3,Yes
+434,27,Female,Single,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2478,Yes,Rarely,5,4,3,1,2,4,1,2,12,0,2,3,2,2,3,3,No
+436,32,Female,Married,Associate's Degree,Technical Degree,Sales,Sales Executive,2,5228,Yes,Rarely,8,13,12,11,9,13,1,2,11,0,4,4,4,3,2,3,No
+437,27,Male,Single,Bachelor's Degree,Life Sciences,Sales,Sales Executive,2,4478,Yes,Rarely,2,5,4,0,4,5,1,3,11,0,2,4,1,3,3,3,No
+438,31,Male,Divorced,Bachelor's Degree,Marketing,Sales,Sales Executive,2,7547,No,Rarely,7,7,7,1,7,13,4,3,12,3,1,4,4,3,3,3,No
+439,32,Female,Single,Master's Degree,Medical,R&D,Data Scientist,2,5055,No,Rarely,2,7,7,0,7,10,7,0,16,0,4,1,3,2,4,3,No
+440,28,Male,Married,Master's Degree,Medical,R&D,Data Scientist,1,3464,Yes,Rarely,2,3,2,2,2,5,5,4,13,0,4,1,4,2,1,3,Yes
+441,30,Female,Married,Associate's Degree,Medical,R&D,Data Scientist,2,5775,No,Rarely,28,10,8,1,9,11,1,2,13,2,4,4,4,3,3,3,No
+442,31,Female,Married,Associate's Degree,Life Sciences,R&D,Manufacturing Director,3,8943,No,Frequently,7,10,9,8,9,10,1,2,24,1,2,3,1,3,2,4,No
+444,39,Male,Married,Associate's Degree,Medical,R&D,Store Manager,5,19272,No,Frequently,7,21,9,13,3,21,1,2,15,1,4,3,1,3,2,3,No
+445,39,Female,Married,Associate's Degree,Medical,Sales,Sales Executive,2,5238,Yes,Rarely,3,1,0,0,0,12,4,3,18,0,3,4,1,2,3,3,Yes
+446,33,Male,Single,Bachelor's Degree,Marketing,Sales,Sales Executive,2,4682,No,Frequently,10,7,7,0,1,9,3,6,14,0,1,2,3,2,2,3,No
+447,47,Male,Married,Doctoral Degree,Life Sciences,R&D,Customer Service Specialist,5,18300,No,Rarely,5,3,2,1,1,21,4,2,11,1,2,4,2,3,3,3,No
+448,43,Female,Divorced,Master's Degree,Life Sciences,R&D,Team Lead,2,5257,No,Frequently,10,9,7,0,0,9,1,3,11,1,2,3,2,4,2,3,No
+449,27,Male,Married,High School,Marketing,Sales,Sales Executive,2,6349,Yes,None,1,5,4,1,4,6,0,0,13,1,1,3,4,3,3,3,No
+450,54,Female,Single,Master's Degree,Life Sciences,R&D,Data Scientist,2,4869,No,Frequently,20,4,3,0,3,20,3,4,12,0,2,4,4,2,3,3,No
+451,43,Female,Married,Bachelor's Degree,Life Sciences,R&D,Operations Analyst,3,9985,No,Rarely,7,1,0,0,0,10,8,1,16,1,2,3,1,2,3,3,No
+452,45,Male,Married,Master's Degree,Other,R&D,Data Scientist,2,3697,No,Rarely,8,10,9,9,8,12,9,3,14,2,4,4,1,3,3,3,No
+453,40,Male,Married,Associate's Degree,Medical,Sales,Sales Executive,2,7457,Yes,Rarely,1,4,3,0,2,6,2,2,22,3,4,2,3,2,1,4,No
+454,29,Male,Married,Master's Degree,Other,R&D,Team Lead,1,2119,Yes,Rarely,8,7,7,0,7,7,1,4,11,0,3,2,4,2,1,3,Yes
+455,29,Male,Single,Doctoral Degree,Other,R&D,Team Lead,1,3983,No,Rarely,9,3,2,2,2,4,0,2,17,0,4,2,3,3,2,3,No
+456,30,Female,Divorced,Bachelor's Degree,Marketing,Sales,Sales Executive,2,6118,No,Rarely,5,10,9,1,2,10,1,2,13,3,1,4,3,3,2,3,No
+458,27,Female,Married,Master's Degree,Marketing,Sales,Sales Executive,2,6214,No,Rarely,8,8,7,0,7,8,1,3,18,1,1,2,1,3,3,3,No
+460,37,Male,Divorced,Associate's Degree,Medical,R&D,Manufacturing Director,2,6347,No,Rarely,5,6,2,0,4,8,7,2,16,2,4,4,3,2,3,3,No
+461,38,Male,Divorced,Associate's Degree,Life Sciences,R&D,Customer Service Specialist,3,11510,Yes,Rarely,15,11,10,2,9,12,0,3,14,1,2,3,2,3,2,3,No
+462,31,Female,Single,Master's Degree,Medical,R&D,Manufacturing Director,3,7143,Yes,Rarely,7,11,9,4,10,11,1,2,14,0,4,3,3,2,3,3,No
+463,29,Female,Divorced,High School,Marketing,Sales,Sales Executive,2,8268,Yes,Rarely,10,7,7,1,7,7,1,2,14,2,1,4,1,3,2,3,No
+464,35,Male,Single,Master's Degree,Technical Degree,R&D,Manufacturing Director,3,8095,No,Rarely,5,16,6,0,13,17,0,5,13,0,4,4,4,3,3,3,No
+465,23,Male,Divorced,High School,Life Sciences,R&D,Data Scientist,1,2904,No,Rarely,26,4,2,0,2,4,1,2,12,2,2,3,3,2,3,3,No
+466,41,Male,Single,Bachelor's Degree,Medical,R&D,Manufacturing Director,2,6032,Yes,Rarely,6,5,4,1,2,8,6,3,15,0,3,4,4,3,2,3,No
+467,47,Male,Single,High School,Medical,Sales,Sales Representative,2,2976,No,Frequently,4,0,0,0,0,5,3,3,19,0,3,2,1,3,3,3,No
+468,42,Female,Single,Doctoral Degree,Life Sciences,R&D,Customer Service Specialist,4,15992,No,Rarely,23,1,0,0,0,16,2,2,14,0,2,1,2,3,3,3,No
+469,29,Male,Married,Bachelor's Degree,Life Sciences,Sales,Sales Executive,2,4649,No,None,2,4,3,0,2,4,1,3,14,1,2,4,1,2,3,3,No
+470,42,Male,Divorced,High School,Technical Degree,HR,Human Resources,1,2696,Yes,Rarely,2,3,2,1,0,4,0,5,11,1,4,4,3,3,3,3,No
+471,32,Female,Married,Bachelor's Degree,Medical,R&D,Team Lead,1,2370,No,Rarely,2,8,0,0,7,8,1,4,13,1,3,3,3,3,3,3,No
+473,48,Female,Married,High School,Medical,Sales,Store Manager,3,12504,No,Rarely,29,0,0,0,0,15,3,3,21,1,3,1,2,1,3,4,No
+474,37,Male,Divorced,Bachelor's Degree,Medical,R&D,Data Scientist,2,5974,Yes,Rarely,6,7,7,6,7,13,4,2,13,2,3,3,1,3,4,3,No
+475,30,Female,Married,Associate's Degree,Technical Degree,Sales,Sales Executive,2,4736,Yes,None,25,2,2,2,2,4,7,2,12,1,4,4,2,4,3,3,No
+476,26,Male,Married,Bachelor's Degree,Life Sciences,Sales,Sales Executive,2,5296,No,Rarely,1,8,7,7,7,8,1,3,17,1,2,3,2,3,3,3,No
+477,42,Male,Single,Master's Degree,Other,R&D,Operations Analyst,2,6781,No,Rarely,2,1,0,0,0,14,3,6,23,0,4,1,2,3,2,4,No
+478,21,Female,Single,High School,Technical Degree,Sales,Sales Representative,1,2174,Yes,Frequently,1,3,2,1,2,3,1,3,11,0,4,4,3,3,2,3,Yes
+479,36,Female,Single,Doctoral Degree,Medical,Sales,Sales Executive,2,6653,No,None,1,1,0,0,0,7,4,6,15,0,4,4,2,3,3,3,No
+481,36,Male,Married,Master's Degree,Medical,Sales,Sales Executive,3,9699,No,Frequently,3,13,9,1,12,16,4,2,11,1,4,1,1,3,2,3,No
+482,57,Male,Married,Master's Degree,Medical,R&D,Operations Analyst,2,6755,No,Rarely,1,3,2,1,2,15,2,2,11,0,3,4,3,3,3,3,No
+483,40,Female,Married,Master's Degree,Life Sciences,R&D,Team Lead,1,2213,Yes,Rarely,10,7,7,1,7,10,3,3,13,1,2,4,3,3,4,3,No
+484,21,Male,Single,Associate's Degree,Medical,Sales,Sales Representative,1,2610,No,None,9,3,2,2,2,3,1,3,24,0,4,1,3,2,3,4,No
+485,33,Female,Single,Bachelor's Degree,Marketing,Sales,Sales Representative,1,2851,Yes,Rarely,5,1,0,0,0,1,1,2,13,0,1,4,2,3,3,3,Yes
+486,37,Female,Married,Bachelor's Degree,Medical,R&D,Team Lead,1,3452,No,Rarely,10,5,4,0,3,17,6,3,20,1,3,3,2,3,3,4,No
+487,46,Female,Married,Master's Degree,Medical,R&D,Manufacturing Director,2,5258,No,None,7,1,0,0,0,7,2,2,14,0,3,3,3,4,3,3,No
+488,41,Male,Single,Bachelor's Degree,Marketing,Sales,Sales Executive,2,9355,No,Frequently,4,8,7,7,7,8,1,5,18,0,1,1,3,3,3,3,Yes
+491,50,Male,Single,Bachelor's Degree,Technical Degree,R&D,Operations Analyst,3,10496,No,Rarely,10,4,3,1,3,20,6,2,15,0,4,4,4,3,2,3,No
+492,40,Male,Married,Associate's Degree,Marketing,Sales,Sales Executive,2,6380,Yes,Rarely,22,6,4,1,0,8,2,6,12,2,1,3,1,3,2,3,Yes
+493,31,Male,Single,Master's Degree,Life Sciences,R&D,Data Scientist,1,2657,Yes,Rarely,9,2,2,2,2,3,0,5,16,0,2,3,4,3,2,3,No
+494,21,Female,Single,Bachelor's Degree,Life Sciences,Sales,Sales Representative,1,2716,No,Rarely,12,1,0,0,0,1,1,0,15,0,2,3,4,3,4,3,Yes
+495,29,Male,Single,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2201,No,Rarely,23,3,2,1,2,6,9,4,16,0,2,4,4,3,3,3,No
+496,35,Male,Single,Master's Degree,Life Sciences,R&D,Operations Analyst,2,6540,No,Rarely,9,1,1,0,0,10,9,5,19,0,2,3,3,3,2,3,No
+497,27,Male,Divorced,Associate's Degree,Medical,R&D,Team Lead,1,3816,No,Rarely,1,5,2,0,4,5,1,2,11,1,3,4,2,3,3,3,No
+498,28,Male,Single,Master's Degree,Life Sciences,Sales,Sales Executive,2,5253,No,Rarely,9,7,5,0,7,7,1,1,16,0,2,2,4,3,3,3,No
+499,49,Male,Single,Bachelor's Degree,Other,R&D,Operations Analyst,3,10965,No,Rarely,7,5,2,0,0,26,8,2,24,0,3,2,3,3,2,4,No
+500,51,Female,Married,Associate's Degree,Life Sciences,Sales,Sales Executive,2,4936,No,Rarely,14,7,7,0,7,18,4,2,11,1,2,3,3,2,3,3,No
+501,36,Female,Married,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2543,No,Rarely,2,2,2,2,2,6,4,3,13,1,2,4,2,3,3,3,No
+502,34,Male,Single,Bachelor's Degree,Marketing,Sales,Sales Executive,2,5304,Yes,None,19,5,2,0,4,9,8,3,13,0,1,1,2,2,4,3,Yes
+505,55,Female,Single,Bachelor's Degree,Life Sciences,R&D,Store Manager,4,16659,Yes,Rarely,2,5,4,1,2,30,2,2,13,0,2,3,3,3,3,3,No
+507,24,Female,Divorced,Master's Degree,Marketing,Sales,Sales Executive,2,4260,Yes,Rarely,10,5,2,0,3,5,1,2,12,1,1,4,4,4,3,3,No
+508,30,Male,Married,High School,Technical Degree,Sales,Sales Representative,1,2476,No,Rarely,2,1,0,0,0,1,1,3,18,1,4,4,1,3,3,3,No
+510,26,Male,Single,High School,Technical Degree,R&D,Data Scientist,1,3102,No,Frequently,3,6,4,0,4,7,0,2,22,0,4,4,3,3,3,4,Yes
+511,22,Female,Married,Bachelor's Degree,Medical,R&D,Data Scientist,1,2244,No,Rarely,11,2,1,1,2,2,1,1,13,1,3,1,4,3,3,3,No
+513,36,Male,Married,Associate's Degree,Medical,Sales,Sales Executive,3,7596,No,Rarely,2,10,9,9,0,10,1,2,13,2,3,2,2,3,2,3,No
+514,30,Male,Single,Bachelor's Degree,Technical Degree,R&D,Data Scientist,1,2285,Yes,Frequently,4,1,0,0,0,3,9,4,23,0,4,4,3,3,3,4,Yes
+515,37,Female,Divorced,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,3034,No,Rarely,14,18,7,12,17,18,1,2,12,1,2,4,3,2,3,3,No
+516,40,Female,Divorced,Associate's Degree,Marketing,Sales,Sales Executive,2,5715,No,Rarely,2,5,4,1,3,8,7,5,12,2,1,4,3,3,3,3,No
+517,42,Female,Divorced,Master's Degree,Life Sciences,R&D,Team Lead,1,2576,No,Rarely,1,5,2,1,2,8,3,5,16,1,2,2,2,3,3,3,No
+518,37,Male,Single,Master's Degree,Life Sciences,R&D,Manufacturing Director,2,4197,Yes,Rarely,10,1,0,0,1,18,2,2,12,0,2,3,4,2,3,3,No
+520,43,Male,Divorced,Bachelor's Degree,Life Sciences,R&D,Customer Service Specialist,4,14336,No,Rarely,12,25,10,3,9,25,1,3,11,1,2,1,3,3,2,3,No
+521,40,Female,Married,Bachelor's Degree,Medical,R&D,Team Lead,2,3448,No,Rarely,2,1,0,0,0,20,6,3,22,1,3,2,2,3,2,4,No
+522,54,Male,Married,Associate's Degree,Medical,R&D,Customer Service Specialist,5,19406,No,Rarely,5,4,2,1,2,24,4,4,11,1,3,1,3,2,3,3,No
+523,34,Female,Married,Master's Degree,Marketing,Sales,Sales Executive,2,6538,No,None,4,3,2,1,2,6,9,3,15,1,1,3,1,3,3,3,No
+524,31,Female,Married,Associate's Degree,Medical,R&D,Manufacturing Director,2,4306,No,Rarely,7,13,10,3,12,13,1,5,12,1,3,2,2,1,3,3,No
+525,43,Male,Married,Bachelor's Degree,Medical,R&D,Team Lead,1,2258,No,Frequently,21,3,2,1,2,8,7,1,20,1,4,4,1,3,3,4,No
+526,43,Female,Divorced,Master's Degree,Other,R&D,Operations Analyst,2,4522,Yes,Rarely,8,5,2,0,2,8,4,3,14,0,3,3,4,3,3,3,No
+527,25,Female,Single,Associate's Degree,Life Sciences,Sales,Sales Executive,2,4487,Yes,Rarely,4,5,4,1,3,5,1,3,11,0,2,2,2,3,2,3,No
+529,37,Female,Married,Doctoral Degree,Medical,R&D,Data Scientist,2,4449,Yes,None,25,13,11,10,7,15,3,2,15,2,3,2,1,3,3,3,No
+530,31,Male,Married,Associate's Degree,Life Sciences,R&D,Team Lead,1,2218,No,Rarely,1,4,2,3,2,4,1,3,12,1,2,4,3,3,2,3,No
+531,39,Male,Divorced,High School,Life Sciences,R&D,Store Manager,5,19197,Yes,Frequently,1,21,8,1,6,21,1,3,14,1,2,2,3,3,3,3,No
+532,56,Female,Married,Bachelor's Degree,Life Sciences,Sales,Sales Executive,4,13212,No,Frequently,6,7,7,7,7,36,9,0,11,3,2,3,4,2,4,3,No
+533,30,Female,Single,Bachelor's Degree,Technical Degree,Sales,Sales Executive,2,6577,No,Rarely,12,5,4,4,4,6,0,6,11,0,4,4,2,3,3,3,No
+534,41,Male,Married,Bachelor's Degree,Marketing,Sales,Sales Executive,3,8392,No,Rarely,1,10,7,0,7,10,1,2,16,1,1,2,3,3,4,3,No
+536,28,Male,Divorced,Associate's Degree,Medical,R&D,Team Lead,2,4558,No,Rarely,17,10,0,1,8,10,1,2,12,1,3,3,4,3,3,3,No
+538,25,Male,Married,Bachelor's Degree,Medical,R&D,Team Lead,1,4031,No,Rarely,3,2,2,0,2,6,5,5,13,1,3,1,3,3,3,3,Yes
+543,52,Male,Married,Bachelor's Degree,Medical,R&D,Manufacturing Director,3,7969,Yes,Rarely,3,5,4,0,4,28,2,4,14,0,3,4,3,3,2,3,No
+544,45,Male,Married,Associate's Degree,Life Sciences,R&D,Data Scientist,1,2654,No,Rarely,10,2,2,0,2,8,3,3,21,2,2,1,4,2,3,4,No
+546,52,Female,Married,Associate's Degree,Life Sciences,R&D,Store Manager,4,16555,No,Rarely,4,5,2,1,4,31,2,2,13,0,2,4,4,1,3,3,No
+547,42,Female,Divorced,Associate's Degree,Life Sciences,R&D,Data Scientist,2,4556,No,Frequently,29,5,4,0,2,19,2,3,11,1,2,1,2,3,3,3,No
+548,30,Female,Single,Bachelor's Degree,Life Sciences,R&D,Manufacturing Director,2,6091,No,Rarely,2,5,4,0,2,11,2,2,20,0,2,3,3,3,1,4,No
+549,60,Female,Married,Bachelor's Degree,Life Sciences,R&D,Store Manager,5,19566,No,Rarely,7,29,8,11,10,33,5,5,11,0,2,1,4,1,3,3,No
+550,46,Female,Divorced,Bachelor's Degree,Medical,R&D,Manufacturing Director,2,4810,No,Rarely,18,10,7,0,8,19,2,5,14,1,3,3,3,2,3,3,No
+551,42,Female,Married,Master's Degree,Technical Degree,R&D,Operations Analyst,2,4523,No,Frequently,28,6,5,0,4,7,0,4,11,3,4,4,4,4,2,3,No
+554,24,Female,Single,High School,Technical Degree,Sales,Sales Representative,1,3202,Yes,Rarely,1,5,3,1,4,6,1,4,16,0,4,4,2,3,3,3,Yes
+555,34,Female,Divorced,Associate's Degree,Marketing,Sales,Sales Representative,1,2351,No,Frequently,6,2,2,1,0,3,0,3,16,1,1,4,4,2,1,3,Yes
+556,38,Male,Married,Associate's Degree,Life Sciences,R&D,Team Lead,1,1702,Yes,Frequently,2,1,0,0,0,1,1,3,23,1,2,4,3,3,3,4,No
+558,40,Female,Married,Master's Degree,Life Sciences,Sales,Store Manager,5,18041,No,Rarely,2,20,15,1,12,21,0,2,14,0,2,3,4,3,3,3,No
+560,26,Female,Divorced,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2886,No,Rarely,23,3,2,0,2,3,1,3,22,2,2,1,2,1,3,4,No
+562,30,Male,Married,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,2097,No,None,3,5,3,1,4,9,4,3,15,1,2,3,3,1,3,3,No
+564,29,Male,Married,Master's Degree,Medical,R&D,Customer Service Specialist,3,11935,No,Rarely,3,10,2,0,7,10,1,2,18,0,3,2,3,3,2,3,No
+565,29,Female,Married,Doctoral Degree,Technical Degree,R&D,Data Scientist,1,2546,No,Rarely,25,2,2,1,1,6,5,2,16,0,4,4,2,4,2,3,Yes
+566,19,Male,Single,Associate's Degree,Technical Degree,HR,Human Resources,1,2564,No,Rarely,2,1,0,0,0,1,1,3,12,0,4,4,3,4,2,3,Yes
+567,30,Female,Married,Master's Degree,Other,Sales,Sales Executive,3,8412,No,None,22,9,8,7,8,10,0,3,11,0,3,3,3,3,3,3,No
+568,57,Male,Divorced,Bachelor's Degree,Marketing,Sales,Store Manager,4,14118,No,Rarely,29,1,0,0,0,32,3,3,12,1,1,1,3,2,2,3,No
+569,50,Male,Married,Master's Degree,Life Sciences,R&D,Store Manager,4,17046,No,Rarely,29,27,10,15,7,28,0,2,15,1,2,2,2,3,2,3,No
+571,30,Female,Single,Bachelor's Degree,Medical,R&D,Team Lead,1,2564,No,None,2,11,7,6,7,12,0,2,14,0,4,3,3,2,3,3,No
+573,60,Female,Married,Bachelor's Degree,Marketing,Sales,Sales Executive,3,10266,No,Frequently,28,18,13,13,11,22,4,5,19,0,1,3,4,4,2,3,No
+574,47,Female,Divorced,Associate's Degree,Medical,R&D,Manufacturing Director,2,5070,No,Rarely,2,5,0,0,4,20,5,2,13,3,4,1,3,3,3,3,No
+575,46,Male,Married,Bachelor's Degree,Life Sciences,R&D,Customer Service Specialist,4,17861,No,Rarely,2,3,2,0,1,26,6,2,13,0,2,1,3,1,3,3,No
+577,35,Male,Single,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,4230,No,Rarely,22,5,4,4,3,6,0,2,15,0,2,4,3,3,1,3,No
+578,54,Female,Single,Master's Degree,Life Sciences,R&D,Team Lead,2,3780,No,Rarely,8,1,0,0,0,19,7,3,11,0,2,3,3,3,3,3,No
+579,34,Male,Divorced,Master's Degree,Life Sciences,R&D,Data Scientist,1,2768,No,Rarely,2,7,3,5,7,14,3,3,12,1,2,4,3,3,2,3,No
+580,46,Female,Married,Bachelor's Degree,Marketing,Sales,Sales Executive,3,9071,Yes,Rarely,10,3,2,1,2,15,2,3,19,1,1,3,3,3,2,3,No
+581,31,Male,Divorced,High School,Life Sciences,R&D,Manufacturing Director,3,10648,No,Rarely,9,13,8,0,8,13,1,6,25,1,2,3,4,4,3,4,No
+582,33,Male,Married,High School,Medical,R&D,Store Manager,3,13610,Yes,Rarely,15,7,6,7,7,15,7,2,12,0,3,2,4,4,3,3,Yes
+584,33,Male,Divorced,High School,Medical,R&D,Team Lead,1,3408,No,Rarely,10,4,3,1,3,8,7,2,13,3,4,1,1,3,1,3,Yes
+585,30,Male,Single,High School,Marketing,Sales,Sales Representative,1,2983,No,Rarely,7,3,2,1,2,4,0,3,14,0,1,4,1,3,3,3,No
+586,35,Male,Married,Bachelor's Degree,Life Sciences,R&D,Operations Analyst,3,7632,Yes,Rarely,16,8,7,0,0,10,4,2,12,0,2,4,3,3,3,3,No
+587,31,Male,Married,Bachelor's Degree,Life Sciences,R&D,Operations Analyst,3,9824,No,Frequently,20,1,0,0,0,12,3,2,12,0,2,1,1,3,3,3,Yes
+590,34,Female,Divorced,Bachelor's Degree,Human Resources,HR,Human Resources,3,9950,Yes,Frequently,23,3,2,0,2,11,9,2,15,3,3,2,3,3,3,3,Yes
+591,42,Male,Married,Associate's Degree,Other,R&D,Team Lead,1,2093,No,Frequently,5,2,2,2,0,8,4,4,17,1,3,2,4,3,3,3,No
+592,36,Male,Single,Master's Degree,Medical,Sales,Sales Executive,3,9980,No,None,10,10,3,9,7,10,1,3,14,0,4,2,4,2,3,3,No
+593,22,Male,Single,High School,Technical Degree,R&D,Team Lead,1,3894,No,Frequently,4,2,2,1,2,4,5,3,16,0,4,4,3,3,2,3,Yes
+595,48,Female,Married,Doctoral Degree,Marketing,Sales,Sales Executive,2,4051,No,Rarely,2,9,7,6,7,14,2,2,14,1,1,2,1,3,3,3,No
+597,55,Female,Single,Doctoral Degree,Life Sciences,Sales,Store Manager,4,16835,No,Rarely,18,10,9,7,7,37,3,2,23,0,2,1,4,3,3,4,No
+599,41,Male,Single,Associate's Degree,Life Sciences,Sales,Sales Executive,2,6230,No,None,10,14,3,1,10,16,7,3,14,0,2,4,4,3,3,3,No
+600,35,Male,Married,Bachelor's Degree,Marketing,Sales,Sales Executive,2,4717,No,Rarely,1,11,9,6,9,15,9,2,11,0,1,2,3,3,3,3,No
+601,40,Female,Single,Bachelor's Degree,Life Sciences,R&D,Manufacturing Director,4,13237,No,Rarely,6,20,6,5,13,22,7,3,15,0,2,2,3,3,3,3,No
+602,39,Female,Married,High School,Life Sciences,R&D,Team Lead,1,3755,No,Frequently,8,8,3,0,7,8,1,3,11,1,2,3,1,3,3,3,No
+604,31,Male,Single,High School,Life Sciences,Sales,Sales Executive,2,6582,Yes,Rarely,2,6,5,0,5,10,4,2,13,0,2,2,3,4,3,3,No
+605,42,Male,Married,Bachelor's Degree,Medical,R&D,Manufacturing Director,3,7406,Yes,Rarely,24,10,9,5,8,10,1,5,21,1,3,4,4,2,3,4,No
+606,45,Male,Married,Bachelor's Degree,Other,Sales,Sales Executive,2,4805,No,Rarely,2,8,7,3,7,9,0,3,19,1,3,4,2,4,3,3,No
+608,26,Female,Divorced,Master's Degree,Life Sciences,HR,Human Resources,1,2741,Yes,Frequently,17,7,7,1,0,8,0,2,11,1,2,2,2,2,3,3,Yes
+611,29,Male,Divorced,Bachelor's Degree,Technical Degree,R&D,Manufacturing Director,2,4262,No,Rarely,19,3,2,1,2,8,4,2,12,2,4,4,2,4,3,3,No
+612,33,Female,Divorced,Doctoral Degree,Medical,R&D,Customer Service Specialist,4,16184,No,Rarely,1,6,1,0,5,10,4,2,19,1,3,1,3,3,4,3,No
+613,31,Male,Divorced,Bachelor's Degree,Life Sciences,Sales,Store Manager,3,11557,No,Rarely,7,5,4,0,1,10,9,3,21,1,2,3,3,2,2,4,No
+614,18,Male,Single,Bachelor's Degree,Marketing,Sales,Sales Representative,1,1878,Yes,Frequently,5,0,0,0,0,0,1,3,14,0,1,2,4,3,3,3,Yes
+615,40,Male,Divorced,Bachelor's Degree,Other,Sales,Sales Executive,3,10932,No,None,28,1,0,0,1,20,3,2,15,1,3,3,3,3,1,3,No
+616,41,Female,Single,Master's Degree,Other,R&D,Operations Analyst,2,6811,Yes,None,2,8,7,0,7,10,2,3,17,0,3,1,1,3,2,3,No
+618,26,Male,Divorced,Associate's Degree,Medical,Sales,Sales Executive,2,4306,No,Rarely,29,0,0,0,0,8,5,5,12,2,3,1,1,3,3,3,No
+620,35,Female,Single,Bachelor's Degree,Medical,Sales,Sales Executive,2,4859,No,Rarely,1,5,4,0,3,5,1,3,16,0,3,1,4,3,3,3,No
+621,34,Male,Single,Master's Degree,Life Sciences,Sales,Sales Executive,2,5337,No,Rarely,21,10,7,5,7,10,1,3,12,0,2,4,4,3,4,3,No
+622,26,Male,Single,Bachelor's Degree,Technical Degree,R&D,Team Lead,1,2340,Yes,Rarely,24,1,0,0,0,1,1,3,18,0,4,4,2,1,1,3,Yes
+623,37,Female,Single,Bachelor's Degree,Technical Degree,R&D,Manufacturing Director,3,7491,No,Rarely,1,6,5,1,2,12,4,3,17,0,4,4,4,4,3,3,No
+624,46,Female,Married,High School,Medical,R&D,Operations Analyst,3,10527,No,Frequently,18,2,2,1,2,28,5,3,11,0,3,1,4,2,3,3,No
+625,41,Female,Married,Doctoral Degree,Life Sciences,Sales,Store Manager,4,16595,No,Rarely,2,18,16,11,8,22,7,2,16,1,2,2,2,3,3,3,No
+626,37,Male,Divorced,Master's Degree,Medical,Sales,Sales Executive,3,8834,No,None,9,9,5,7,7,9,1,6,13,1,3,1,4,3,3,3,No
+630,52,Male,Divorced,Associate's Degree,Technical Degree,R&D,Data Scientist,2,5577,Yes,Rarely,6,10,9,6,9,18,3,3,12,2,4,4,2,3,3,3,No
+631,32,Male,Married,Master's Degree,Other,Sales,Sales Executive,2,4707,No,None,11,4,2,1,2,6,8,2,12,0,3,4,4,3,4,3,Yes
+632,24,Male,Married,Bachelor's Degree,Medical,Sales,Sales Representative,1,2400,No,Frequently,24,2,2,2,1,3,0,3,13,2,4,4,3,3,3,3,No
+634,38,Female,Married,Bachelor's Degree,Medical,R&D,Operations Analyst,2,9824,No,Rarely,10,1,0,0,0,18,3,4,19,1,3,3,3,3,3,3,No
+635,37,Female,Married,Master's Degree,Life Sciences,R&D,Manufacturing Director,2,6447,No,Rarely,1,6,5,4,3,8,6,2,12,1,2,2,2,2,3,3,No
+638,49,Male,Divorced,Master's Degree,Life Sciences,R&D,Customer Service Specialist,5,19502,Yes,Rarely,18,31,9,0,9,31,1,5,17,1,2,4,3,3,2,3,No
+639,24,Male,Married,Bachelor's Degree,Medical,R&D,Data Scientist,1,2725,Yes,Rarely,23,6,5,1,4,6,1,3,11,2,4,2,2,3,4,3,No
+641,26,Male,Married,Associate's Degree,Marketing,Sales,Sales Executive,2,6272,No,Rarely,28,5,3,1,4,6,1,5,20,2,1,1,4,4,3,4,No
+643,24,Male,Married,Associate's Degree,Other,R&D,Team Lead,1,2127,No,Rarely,17,1,0,0,0,1,1,2,21,1,3,4,4,3,2,4,No
+644,50,Male,Married,Bachelor's Degree,Medical,HR,Store Manager,5,18200,No,Frequently,3,32,5,10,7,32,1,2,11,1,3,1,3,3,3,3,No
+645,25,Male,Married,High School,Medical,Sales,Sales Representative,1,2096,No,Rarely,13,7,4,0,6,7,1,1,11,0,3,2,3,3,3,3,No
+647,24,Female,Married,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,2886,Yes,Frequently,7,6,3,1,2,6,1,4,16,1,2,1,4,3,3,3,Yes
+648,30,Male,Married,Master's Degree,Life Sciences,Sales,Sales Representative,1,2033,No,Frequently,12,1,0,0,0,1,1,2,18,1,2,2,3,4,2,3,Yes
+649,34,Male,Married,Associate's Degree,Life Sciences,R&D,Data Scientist,1,3622,Yes,Rarely,1,6,5,1,3,6,1,3,13,1,2,2,4,3,2,3,No
+650,31,Male,Divorced,Master's Degree,Medical,Sales,Sales Executive,2,4233,No,Rarely,13,3,1,1,2,9,2,2,17,0,3,2,3,1,3,3,Yes
+652,35,Male,Single,Associate's Degree,Other,R&D,Team Lead,2,3681,No,Rarely,25,3,2,0,2,9,4,3,14,0,4,1,4,3,2,3,No
+653,31,Male,Divorced,Master's Degree,Medical,Sales,Sales Executive,2,5460,No,Rarely,6,7,7,5,7,13,4,4,22,2,4,1,4,4,4,4,No
+655,27,Female,Divorced,Master's Degree,Medical,R&D,Data Scientist,1,2187,No,Rarely,6,5,3,0,3,6,0,5,12,2,3,1,3,2,2,3,No
+656,37,Male,Married,Bachelor's Degree,Marketing,Sales,Sales Executive,2,9602,Yes,Rarely,2,3,0,1,0,17,4,3,11,1,1,4,3,2,3,3,No
+657,20,Female,Single,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2836,No,Rarely,1,1,0,0,0,1,1,0,13,0,2,4,4,4,2,3,No
+659,42,Female,Married,Master's Degree,Life Sciences,R&D,Operations Analyst,2,4089,No,Rarely,2,10,2,2,2,10,1,4,13,2,2,3,2,3,3,3,No
+661,43,Male,Divorced,Master's Degree,Other,R&D,Customer Service Specialist,4,16627,Yes,Rarely,6,1,0,0,0,21,4,3,14,1,4,2,3,2,2,3,No
+662,38,Female,Single,High School,Life Sciences,R&D,Data Scientist,1,2619,No,Rarely,1,0,0,0,0,8,3,3,17,0,2,3,4,2,3,3,No
+663,43,Male,Divorced,Doctoral Degree,Medical,R&D,Team Lead,2,5679,Yes,Frequently,9,8,7,4,7,10,3,3,13,1,3,4,2,3,3,3,No
+664,48,Female,Married,Master's Degree,Life Sciences,R&D,Store Manager,4,15402,No,Rarely,1,3,2,0,2,21,7,3,11,1,2,4,1,1,2,3,No
+665,44,Female,Single,Master's Degree,Life Sciences,HR,Human Resources,2,5985,No,Rarely,1,2,2,0,2,10,4,1,11,0,2,1,2,4,2,3,No
+666,34,Female,Divorced,Bachelor's Degree,Technical Degree,Sales,Sales Representative,1,2579,Yes,Rarely,14,8,2,0,6,8,1,3,18,2,4,4,4,3,3,3,No
+667,27,Male,Divorced,High School,Marketing,Sales,Sales Representative,1,3041,No,Rarely,2,4,3,0,2,5,0,3,11,1,1,3,2,3,3,3,Yes
+669,21,Male,Single,High School,Technical Degree,Sales,Sales Representative,1,3447,No,Rarely,22,3,2,1,2,3,1,2,11,0,4,4,3,3,3,3,No
+671,44,Male,Married,Master's Degree,Other,R&D,Store Manager,5,19513,Yes,Rarely,3,2,2,0,1,26,4,2,12,1,4,4,1,4,3,3,No
+675,22,Male,Married,High School,Medical,R&D,Data Scientist,1,2773,No,Rarely,6,2,2,2,2,3,0,3,20,0,3,1,4,3,3,4,No
+677,33,Male,Divorced,Master's Degree,Marketing,Sales,Sales Executive,2,7104,No,Rarely,8,5,0,1,2,6,0,3,12,0,1,3,4,3,3,3,No
+679,32,Female,Married,Master's Degree,Life Sciences,R&D,Data Scientist,2,6322,Yes,Rarely,9,6,4,0,5,6,1,2,12,1,2,1,4,2,3,3,No
+680,30,Female,Divorced,Bachelor's Degree,Medical,R&D,Data Scientist,1,2083,No,Frequently,3,1,0,0,0,1,1,2,20,1,3,3,3,3,3,4,No
+682,53,Female,Single,High School,Medical,Sales,Sales Executive,2,8381,No,Rarely,1,14,7,8,10,18,7,2,20,0,3,4,4,4,3,4,No
+683,34,Male,Married,Doctoral Degree,Life Sciences,R&D,Data Scientist,1,2691,No,Rarely,1,10,9,8,8,10,1,4,12,1,2,2,4,2,3,3,No
+684,45,Female,Married,Master's Degree,Life Sciences,Sales,Sales Executive,2,4286,No,Frequently,26,1,1,0,0,5,2,4,14,2,2,1,4,3,3,3,Yes
+686,26,Female,Married,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,2659,Yes,Rarely,6,3,2,0,2,3,1,2,13,1,2,3,3,3,3,3,No
+689,37,Male,Married,Bachelor's Degree,Other,R&D,Manufacturing Director,3,9434,No,Rarely,3,10,7,7,8,10,1,2,15,1,3,3,3,3,3,3,No
+690,29,Female,Married,Associate's Degree,Medical,Sales,Sales Executive,2,5561,No,Rarely,3,6,0,1,2,6,1,5,14,1,3,2,1,2,3,3,No
+691,35,Male,Single,Master's Degree,Life Sciences,R&D,Data Scientist,2,6646,No,Rarely,6,17,11,11,8,17,1,3,13,0,2,2,2,3,1,3,No
+692,33,Male,Divorced,Bachelor's Degree,Life Sciences,R&D,Operations Analyst,2,7725,No,Frequently,6,13,11,4,7,15,3,2,23,1,2,3,3,1,3,4,No
+698,54,Male,Married,Master's Degree,Medical,HR,Human Resources,3,10725,No,Rarely,19,9,7,7,1,16,2,1,15,1,3,3,3,4,3,3,No
+699,36,Male,Divorced,Associate's Degree,Medical,R&D,Manufacturing Director,2,8847,Yes,Rarely,9,3,2,0,2,13,2,2,11,1,3,2,3,3,2,3,No
+700,27,Male,Single,Master's Degree,Medical,R&D,Data Scientist,1,2045,No,Rarely,3,4,2,1,1,5,0,0,13,0,4,1,4,3,2,3,No
+701,20,Male,Single,High School,Medical,R&D,Data Scientist,1,1009,Yes,Rarely,10,1,0,1,1,1,1,5,11,0,3,4,4,3,3,3,Yes
+702,33,Male,Single,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,3348,Yes,Frequently,3,10,8,9,7,10,1,3,11,0,2,1,1,3,3,3,Yes
+704,35,Male,Married,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,1281,No,None,3,1,0,0,0,1,1,3,18,2,2,3,3,3,2,3,No
+705,23,Male,Married,Bachelor's Degree,Medical,R&D,Data Scientist,1,2819,No,Rarely,4,3,2,0,2,5,2,3,16,1,3,1,1,4,4,3,No
+707,25,Male,Married,Bachelor's Degree,Life Sciences,Sales,Sales Executive,2,4851,No,Rarely,8,3,2,1,2,4,0,4,22,1,2,4,3,3,4,4,No
+709,38,Female,Single,Master's Degree,Marketing,Sales,Sales Executive,2,4028,No,Rarely,7,7,7,0,5,8,0,2,20,0,1,4,1,3,2,4,No
+710,29,Male,Divorced,Master's Degree,Life Sciences,R&D,Data Scientist,1,2720,No,Frequently,1,10,7,2,8,10,1,5,18,1,4,2,4,3,1,3,No
+712,48,Male,Married,High School,Marketing,Sales,Sales Executive,2,8120,No,Rarely,2,2,2,2,2,12,3,3,12,0,1,2,4,3,4,3,No
+714,27,Female,Divorced,High School,Medical,Sales,Sales Executive,2,4647,Yes,Frequently,3,6,5,0,4,6,1,3,20,2,4,4,2,3,4,4,No
+715,37,Male,Single,Associate's Degree,Life Sciences,R&D,Data Scientist,1,4680,No,Rarely,10,1,0,0,0,4,3,2,17,0,4,4,1,3,4,3,No
+716,50,Male,Married,High School,Medical,R&D,Team Lead,1,3221,Yes,Rarely,28,20,8,3,8,20,1,3,11,3,3,4,3,3,4,3,No
+717,34,Female,Single,Bachelor's Degree,Medical,R&D,Operations Analyst,3,8621,No,Rarely,9,8,7,7,7,9,1,3,14,0,3,4,2,4,2,3,No
+720,24,Female,Single,Associate's Degree,Life Sciences,Sales,Sales Executive,2,4577,No,Rarely,3,2,2,2,0,4,9,3,14,0,3,1,1,3,3,3,Yes
+721,39,Female,Single,Master's Degree,Technical Degree,R&D,Operations Analyst,2,4553,No,Rarely,2,20,7,11,10,20,1,4,11,0,4,4,1,3,2,3,No
+722,32,Male,Single,Bachelor's Degree,Marketing,Sales,Sales Executive,2,5396,No,Rarely,10,10,7,0,8,10,1,2,12,0,1,4,4,2,3,3,No
+723,50,Male,Married,Associate's Degree,Technical Degree,Sales,Sales Executive,2,6796,Yes,Frequently,8,4,3,1,3,18,3,4,14,1,4,4,1,3,3,3,Yes
+724,38,Female,Single,Master's Degree,Life Sciences,R&D,Operations Analyst,2,7625,No,Rarely,1,9,7,1,8,10,0,4,13,0,4,2,3,2,4,3,No
+725,27,Female,Married,Associate's Degree,Life Sciences,R&D,Manufacturing Director,3,7412,No,Rarely,1,9,7,0,7,9,1,3,11,0,3,3,4,3,3,3,No
+727,32,Female,Single,Associate's Degree,Life Sciences,R&D,Customer Service Specialist,3,11159,No,Rarely,3,7,7,7,7,10,3,6,15,0,4,3,4,3,3,3,No
+728,47,Male,Single,Master's Degree,Marketing,Sales,Sales Executive,2,4960,No,Rarely,14,7,7,1,7,20,2,2,12,0,1,4,4,3,3,3,No
+729,40,Male,Married,Master's Degree,Life Sciences,Sales,Sales Executive,3,10475,Yes,Frequently,5,18,13,1,12,20,5,2,21,1,3,4,3,3,2,4,No
+730,53,Male,Married,Bachelor's Degree,Life Sciences,R&D,Customer Service Specialist,4,14814,No,Rarely,7,5,1,1,3,32,3,3,19,0,3,3,3,3,4,3,No
+731,41,Male,Divorced,Master's Degree,Human Resources,HR,Store Manager,5,19141,No,Rarely,10,21,6,12,6,23,3,2,15,3,4,2,2,2,2,3,No
+732,60,Male,Single,Master's Degree,Marketing,Sales,Sales Executive,2,5405,No,Rarely,16,2,2,2,2,10,8,1,14,0,1,1,4,3,3,3,No
+733,27,Male,Divorced,Associate's Degree,Life Sciences,R&D,Manufacturing Director,3,8793,No,Frequently,10,9,7,1,7,9,1,4,21,2,3,4,3,2,3,4,No
+734,41,Male,Married,Bachelor's Degree,Human Resources,HR,Store Manager,5,19189,No,Rarely,1,22,7,2,10,22,1,3,12,1,3,4,2,3,2,3,No
+738,50,Male,Married,Master's Degree,Marketing,Sales,Sales Representative,1,3875,No,Rarely,8,2,2,2,2,4,7,2,15,1,1,4,4,3,3,3,No
+741,28,Female,Single,Associate's Degree,Life Sciences,R&D,Data Scientist,1,2216,Yes,Rarely,1,7,7,3,7,10,7,4,13,0,3,1,4,3,1,3,Yes
+742,36,Female,Married,Bachelor's Degree,Life Sciences,R&D,Customer Service Specialist,3,11713,No,None,8,8,7,0,5,10,9,2,14,1,3,1,1,3,4,3,No
+743,38,Female,Single,Bachelor's Degree,Life Sciences,R&D,Manufacturing Director,3,7861,Yes,Rarely,1,1,0,0,0,10,4,4,14,0,3,3,4,4,3,3,No
+744,44,Male,Single,Bachelor's Degree,Medical,R&D,Team Lead,1,3708,No,None,24,5,2,1,4,9,2,5,14,0,3,1,3,3,1,3,No
+746,47,Female,Divorced,Bachelor's Degree,Medical,Sales,Sales Executive,4,13770,Yes,Frequently,3,22,2,11,13,28,9,2,12,2,3,4,4,2,3,3,No
+747,30,Male,Divorced,Doctoral Degree,Marketing,Sales,Sales Executive,2,5304,No,Rarely,27,8,7,7,7,10,7,2,23,1,1,3,4,2,3,4,No
+749,29,Male,Single,Bachelor's Degree,Life Sciences,Sales,Sales Representative,1,2642,No,Rarely,10,1,0,0,0,1,1,6,11,0,3,3,3,3,3,3,No
+752,42,Male,Divorced,Bachelor's Degree,Medical,R&D,Data Scientist,1,2759,Yes,Frequently,19,2,2,2,2,7,6,2,12,0,3,3,4,3,4,3,Yes
+754,43,Male,Married,Bachelor's Degree,Life Sciences,Sales,Sales Executive,2,6804,No,Frequently,15,2,2,2,2,7,3,5,18,1,4,4,3,3,2,3,No
+757,34,Female,Single,Associate's Degree,Medical,R&D,Operations Analyst,2,6142,No,Rarely,8,5,1,4,3,10,3,2,11,0,3,2,4,3,3,3,No
+758,23,Male,Married,High School,Medical,R&D,Team Lead,1,2500,No,Rarely,9,4,3,0,2,5,1,2,14,1,3,2,4,4,3,3,No
+760,39,Female,Married,Bachelor's Degree,Human Resources,HR,Human Resources,2,6389,No,Rarely,3,8,3,3,6,12,9,3,15,1,3,3,3,1,4,3,No
+762,56,Male,Married,Bachelor's Degree,Medical,R&D,Operations Analyst,4,11103,No,Rarely,9,10,7,1,1,30,7,1,11,0,4,3,3,2,3,3,No
+763,40,Female,Single,High School,Medical,R&D,Data Scientist,1,2342,Yes,Rarely,2,4,2,2,3,5,0,2,20,0,4,4,4,2,2,4,No
+764,27,Female,Single,Bachelor's Degree,Medical,R&D,Operations Analyst,2,6811,No,Rarely,7,7,6,0,7,9,8,2,19,0,3,4,1,1,2,3,No
+766,29,Male,Divorced,Bachelor's Degree,Marketing,Sales,Sales Representative,1,2297,No,Rarely,10,2,2,2,2,2,1,2,14,2,2,4,4,3,3,3,No
+769,53,Male,Single,Bachelor's Degree,Life Sciences,R&D,Team Lead,2,2450,No,Rarely,6,2,2,2,2,19,2,4,17,0,4,4,4,3,3,3,No
+771,35,Female,Divorced,Master's Degree,Life Sciences,R&D,Operations Analyst,2,5093,No,None,2,1,0,0,0,16,2,2,11,1,1,4,1,4,3,3,No
+772,32,Male,Married,Master's Degree,Life Sciences,R&D,Team Lead,2,5309,No,Frequently,24,10,8,4,7,10,1,2,15,2,1,1,4,3,3,3,No
+773,38,Male,Married,Doctoral Degree,Medical,R&D,Data Scientist,1,3057,Yes,Rarely,2,1,0,0,1,6,6,0,13,1,3,4,2,1,3,3,No
+775,34,Female,Divorced,Doctoral Degree,Life Sciences,R&D,Manufacturing Director,2,5121,No,Rarely,8,0,0,0,0,7,3,3,14,1,1,2,3,3,3,3,No
+776,52,Male,Married,Master's Degree,Marketing,Sales,Store Manager,4,16856,No,Rarely,3,34,6,1,16,34,1,3,11,0,2,3,1,4,2,3,No
+780,33,Male,Single,Master's Degree,Other,R&D,Data Scientist,1,2686,Yes,Rarely,1,10,9,7,8,10,1,2,13,0,4,4,3,2,3,3,Yes
+781,25,Female,Single,High School,Medical,Sales,Sales Executive,2,6180,No,Rarely,26,6,5,1,4,6,1,5,23,0,4,3,2,2,3,4,No
+783,45,Male,Single,Associate's Degree,Technical Degree,Sales,Sales Representative,2,6632,No,Rarely,2,8,7,3,1,9,0,3,13,0,4,4,1,3,1,3,No
+784,23,Male,Single,High School,Medical,R&D,Data Scientist,1,3505,No,Rarely,10,2,2,0,2,2,1,3,18,0,3,1,4,3,4,3,No
+785,47,Female,Single,Associate's Degree,Life Sciences,Sales,Sales Executive,2,6397,Yes,Frequently,27,5,4,1,3,8,4,2,12,0,1,2,4,3,4,3,Yes
+786,34,Male,Single,Bachelor's Degree,Other,Sales,Sales Executive,2,6274,No,Rarely,2,6,5,1,4,6,1,5,22,0,4,4,3,3,3,4,No
+787,55,Male,Married,Bachelor's Degree,Medical,R&D,Store Manager,5,19859,Yes,Rarely,2,5,2,1,4,24,5,2,13,1,3,4,4,3,3,3,Yes
+789,36,Male,Single,Master's Degree,Life Sciences,Sales,Sales Executive,3,7587,No,None,8,10,7,0,9,10,1,1,15,0,1,1,2,3,2,3,No
+791,52,Male,Married,Master's Degree,Medical,R&D,Data Scientist,1,4258,No,None,19,4,3,1,2,5,0,3,18,1,4,4,1,3,3,3,No
+792,26,Female,Divorced,Associate's Degree,Life Sciences,R&D,Team Lead,1,4364,No,Frequently,1,2,2,2,0,5,3,2,14,1,1,1,1,3,1,3,No
+793,29,Female,Married,Bachelor's Degree,Medical,R&D,Operations Analyst,2,4335,No,Rarely,27,8,7,1,1,11,4,3,12,1,3,2,1,2,3,3,No
+796,26,Male,Single,Bachelor's Degree,Technical Degree,Sales,Sales Executive,2,5326,No,Rarely,8,4,3,1,2,6,6,2,17,0,4,4,3,2,2,3,Yes
+797,34,Female,Single,Master's Degree,Life Sciences,R&D,Data Scientist,1,3280,No,Rarely,1,4,2,1,3,10,2,2,16,0,1,2,3,3,4,3,No
+799,54,Female,Divorced,Master's Degree,Medical,R&D,Manufacturing Director,2,5485,Yes,Rarely,19,5,3,1,4,9,9,4,11,2,3,4,2,3,3,3,No
+800,27,Male,Married,High School,Marketing,Sales,Sales Executive,2,4342,No,Frequently,8,4,2,1,1,5,0,3,19,1,2,3,2,3,3,3,No
+802,37,Female,Divorced,High School,Life Sciences,R&D,Data Scientist,1,2782,Yes,Rarely,10,5,3,4,3,6,0,3,13,2,1,4,2,2,3,3,No
+803,38,Female,Single,Master's Degree,Life Sciences,R&D,Manufacturing Director,2,5980,Yes,Frequently,2,15,7,4,12,17,6,2,12,0,1,1,4,3,4,3,No
+804,34,Female,Single,Master's Degree,Medical,R&D,Data Scientist,1,4381,No,Rarely,2,6,5,1,3,6,1,3,11,0,3,3,3,3,2,3,No
+805,35,Female,Married,Master's Degree,Life Sciences,Sales,Sales Representative,1,2572,No,Rarely,8,3,2,0,2,3,1,1,16,1,1,1,2,2,3,3,No
+806,30,Male,Married,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,3833,No,Rarely,1,2,2,0,2,7,3,2,21,2,1,4,3,3,1,4,No
+807,40,Female,Married,Associate's Degree,Medical,R&D,Operations Analyst,2,4244,No,Frequently,2,8,7,3,7,8,1,2,24,1,3,3,4,3,4,4,No
+808,34,Female,Married,Associate's Degree,Life Sciences,Sales,Sales Executive,2,6500,No,Rarely,8,3,2,1,2,6,5,1,17,1,1,3,2,3,3,3,No
+809,42,Male,Divorced,Bachelor's Degree,Life Sciences,R&D,Store Manager,5,18430,No,Frequently,8,24,7,14,9,24,1,4,13,1,1,2,2,2,3,3,No
+811,23,Male,Married,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,1601,Yes,Rarely,6,0,0,0,0,1,1,2,21,2,1,3,3,3,4,4,Yes
+812,24,Male,Divorced,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,2694,No,None,9,1,0,0,0,1,1,4,11,3,1,3,3,3,2,3,No
+813,52,Female,Married,Master's Degree,Life Sciences,R&D,Team Lead,2,3149,No,Rarely,11,5,2,1,4,9,8,3,20,1,1,4,2,3,3,4,No
+815,50,Male,Married,Bachelor's Degree,Medical,R&D,Customer Service Specialist,4,17639,No,Rarely,2,4,3,0,3,30,5,3,16,0,3,3,4,3,3,3,No
+816,29,Female,Married,Associate's Degree,Life Sciences,R&D,Team Lead,1,2319,Yes,Rarely,1,1,0,0,0,1,1,1,11,1,1,2,4,3,2,3,Yes
+817,33,Male,Married,Bachelor's Degree,Medical,R&D,Customer Service Specialist,3,11691,No,Rarely,7,13,9,3,7,14,0,3,11,0,3,3,4,4,3,3,No
+819,33,Female,Single,Bachelor's Degree,Marketing,Sales,Sales Executive,2,5324,No,Rarely,16,3,2,0,2,6,5,3,15,0,2,1,3,3,3,3,Yes
+820,47,Female,Married,Associate's Degree,Other,R&D,Store Manager,4,16752,Yes,Rarely,2,26,14,3,0,26,1,3,11,1,4,3,3,2,3,3,No
+823,36,Female,Married,Bachelor's Degree,Other,R&D,Manufacturing Director,2,5228,No,Rarely,1,9,7,0,5,10,0,2,15,1,3,3,1,3,3,3,No
+824,29,Male,Married,Associate's Degree,Life Sciences,R&D,Data Scientist,1,2700,No,Rarely,23,10,7,0,7,10,1,3,24,1,1,3,3,3,4,4,No
+825,58,Male,Single,Master's Degree,Life Sciences,R&D,Customer Service Specialist,5,19246,Yes,Rarely,2,31,15,13,8,40,7,2,12,0,1,4,4,3,3,3,Yes
+826,35,Female,Single,Master's Degree,Life Sciences,R&D,Data Scientist,1,2506,No,Rarely,1,2,2,2,2,7,3,0,13,0,1,4,3,3,4,3,No
+827,42,Female,Married,Associate's Degree,Life Sciences,R&D,Manufacturing Director,2,6062,Yes,Rarely,1,4,3,0,2,8,9,4,13,1,1,4,4,3,2,3,No
+828,28,Male,Single,Master's Degree,Medical,R&D,Data Scientist,1,4382,No,Rarely,2,2,2,2,1,5,6,3,17,0,3,3,4,2,3,3,Yes
+829,36,Male,Married,Bachelor's Degree,Human Resources,HR,Human Resources,1,2143,No,Rarely,13,5,2,0,4,8,4,2,13,1,3,3,2,3,3,3,No
+830,32,Female,Married,Bachelor's Degree,Life Sciences,R&D,Manufacturing Director,2,6162,No,Rarely,4,14,13,6,8,14,1,3,12,1,1,3,3,3,2,3,No
+832,40,Male,Single,Master's Degree,Medical,R&D,Team Lead,2,5094,No,Frequently,16,1,0,0,0,10,6,6,14,0,3,1,4,3,2,3,No
+833,30,Female,Single,Bachelor's Degree,Medical,R&D,Manufacturing Director,2,6877,Yes,Rarely,2,0,0,0,0,12,5,4,24,0,4,3,2,2,2,4,No
+834,45,Female,Single,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2274,No,Rarely,2,1,0,0,0,1,1,3,14,0,1,2,4,3,2,3,No
+836,42,Male,Married,Bachelor's Degree,Life Sciences,R&D,Manufacturing Director,2,4434,No,Rarely,29,9,8,7,8,10,1,3,13,1,1,2,4,2,3,3,No
+837,38,Male,Divorced,Bachelor's Degree,Life Sciences,R&D,Operations Analyst,2,6288,No,Frequently,12,4,3,1,2,13,2,3,15,1,1,1,3,2,2,3,No
+838,34,Female,Single,Master's Degree,Life Sciences,R&D,Data Scientist,1,2553,No,Frequently,16,5,2,1,3,6,1,3,16,0,1,3,3,3,2,3,No
+840,49,Female,Married,Bachelor's Degree,Marketing,Sales,Sales Executive,3,7654,No,Rarely,11,9,8,7,7,9,1,3,18,2,2,3,1,4,3,3,Yes
+842,55,Male,Single,High School,Medical,Sales,Sales Executive,2,5160,No,Rarely,2,9,7,7,3,12,4,3,16,0,4,3,3,2,3,3,Yes
+843,43,Male,Married,Associate's Degree,Life Sciences,R&D,Customer Service Specialist,4,17159,No,Rarely,14,4,1,1,0,22,6,3,24,1,1,2,3,3,3,4,No
+844,27,Male,Divorced,High School,Technical Degree,R&D,Customer Service Specialist,3,12808,Yes,Rarely,5,9,8,0,8,9,1,3,16,1,4,4,2,3,2,3,No
+845,35,Male,Single,Bachelor's Degree,Other,R&D,Manufacturing Director,3,10221,No,Rarely,7,8,5,1,6,17,3,3,21,0,3,3,2,4,3,4,No
+846,28,Female,Married,Master's Degree,Marketing,Sales,Sales Executive,2,4779,Yes,Rarely,2,8,7,7,5,8,1,2,20,0,2,2,1,3,3,4,No
+847,34,Male,Married,Associate's Degree,Human Resources,HR,Human Resources,1,3737,No,Rarely,3,3,2,0,2,4,0,1,19,1,4,3,3,1,3,3,No
+848,26,Female,Married,Associate's Degree,Medical,R&D,Data Scientist,1,2366,Yes,Frequently,5,8,7,1,7,8,1,2,14,1,3,3,1,3,2,3,Yes
+850,27,Male,Married,Bachelor's Degree,Medical,R&D,Data Scientist,1,1706,No,None,3,0,0,0,0,0,1,6,11,3,4,4,3,2,3,3,No
+851,51,Female,Married,Master's Degree,Marketing,Sales,Store Manager,4,16307,No,Rarely,26,20,6,4,17,29,2,2,14,1,2,1,3,2,3,3,No
+852,44,Male,Single,Bachelor's Degree,Medical,R&D,Operations Analyst,2,5933,No,Rarely,4,5,2,2,3,10,9,2,12,0,3,4,4,2,3,3,No
+854,25,Male,Single,High School,Medical,R&D,Data Scientist,1,3424,No,Rarely,2,4,3,0,1,6,7,3,13,0,3,1,3,2,4,3,No
+855,33,Male,Divorced,Bachelor's Degree,Medical,Sales,Sales Executive,2,4037,No,Rarely,1,9,8,0,8,9,1,5,22,1,3,1,1,3,4,4,No
+856,35,Female,Single,High School,Medical,R&D,Data Scientist,1,2559,No,Rarely,27,6,5,1,1,6,1,3,11,0,3,3,4,2,2,3,No
+857,36,Male,Married,Associate's Degree,Life Sciences,Sales,Sales Executive,2,6201,Yes,Rarely,1,18,14,4,11,18,1,1,14,1,1,2,4,2,3,3,No
+859,32,Male,Divorced,Master's Degree,Life Sciences,Sales,Sales Executive,2,4403,No,Rarely,13,5,2,0,3,8,2,3,11,1,1,2,3,2,3,3,No
+861,30,Male,Divorced,Master's Degree,Life Sciences,R&D,Data Scientist,1,3761,No,Frequently,5,5,4,0,3,10,9,3,12,1,1,2,2,2,2,3,No
+862,53,Female,Married,Associate's Degree,Marketing,Sales,Sales Executive,3,10934,Yes,Rarely,7,5,2,0,4,35,7,3,18,1,2,1,4,3,2,3,No
+864,45,Male,Divorced,Bachelor's Degree,Marketing,Sales,Sales Executive,3,10761,Yes,Rarely,9,5,4,0,2,18,4,2,12,1,2,4,3,3,3,3,No
+865,32,Female,Married,Associate's Degree,Medical,R&D,Data Scientist,2,5175,No,Rarely,8,5,3,1,3,9,5,3,12,1,3,3,3,2,4,3,No
+867,52,Female,Married,Master's Degree,Medical,R&D,Manufacturing Director,4,13826,No,Frequently,25,9,8,0,0,31,3,3,22,0,4,3,3,3,2,4,No
+868,37,Male,Divorced,Master's Degree,Marketing,Sales,Sales Executive,2,6334,No,Rarely,16,1,0,0,0,9,4,2,19,2,2,4,4,3,2,3,No
+869,28,Male,Divorced,Associate's Degree,Medical,HR,Human Resources,1,4936,No,Rarely,8,5,1,0,4,6,1,6,13,1,4,2,4,3,2,3,No
+872,22,Male,Married,Associate's Degree,Life Sciences,R&D,Manufacturing Director,2,4775,No,Rarely,1,2,2,2,2,4,6,2,22,2,1,4,1,1,2,4,No
+874,44,Male,Married,Master's Degree,Life Sciences,R&D,Team Lead,1,2818,Yes,Rarely,8,3,2,0,2,10,2,2,24,1,1,1,3,2,4,4,No
+875,42,Male,Single,High School,Medical,R&D,Data Scientist,1,2515,Yes,Frequently,2,2,1,2,2,8,5,2,14,0,4,2,4,3,3,3,No
+878,36,Male,Married,Bachelor's Degree,Life Sciences,HR,Human Resources,1,2342,No,Rarely,8,5,4,0,3,6,0,3,21,0,1,1,3,3,2,4,No
+879,25,Male,Married,High School,Other,Sales,Sales Executive,2,4194,Yes,Rarely,3,5,3,0,3,5,1,3,18,0,3,3,4,3,3,3,No
+880,35,Female,Married,Bachelor's Degree,Life Sciences,R&D,Manufacturing Director,3,10685,Yes,Rarely,9,17,14,5,15,17,1,2,20,1,1,4,2,3,2,4,No
+881,35,Female,Divorced,Master's Degree,Life Sciences,R&D,Data Scientist,1,2022,Yes,Frequently,25,10,2,7,8,10,1,3,19,1,1,4,1,2,3,3,Yes
+882,32,Male,Divorced,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,2314,No,None,1,3,0,0,2,4,0,2,12,1,1,4,2,3,3,3,No
+885,25,Male,Married,High School,Marketing,Sales,Sales Executive,2,4256,No,Rarely,4,5,2,0,3,5,1,1,12,0,2,3,1,4,2,3,No
+887,49,Female,Married,Bachelor's Degree,Technical Degree,R&D,Data Scientist,1,3580,No,Rarely,1,4,2,0,2,7,2,2,16,1,4,4,2,3,3,3,No
+888,24,Male,Married,High School,Life Sciences,R&D,Team Lead,1,3162,No,None,4,5,2,3,4,6,0,2,17,0,1,1,4,2,2,3,No
+889,32,Male,Married,Associate's Degree,Life Sciences,Sales,Sales Executive,2,6524,No,Frequently,5,10,8,5,3,10,1,3,14,1,1,2,4,3,3,3,No
+893,38,Male,Married,Bachelor's Degree,Marketing,Sales,Sales Representative,1,2899,No,Rarely,9,2,2,1,2,3,0,3,19,1,2,2,4,3,2,3,No
+894,42,Female,Married,Bachelor's Degree,Life Sciences,R&D,Team Lead,2,5231,Yes,Rarely,3,5,3,1,3,17,2,1,13,1,1,3,2,2,4,3,No
+895,31,Male,Married,Master's Degree,Life Sciences,R&D,Data Scientist,1,2356,Yes,Rarely,11,6,4,0,2,8,3,2,19,1,1,4,2,3,3,3,No
+896,29,Female,Divorced,Bachelor's Degree,Medical,Sales,Sales Representative,1,2800,Yes,Rarely,1,3,2,0,2,5,6,3,19,3,3,2,3,3,2,3,Yes
+897,53,Male,Married,Bachelor's Degree,Marketing,Sales,Sales Executive,4,11836,No,Rarely,8,2,0,2,2,28,5,3,14,1,2,1,3,3,3,3,No
+899,35,Male,Married,Bachelor's Degree,Technical Degree,R&D,Manufacturing Director,3,10903,No,Rarely,25,13,10,4,8,16,3,2,16,0,4,4,1,3,2,3,No
+900,37,Female,Married,Associate's Degree,Medical,Sales,Sales Representative,1,2973,No,Frequently,21,5,4,0,0,10,5,3,15,1,4,3,2,3,3,3,No
+901,53,Female,Single,Master's Degree,Life Sciences,R&D,Customer Service Specialist,4,14275,No,Rarely,23,12,9,3,8,33,6,0,18,0,1,4,3,3,3,3,No
+902,43,Female,Married,Bachelor's Degree,Life Sciences,R&D,Operations Analyst,2,5562,No,Frequently,1,5,2,2,2,12,4,2,13,1,1,4,2,2,3,3,No
+903,47,Female,Married,Associate's Degree,Marketing,Sales,Sales Executive,2,4537,Yes,Rarely,2,7,6,7,7,8,0,2,22,1,2,3,1,3,3,4,No
+904,37,Male,Single,Associate's Degree,Medical,Sales,Sales Executive,3,7642,Yes,None,19,10,0,0,9,10,1,2,13,0,3,1,4,3,3,3,No
+905,50,Male,Divorced,Master's Degree,Life Sciences,R&D,Store Manager,4,17924,No,None,2,31,6,14,7,31,1,3,11,1,1,1,4,3,3,3,No
+909,39,Female,Married,Bachelor's Degree,Life Sciences,HR,Human Resources,2,5204,No,Rarely,2,5,4,0,4,13,8,2,11,2,1,4,3,3,2,3,No
+910,33,Male,Divorced,Associate's Degree,Human Resources,HR,Human Resources,1,2277,Yes,Rarely,3,4,3,0,3,7,3,4,11,1,3,4,3,4,3,3,No
+911,32,Male,Single,Master's Degree,Life Sciences,R&D,Team Lead,1,2795,Yes,Rarely,25,1,0,0,1,1,1,2,24,0,1,1,3,1,3,4,Yes
+912,29,Female,Divorced,High School,Medical,R&D,Team Lead,1,2532,No,Rarely,7,4,3,0,3,8,6,5,14,3,4,1,3,3,2,3,No
+913,44,Male,Married,Associate's Degree,Life Sciences,R&D,Data Scientist,1,2559,Yes,Rarely,9,8,7,7,1,8,1,0,13,0,1,2,4,3,3,3,No
+916,28,Male,Single,Master's Degree,Medical,Sales,Sales Executive,2,4908,No,Rarely,5,4,2,0,2,4,1,3,14,0,4,1,2,3,3,3,No
+918,58,Male,Divorced,High School,Life Sciences,R&D,Team Lead,1,2380,Yes,Frequently,2,1,0,0,0,3,9,3,14,1,1,4,4,2,2,3,Yes
+920,43,Female,Divorced,Bachelor's Degree,Life Sciences,R&D,Manufacturing Director,2,4765,No,Rarely,8,1,0,0,0,4,4,2,21,1,1,1,3,4,3,4,No
+922,20,Female,Single,Bachelor's Degree,Medical,Sales,Sales Representative,1,2044,No,Rarely,2,2,2,0,2,2,1,3,13,0,3,3,4,2,2,3,Yes
+923,21,Female,Single,High School,Other,R&D,Data Scientist,1,2693,No,Rarely,18,1,0,0,0,1,1,3,19,0,4,4,1,2,3,3,Yes
+924,36,Male,Married,High School,Life Sciences,R&D,Operations Analyst,2,6586,Yes,Rarely,14,16,8,4,11,17,0,2,17,1,1,3,1,2,3,3,No
+925,47,Female,Single,Master's Degree,Life Sciences,Sales,Sales Representative,1,3294,Yes,Rarely,2,3,2,1,2,3,1,3,18,0,1,4,1,2,2,3,No
+926,22,Female,Married,High School,Life Sciences,R&D,Manufacturing Director,2,4171,Yes,Rarely,3,3,2,0,2,4,0,3,19,1,1,2,1,4,3,3,Yes
+927,41,Female,Divorced,Master's Degree,Life Sciences,R&D,Team Lead,1,2778,Yes,Rarely,2,7,7,1,0,10,4,1,13,1,1,2,3,2,1,3,Yes
+930,28,Female,Divorced,Bachelor's Degree,Medical,R&D,Data Scientist,1,2377,No,Rarely,9,2,2,2,2,6,5,2,18,1,3,3,2,3,3,3,No
+932,39,Male,Married,Bachelor's Degree,Medical,R&D,Team Lead,1,2404,Yes,Rarely,6,2,2,2,2,8,7,2,21,0,3,4,4,1,3,4,Yes
+933,27,Female,Single,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2318,No,Rarely,4,1,1,0,0,1,1,2,19,0,1,2,3,3,3,3,No
+934,34,Male,Divorced,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,2008,No,Rarely,10,1,0,1,0,1,1,3,14,2,1,2,2,3,3,3,No
+936,42,Female,Single,Associate's Degree,Medical,Sales,Sales Executive,2,6244,No,Rarely,14,5,4,0,3,10,7,6,17,0,3,3,1,3,2,3,No
+939,33,Male,Single,Master's Degree,Other,R&D,Data Scientist,1,2799,Yes,Rarely,1,3,2,0,2,6,3,1,11,0,3,3,2,3,2,3,No
+940,58,Female,Divorced,Bachelor's Degree,Technical Degree,R&D,Operations Analyst,3,10552,Yes,Rarely,5,6,0,0,4,24,2,3,13,1,4,4,4,3,2,3,No
+941,31,Male,Married,Master's Degree,Life Sciences,Sales,Sales Representative,1,2329,No,Rarely,7,7,7,5,2,13,3,2,15,0,1,2,2,4,2,3,No
+942,35,Female,Married,High School,Life Sciences,R&D,Operations Analyst,2,4014,Yes,Rarely,21,10,6,0,7,10,1,2,25,1,1,4,4,1,3,4,No
+944,49,Female,Married,Associate's Degree,Other,R&D,Team Lead,3,7403,No,Rarely,8,26,9,1,7,29,4,3,11,1,3,1,3,2,3,3,No
+945,48,Male,Married,Master's Degree,Medical,R&D,Data Scientist,1,2259,No,Rarely,20,0,0,0,0,13,4,2,17,2,3,4,1,2,3,3,No
+947,31,Female,Married,Associate's Degree,Marketing,Sales,Sales Executive,2,6932,No,None,20,9,8,0,0,9,1,2,13,1,2,4,4,2,3,3,No
+949,36,Male,Single,Master's Degree,Other,R&D,Data Scientist,1,4678,No,Rarely,7,6,2,0,1,8,2,6,18,0,4,2,3,3,3,3,No
+950,38,Female,Married,Bachelor's Degree,Technical Degree,R&D,Customer Service Specialist,3,13582,No,Rarely,1,15,12,5,11,15,1,3,13,1,4,4,2,3,3,3,No
+951,32,Female,Married,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,2332,No,None,1,3,0,0,2,5,6,3,20,0,1,3,3,3,2,4,No
+952,25,Male,Married,Associate's Degree,Marketing,Sales,Sales Representative,1,2413,Yes,Rarely,19,1,0,0,0,1,1,2,18,3,2,3,3,3,2,3,Yes
+954,40,Male,Divorced,Master's Degree,Marketing,Sales,Sales Executive,3,9705,No,Rarely,10,1,0,0,0,11,2,2,12,1,2,1,2,2,2,3,No
+956,26,Male,Single,Bachelor's Degree,Medical,Sales,Sales Executive,2,4294,No,Frequently,1,7,7,0,7,7,1,2,12,0,3,3,2,3,2,3,No
+957,41,Male,Single,Bachelor's Degree,Medical,R&D,Team Lead,1,4721,Yes,Rarely,6,18,13,2,17,20,2,3,13,0,3,4,3,3,3,3,No
+958,36,Male,Single,Master's Degree,Medical,R&D,Team Lead,1,2519,No,Rarely,2,11,8,3,9,16,4,6,21,0,3,3,3,3,3,4,No
+959,19,Male,Single,Bachelor's Degree,Other,Sales,Sales Representative,1,2121,Yes,Rarely,21,1,0,0,0,1,1,3,13,0,3,4,2,4,2,3,Yes
+960,20,Male,Single,Bachelor's Degree,Technical Degree,R&D,Team Lead,1,2973,No,Rarely,4,1,0,0,0,1,1,2,19,0,4,4,2,3,3,3,Yes
+961,31,Female,Married,Bachelor's Degree,Medical,R&D,Operations Analyst,2,5855,Yes,Rarely,12,9,7,8,5,10,0,2,11,2,4,4,3,1,3,3,No
+964,40,Male,Divorced,Master's Degree,Medical,R&D,Data Scientist,1,3617,Yes,Frequently,9,1,1,0,0,3,8,2,14,1,3,4,4,3,3,3,No
+966,32,Female,Married,Master's Degree,Medical,R&D,Manufacturing Director,2,6725,No,Rarely,3,8,7,6,3,8,1,2,12,1,3,3,3,4,3,3,No
+967,36,Male,Married,High School,Life Sciences,Sales,Sales Executive,3,10325,Yes,Rarely,3,16,7,3,7,16,1,6,11,1,1,3,1,3,2,3,Yes
+969,33,Female,Single,Bachelor's Degree,Life Sciences,R&D,Operations Analyst,2,6949,No,Rarely,1,5,0,1,4,6,0,3,14,0,1,2,1,3,2,3,No
+970,37,Male,Married,Master's Degree,Life Sciences,Sales,Sales Executive,3,10609,No,Rarely,1,14,1,11,7,17,5,2,11,0,1,1,3,1,2,3,Yes
+972,45,Male,Married,Associate's Degree,Life Sciences,R&D,Team Lead,2,4447,No,None,4,9,7,0,8,9,1,5,12,0,1,3,2,2,3,3,No
+974,29,Female,Married,Bachelor's Degree,Technical Degree,Sales,Sales Representative,1,2157,No,Frequently,20,3,1,0,2,3,1,5,15,1,4,4,2,3,3,3,No
+975,35,Female,Married,Bachelor's Degree,Medical,Sales,Sales Executive,2,4601,No,Rarely,18,5,2,1,0,5,1,3,16,0,3,3,2,3,3,3,No
+976,52,Male,Married,Associate's Degree,Life Sciences,R&D,Store Manager,4,17099,No,Rarely,1,9,8,7,8,26,2,2,15,1,1,4,2,2,3,3,No
+977,58,Male,Single,Bachelor's Degree,Technical Degree,R&D,Data Scientist,1,2479,No,Rarely,2,1,0,0,0,7,4,4,24,0,4,4,1,3,3,4,Yes
+981,53,Male,Divorced,Associate's Degree,Medical,Sales,Store Manager,4,14852,No,Rarely,2,17,13,15,2,22,6,3,13,1,3,3,3,4,3,3,No
+982,30,Male,Divorced,Associate's Degree,Other,Sales,Sales Executive,3,7264,No,Rarely,8,8,4,7,7,10,5,2,11,1,3,3,1,4,3,3,No
+983,38,Female,Single,Bachelor's Degree,Technical Degree,Sales,Sales Executive,2,5666,Yes,None,10,5,3,1,3,6,1,1,13,0,4,4,2,3,3,3,No
+984,35,Male,Divorced,Master's Degree,Life Sciences,Sales,Sales Executive,3,7823,No,Rarely,3,10,9,0,8,12,6,2,13,1,1,4,2,3,3,3,No
+985,39,Male,Single,Doctoral Degree,Life Sciences,Sales,Sales Executive,3,7880,No,Rarely,2,8,7,0,7,9,0,3,18,0,1,1,4,3,4,3,No
+986,40,Female,Single,Bachelor's Degree,Life Sciences,Sales,Sales Executive,4,13194,Yes,None,24,1,0,0,0,22,4,2,16,0,1,2,4,2,4,3,Yes
+987,47,Male,Divorced,Master's Degree,Medical,R&D,Manufacturing Director,2,5067,Yes,Frequently,16,19,10,2,7,20,1,3,19,0,3,3,3,4,4,3,No
+990,36,Male,Divorced,Master's Degree,Technical Degree,Sales,Sales Executive,2,5079,No,None,8,7,7,0,7,12,4,3,13,2,4,4,4,3,3,3,No
+991,31,Male,Single,Associate's Degree,Medical,R&D,Data Scientist,1,2321,Yes,None,9,3,2,1,2,4,0,0,22,0,3,3,1,3,2,4,Yes
+992,33,Male,Single,Bachelor's Degree,Life Sciences,Sales,Store Manager,4,17444,No,None,17,10,8,6,0,10,1,2,11,0,1,4,4,3,3,3,No
+994,29,Female,Single,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2404,Yes,Rarely,10,0,0,0,0,3,6,5,20,0,1,4,3,3,2,4,Yes
+995,33,Female,Single,High School,Life Sciences,R&D,Data Scientist,1,3452,No,Rarely,13,3,2,0,2,5,3,4,18,0,1,2,1,3,3,3,No
+996,45,Female,Divorced,Master's Degree,Medical,R&D,Team Lead,1,2270,No,Rarely,1,5,3,0,2,8,3,2,14,2,4,4,4,3,3,3,No
+997,50,Male,Divorced,Associate's Degree,Medical,R&D,Customer Service Specialist,4,17399,No,Rarely,1,5,4,1,3,32,9,1,22,1,4,4,3,2,3,4,No
+998,33,Female,Married,Master's Degree,Other,R&D,Operations Analyst,2,5488,Yes,Frequently,1,6,5,1,2,6,1,2,13,1,3,3,1,3,4,3,No
+999,41,Male,Divorced,Bachelor's Degree,Medical,R&D,Customer Service Specialist,5,19419,No,Frequently,9,18,16,0,11,21,2,2,17,1,3,1,2,4,3,3,No
+1001,27,Female,Married,Master's Degree,Technical Degree,R&D,Team Lead,1,2811,No,Rarely,16,2,2,2,2,4,9,2,14,1,4,4,2,3,3,3,No
+1002,45,Male,Married,Associate's Degree,Life Sciences,R&D,Team Lead,2,3633,Yes,None,23,9,8,0,8,9,1,2,15,1,1,4,3,3,3,3,No
+1003,47,Female,Single,Associate's Degree,Life Sciences,Sales,Sales Executive,2,4163,Yes,Rarely,4,9,0,0,7,9,1,0,17,0,1,4,3,3,3,3,No
+1004,30,Female,Married,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2132,Yes,Rarely,22,5,2,0,1,7,4,2,11,0,1,1,2,3,3,3,Yes
+1005,50,Male,Married,Bachelor's Degree,Life Sciences,R&D,Manufacturing Director,4,13973,Yes,Rarely,24,12,11,1,5,22,3,2,18,1,1,4,4,3,3,3,No
+1006,38,Male,Married,High School,Medical,R&D,Data Scientist,1,2684,No,Frequently,10,2,1,0,2,3,0,0,17,1,3,3,2,2,3,3,No
+1007,46,Male,Divorced,Associate's Degree,Medical,R&D,Manufacturing Director,3,10845,No,Rarely,7,8,7,0,7,13,6,3,13,1,3,4,2,3,3,3,No
+1009,24,Female,Divorced,High School,Medical,R&D,Manufacturing Director,2,4377,No,Rarely,17,4,2,3,2,5,1,6,15,2,3,4,2,3,2,3,No
+1010,35,Male,Divorced,Master's Degree,Other,R&D,Team Lead,1,3743,Yes,Rarely,14,4,2,0,2,5,1,2,24,1,3,3,4,1,2,4,Yes
+1011,31,Female,Married,High School,Life Sciences,R&D,Manufacturing Director,2,4148,No,Frequently,1,4,3,0,3,4,1,1,12,1,1,3,3,3,3,3,No
+1012,18,Male,Single,Associate's Degree,Life Sciences,R&D,Data Scientist,1,1051,No,None,5,0,0,0,0,0,1,2,15,0,1,2,4,3,3,3,No
+1013,54,Female,Married,Bachelor's Degree,Technical Degree,R&D,Manufacturing Director,3,10739,No,Rarely,17,10,7,0,8,22,8,2,11,1,4,4,3,3,3,3,No
+1014,35,Female,Divorced,Master's Degree,Medical,R&D,Operations Analyst,3,10388,Yes,Rarely,25,16,10,10,1,16,1,3,11,1,3,3,3,2,3,3,No
+1015,30,Female,Married,Associate's Degree,Life Sciences,R&D,Customer Service Specialist,3,11416,Yes,Rarely,8,8,7,1,7,9,0,4,12,3,1,2,3,2,4,3,No
+1016,20,Female,Single,Bachelor's Degree,Medical,R&D,Data Scientist,1,2600,Yes,Rarely,11,1,0,0,0,1,1,2,15,0,3,4,1,3,2,3,Yes
+1017,30,Female,Single,Bachelor's Degree,Medical,R&D,Team Lead,1,2422,No,Frequently,5,3,2,1,2,4,0,3,17,0,3,2,1,3,3,3,Yes
+1018,26,Male,Married,Associate's Degree,Medical,R&D,Manufacturing Director,2,5472,No,Rarely,2,8,7,1,3,8,1,2,12,0,4,4,2,3,4,3,No
+1019,22,Male,Married,High School,Life Sciences,R&D,Team Lead,1,2451,No,Rarely,8,4,3,1,1,4,1,3,15,1,1,2,1,2,1,3,No
+1022,48,Male,Single,Bachelor's Degree,Life Sciences,R&D,Operations Analyst,2,4240,No,Rarely,6,2,2,2,2,19,2,0,13,0,1,1,4,3,2,3,No
+1024,48,Male,Single,Master's Degree,Life Sciences,R&D,Operations Analyst,3,10999,No,Rarely,4,15,11,4,8,27,7,3,14,0,1,3,2,3,2,3,No
+1025,41,Female,Single,Associate's Degree,Medical,R&D,Manufacturing Director,2,5003,No,Rarely,7,2,2,2,1,8,6,6,14,0,3,4,2,3,3,3,No
+1026,39,Female,Married,High School,Life Sciences,R&D,Manufacturing Director,4,12742,No,Rarely,1,21,6,11,8,21,1,3,16,1,1,4,3,3,2,3,No
+1027,27,Female,Married,Master's Degree,Life Sciences,R&D,Manufacturing Director,2,4227,No,Rarely,2,3,2,2,2,4,0,2,18,1,1,1,2,3,3,3,No
+1028,35,Male,Divorced,Bachelor's Degree,Other,R&D,Team Lead,1,3917,No,Rarely,10,3,2,1,2,3,1,4,20,1,4,2,1,2,3,4,No
+1029,42,Male,Married,Associate's Degree,Marketing,Sales,Store Manager,5,18303,No,Rarely,5,1,0,0,0,21,6,3,13,0,2,4,2,4,3,3,No
+1030,50,Male,Married,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,2380,No,Rarely,9,1,0,0,0,8,4,5,18,0,1,1,2,3,3,3,No
+1032,59,Female,Single,Bachelor's Degree,Life Sciences,R&D,Manufacturing Director,4,13726,Yes,Rarely,2,5,3,4,3,30,3,4,13,0,1,3,1,3,2,3,No
+1033,37,Female,Married,Associate's Degree,Medical,R&D,Operations Analyst,2,4777,No,Rarely,11,1,0,0,0,15,5,2,15,0,3,1,1,1,1,3,Yes
+1034,55,Male,Married,Master's Degree,Medical,R&D,Operations Analyst,2,6385,Yes,Frequently,18,8,7,6,7,17,3,3,14,2,3,3,4,3,3,3,No
+1035,41,Female,Divorced,High School,Life Sciences,R&D,Customer Service Specialist,5,19973,No,None,7,21,16,5,10,21,1,3,22,2,1,2,2,3,1,4,No
+1036,38,Male,Single,Master's Degree,Life Sciences,Sales,Sales Executive,2,6861,Yes,Rarely,3,1,0,0,0,19,8,1,12,0,1,2,3,3,3,3,No
+1037,26,Male,Single,Associate's Degree,Medical,Sales,Sales Executive,2,4969,No,None,29,2,2,2,2,7,8,6,18,0,3,2,4,3,1,3,Yes
+1038,52,Female,Married,High School,Marketing,Sales,Store Manager,5,19845,No,Rarely,2,32,14,6,9,33,1,3,15,1,2,1,4,3,1,3,Yes
+1039,44,Female,Married,Bachelor's Degree,Medical,Sales,Sales Executive,4,13320,Yes,Rarely,28,12,11,11,11,23,3,2,18,1,4,4,3,3,4,3,No
+1040,50,Female,Married,Bachelor's Degree,Life Sciences,Sales,Sales Executive,2,6347,No,None,1,18,7,0,13,19,0,3,12,1,1,4,1,3,3,3,No
+1042,36,Female,Single,Master's Degree,Life Sciences,R&D,Team Lead,1,2743,No,Rarely,16,17,13,15,14,18,1,1,16,0,1,3,3,3,4,3,Yes
+1043,39,Female,Single,Bachelor's Degree,Medical,R&D,Manufacturing Director,3,10880,Yes,Frequently,22,21,6,2,8,21,1,2,13,0,3,4,3,3,3,3,No
+1044,33,Female,Single,High School,Life Sciences,Sales,Sales Representative,1,2342,No,None,8,2,2,2,2,3,0,2,19,0,1,2,4,2,2,3,No
+1045,45,Female,Married,Associate's Degree,Life Sciences,Sales,Store Manager,4,17650,No,Rarely,11,9,3,1,1,26,3,4,13,1,1,4,2,4,3,3,No
+1046,32,Female,Single,Master's Degree,Medical,R&D,Team Lead,1,4025,No,None,29,8,7,7,7,10,9,2,12,0,3,4,2,3,3,3,No
+1047,34,Male,Divorced,Master's Degree,Marketing,Sales,Sales Executive,2,9725,No,Rarely,1,15,1,0,9,16,0,2,11,1,2,2,4,2,4,3,No
+1048,59,Male,Married,Associate's Degree,Technical Degree,Sales,Store Manager,3,11904,Yes,Rarely,1,6,4,0,4,14,3,1,14,1,4,4,3,1,3,3,No
+1049,45,Male,Single,Master's Degree,Medical,HR,Human Resources,1,2177,No,Rarely,24,6,3,0,4,6,1,3,16,0,3,2,1,3,3,3,No
+1050,53,Female,Married,Bachelor's Degree,Marketing,Sales,Sales Executive,3,7525,No,Frequently,2,15,7,6,12,30,2,2,12,1,2,3,1,3,2,3,No
+1052,36,Male,Divorced,Bachelor's Degree,Other,R&D,Team Lead,2,4834,No,Rarely,15,1,0,0,0,9,7,3,14,1,3,1,2,2,3,3,Yes
+1053,26,Male,Married,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2042,Yes,Frequently,2,3,2,1,2,6,6,2,14,1,1,1,2,3,3,3,Yes
+1055,34,Female,Married,Master's Degree,Life Sciences,Sales,Sales Representative,1,2220,Yes,Rarely,10,1,1,0,0,1,1,2,19,1,1,3,4,3,3,3,No
+1056,28,Male,Married,High School,Medical,Sales,Sales Representative,1,1052,No,Rarely,10,1,0,0,0,1,1,5,22,0,3,4,2,3,3,4,No
+1060,38,Male,Married,Master's Degree,Other,R&D,Data Scientist,1,2821,No,Frequently,3,2,2,2,2,8,3,2,16,1,3,3,1,3,3,3,No
+1061,50,Male,Married,Master's Degree,Medical,R&D,Customer Service Specialist,5,19237,Yes,Rarely,2,8,1,7,7,29,2,2,11,1,3,2,4,2,3,3,No
+1062,37,Female,Single,Bachelor's Degree,Other,R&D,Operations Analyst,2,4107,No,Rarely,3,4,3,0,1,8,3,3,15,0,3,4,1,2,3,3,No
+1066,40,Male,Married,Bachelor's Degree,Marketing,Sales,Sales Executive,2,8396,No,Rarely,26,7,7,7,5,8,1,3,14,1,2,3,2,2,3,3,No
+1068,26,Female,Divorced,High School,Medical,R&D,Data Scientist,1,2007,No,Frequently,1,5,3,1,3,5,1,5,13,2,3,1,3,3,2,3,No
+1069,46,Male,Divorced,Master's Degree,Medical,R&D,Customer Service Specialist,5,19627,No,Rarely,1,2,2,2,2,23,9,0,17,2,4,4,4,3,3,3,No
+1070,54,Female,Married,Master's Degree,Life Sciences,Sales,Sales Executive,3,10686,No,Rarely,2,9,4,7,0,13,6,4,11,1,1,3,2,3,2,3,No
+1071,56,Female,Married,Bachelor's Degree,Medical,R&D,Data Scientist,1,2942,No,Frequently,9,5,4,0,3,18,2,4,19,1,3,1,2,3,3,3,No
+1073,36,Female,Single,Doctoral Degree,Medical,R&D,Manufacturing Director,3,8858,No,Rarely,12,14,8,7,8,15,0,2,11,0,4,4,2,2,2,3,No
+1074,55,Male,Single,High School,Medical,R&D,Store Manager,4,16756,No,None,2,9,7,6,2,31,7,3,15,0,3,3,2,4,2,3,No
+1076,43,Male,Divorced,Bachelor's Degree,Medical,Sales,Sales Executive,3,10798,No,Rarely,25,1,0,0,0,18,5,5,13,1,4,3,3,3,2,3,No
+1077,20,Female,Single,Bachelor's Degree,Marketing,Sales,Sales Representative,1,2323,Yes,Frequently,9,2,2,0,2,2,1,3,14,0,2,4,2,3,3,3,Yes
+1079,21,Female,Single,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,1416,No,Rarely,10,1,0,1,0,1,1,6,13,0,1,3,1,2,2,3,Yes
+1080,46,Female,Divorced,Master's Degree,Life Sciences,R&D,Data Scientist,2,4615,Yes,Rarely,8,16,13,1,7,19,8,2,23,3,1,4,1,3,2,4,No
+1081,51,Male,Married,Master's Degree,Life Sciences,R&D,Data Scientist,1,2461,Yes,Rarely,4,10,0,2,7,18,9,2,12,3,1,1,3,4,3,3,Yes
+1082,28,Male,Single,Associate's Degree,Technical Degree,R&D,Operations Analyst,3,8722,No,None,24,10,7,1,9,10,1,2,12,0,4,4,1,2,2,3,Yes
+1083,26,Male,Married,Associate's Degree,Medical,R&D,Team Lead,1,3955,No,Rarely,1,5,3,1,3,6,1,2,16,2,3,1,1,3,2,3,No
+1084,30,Male,Married,Bachelor's Degree,Other,R&D,Manufacturing Director,2,9957,No,Rarely,20,6,2,0,2,7,0,1,15,1,3,3,3,2,3,3,No
+1085,41,Female,Married,Associate's Degree,Technical Degree,R&D,Data Scientist,1,3376,No,Rarely,7,10,6,0,8,10,1,3,13,0,4,4,3,3,4,3,No
+1088,38,Female,Married,High School,Life Sciences,R&D,Operations Analyst,3,8823,No,Rarely,17,19,9,1,9,20,0,4,18,1,1,3,1,2,2,3,No
+1092,40,Male,Married,Master's Degree,Technical Degree,R&D,Operations Analyst,3,10322,No,Rarely,20,11,10,11,1,14,4,6,20,1,4,4,4,3,3,4,No
+1094,27,Male,Married,Doctoral Degree,Life Sciences,R&D,Team Lead,1,4621,No,None,8,3,2,1,2,3,1,4,19,3,1,1,4,3,1,3,No
+1096,55,Male,Married,High School,Life Sciences,R&D,Manufacturing Director,3,10976,No,Frequently,2,3,2,1,2,23,3,4,18,1,1,4,2,3,3,3,No
+1097,28,Female,Single,Bachelor's Degree,Other,R&D,Data Scientist,2,3660,No,Rarely,10,8,7,1,7,10,3,4,13,0,3,3,4,4,3,3,No
+1098,44,Male,Married,Associate's Degree,Medical,HR,Human Resources,3,10482,No,Rarely,1,20,6,3,6,24,9,1,14,1,3,2,4,3,2,3,Yes
+1099,33,Male,Divorced,Bachelor's Degree,Life Sciences,R&D,Operations Analyst,3,7119,No,Rarely,5,3,2,1,2,9,4,2,15,1,1,4,3,3,2,3,No
+1100,35,Male,Single,Bachelor's Degree,Technical Degree,Sales,Sales Executive,3,9582,Yes,Rarely,4,8,7,4,7,9,0,2,22,0,4,4,1,3,3,4,Yes
+1101,33,Female,Single,Master's Degree,Medical,R&D,Data Scientist,2,4508,No,Frequently,29,13,7,3,8,14,1,4,22,0,3,1,2,3,2,4,Yes
+1102,28,Male,Divorced,Associate's Degree,Life Sciences,R&D,Team Lead,1,2207,No,Rarely,15,4,2,2,2,4,1,5,16,1,1,1,4,2,3,3,No
+1103,34,Male,Single,High School,Life Sciences,R&D,Operations Analyst,2,7756,No,Frequently,3,6,2,0,4,7,0,1,17,0,1,1,3,2,3,3,No
+1105,37,Female,Divorced,Master's Degree,Life Sciences,Sales,Sales Executive,2,6694,Yes,Rarely,10,1,0,0,0,8,2,5,14,3,1,4,3,3,2,3,No
+1106,25,Male,Married,High School,Technical Degree,R&D,Team Lead,1,3691,Yes,Rarely,4,7,7,5,6,7,1,3,15,1,4,4,2,4,3,3,Yes
+1107,26,Male,Divorced,Bachelor's Degree,Medical,R&D,Team Lead,1,2377,No,Rarely,21,1,1,0,0,1,1,0,20,1,3,1,3,2,3,4,Yes
+1108,33,Male,Single,Bachelor's Degree,Medical,R&D,Data Scientist,1,2313,Yes,Rarely,25,2,2,2,2,5,4,0,20,0,3,1,2,3,2,4,Yes
+1109,42,Male,Married,Associate's Degree,Medical,R&D,Store Manager,4,17665,No,Rarely,2,22,6,13,7,23,0,3,17,1,3,4,4,3,3,3,No
+1111,28,Male,Divorced,Bachelor's Degree,Medical,R&D,Team Lead,1,2596,No,Frequently,1,1,0,0,0,1,1,2,15,2,3,1,1,3,2,3,Yes
+1113,50,Male,Single,Master's Degree,Other,Sales,Sales Executive,2,4728,Yes,Frequently,1,0,0,0,0,5,3,4,14,0,3,4,4,3,3,3,Yes
+1114,33,Female,Married,Bachelor's Degree,Life Sciences,Sales,Sales Executive,2,4302,No,Frequently,7,3,2,0,2,4,0,3,17,1,1,4,3,3,3,3,No
+1115,34,Male,Married,Master's Degree,Life Sciences,R&D,Data Scientist,1,2979,No,None,3,0,0,0,0,6,3,2,17,3,1,3,4,3,2,3,No
+1116,48,Male,Single,Master's Degree,Medical,R&D,Store Manager,4,16885,No,None,1,5,4,2,1,27,2,3,22,0,4,1,3,2,4,4,No
+1117,45,Female,Married,Master's Degree,Life Sciences,Sales,Sales Executive,2,5593,No,None,9,15,10,4,12,15,1,2,13,1,1,2,4,3,2,3,No
+1118,52,Male,Single,Master's Degree,Life Sciences,R&D,Operations Analyst,3,10445,No,Rarely,7,8,6,4,0,18,7,4,19,0,1,2,4,3,3,3,No
+1119,38,Male,Divorced,Master's Degree,Marketing,Sales,Sales Executive,3,8740,Yes,Rarely,10,8,7,2,7,9,0,2,14,2,2,3,2,3,2,3,No
+1120,29,Female,Divorced,Master's Degree,Life Sciences,R&D,Data Scientist,1,2514,No,Rarely,28,7,5,1,7,11,4,1,22,1,1,3,1,3,3,4,No
+1121,28,Female,Divorced,Bachelor's Degree,Medical,R&D,Manufacturing Director,3,7655,No,Rarely,3,9,7,1,7,10,0,3,17,3,3,4,2,2,3,3,No
+1124,46,Male,Married,High School,Marketing,Sales,Store Manager,4,17465,No,Rarely,3,12,9,4,9,23,3,3,12,1,2,1,4,3,3,3,No
+1125,38,Male,Single,Associate's Degree,Marketing,Sales,Sales Executive,3,7351,No,Rarely,2,1,0,0,0,10,7,2,16,0,2,4,3,3,3,3,No
+1126,43,Female,Married,Bachelor's Degree,Life Sciences,R&D,Manufacturing Director,3,10820,No,Frequently,27,8,7,0,1,18,8,1,11,1,1,3,3,3,3,3,No
+1127,39,Male,Divorced,Bachelor's Degree,Life Sciences,R&D,Operations Analyst,4,12169,No,Frequently,2,18,7,11,5,21,7,4,11,3,1,1,4,3,3,3,Yes
+1128,40,Male,Single,Bachelor's Degree,Medical,R&D,Customer Service Specialist,5,19626,No,Rarely,14,20,7,4,9,21,1,2,14,0,3,3,1,4,2,3,No
+1131,21,Female,Single,High School,Technical Degree,R&D,Data Scientist,1,2070,Yes,Rarely,1,2,2,2,2,2,1,6,11,0,4,4,3,4,2,3,No
+1132,39,Male,Single,Bachelor's Degree,Life Sciences,R&D,Team Lead,2,6782,No,None,9,5,4,0,3,9,9,2,15,0,1,3,3,2,3,3,No
+1133,36,Male,Single,Master's Degree,Life Sciences,R&D,Manufacturing Director,2,7779,No,None,18,11,9,0,9,18,2,0,20,0,1,1,1,3,3,4,No
+1135,31,Male,Married,Bachelor's Degree,Life Sciences,Sales,Sales Representative,1,2791,No,Frequently,20,2,2,2,2,3,0,4,12,1,1,3,1,3,4,3,No
+1136,28,Male,Married,High School,Life Sciences,R&D,Data Scientist,1,3201,No,Rarely,2,5,3,0,4,6,0,2,17,0,1,1,1,1,2,3,No
+1137,35,Male,Divorced,Associate's Degree,Marketing,Sales,Sales Executive,2,4968,No,Frequently,11,5,2,0,2,5,1,3,11,1,2,4,4,3,3,3,No
+1138,49,Male,Married,Master's Degree,Technical Degree,Sales,Sales Executive,4,13120,No,Rarely,8,9,8,2,3,22,6,3,17,1,4,4,2,3,2,3,No
+1140,34,Male,Single,Associate's Degree,Life Sciences,R&D,Manufacturing Director,2,4033,No,Frequently,2,3,2,0,2,5,2,3,11,0,1,4,4,2,3,3,No
+1143,29,Female,Divorced,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,3291,No,Frequently,10,7,5,1,1,8,0,2,14,2,1,4,4,2,3,3,No
+1148,42,Male,Single,Bachelor's Degree,Medical,R&D,Team Lead,2,4272,No,Rarely,29,1,0,0,0,16,4,3,19,0,4,2,1,3,1,3,No
+1150,29,Male,Married,High School,Medical,R&D,Manufacturing Director,2,5056,Yes,Rarely,8,10,7,1,2,10,1,2,15,1,4,2,3,2,2,3,No
+1152,38,Male,Married,Bachelor's Degree,Human Resources,HR,Human Resources,1,2844,No,Rarely,1,7,6,5,0,7,1,2,13,1,3,3,4,4,4,3,No
+1154,28,Male,Divorced,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2703,Yes,Frequently,6,3,1,0,2,3,1,2,14,1,1,3,4,3,2,3,No
+1156,18,Male,Single,High School,Medical,R&D,Team Lead,1,1904,No,None,8,0,0,0,0,0,1,0,12,0,3,3,4,3,3,3,Yes
+1157,33,Female,Single,Master's Degree,Marketing,Sales,Sales Executive,2,8224,Yes,Rarely,9,5,2,0,3,6,0,3,17,0,2,1,1,3,3,3,Yes
+1158,41,Male,Married,Master's Degree,Life Sciences,R&D,Team Lead,1,4766,Yes,Rarely,12,1,0,0,0,6,3,4,11,1,1,2,1,3,3,3,No
+1160,31,Male,Married,Bachelor's Degree,Medical,R&D,Team Lead,1,2610,No,Frequently,15,2,2,2,2,2,1,5,12,1,3,3,3,2,3,3,Yes
+1161,37,Female,Divorced,Associate's Degree,Medical,R&D,Operations Analyst,2,5731,No,Rarely,25,6,2,1,3,9,7,2,13,2,4,3,3,3,2,3,No
+1162,27,Male,Married,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2539,No,Rarely,6,4,2,2,2,4,1,0,13,1,1,4,3,3,2,3,No
+1163,34,Female,Married,High School,Life Sciences,Sales,Sales Executive,2,5714,No,Rarely,9,6,5,1,3,6,1,3,20,0,1,2,1,2,3,4,No
+1164,35,Male,Single,Master's Degree,Technical Degree,HR,Human Resources,1,4323,No,Rarely,8,5,4,1,4,6,1,2,17,0,4,4,2,1,3,3,No
+1165,29,Female,Married,High School,Life Sciences,Sales,Sales Executive,3,7336,No,Rarely,23,11,8,3,10,11,1,3,13,1,1,4,1,1,2,3,Yes
+1166,40,Female,Single,Master's Degree,Medical,R&D,Customer Service Specialist,3,13499,No,Frequently,9,18,7,2,13,20,9,3,17,0,3,2,3,2,3,3,No
+1167,42,Male,Single,Bachelor's Degree,Life Sciences,Sales,Sales Executive,4,13758,Yes,Frequently,12,21,9,13,14,22,0,2,12,0,1,3,2,2,3,3,Yes
+1171,42,Male,Single,Master's Degree,Marketing,Sales,Sales Executive,2,5155,No,Rarely,4,6,4,1,5,9,7,3,13,0,2,2,4,4,3,3,No
+1172,35,Male,Married,Master's Degree,Medical,R&D,Team Lead,1,2258,No,Rarely,1,8,0,1,7,10,6,2,12,1,3,4,2,3,2,3,No
+1173,24,Male,Single,Bachelor's Degree,Medical,R&D,Team Lead,1,3597,No,Rarely,24,4,3,1,2,6,8,2,22,0,2,4,4,3,3,4,No
+1175,28,Female,Married,High School,Life Sciences,R&D,Team Lead,1,2515,Yes,Rarely,12,1,1,0,0,1,1,4,11,0,1,3,4,2,3,3,Yes
+1177,26,Male,Married,Master's Degree,Medical,R&D,Team Lead,1,4420,No,Rarely,3,8,7,0,7,8,1,2,22,1,4,1,2,3,4,4,No
+1179,30,Male,Married,Bachelor's Degree,Marketing,Sales,Sales Executive,2,6578,No,Rarely,10,10,3,1,4,10,1,3,18,1,2,3,1,3,2,3,No
+1180,40,Female,Married,Associate's Degree,Medical,R&D,Data Scientist,2,4422,Yes,Frequently,26,1,1,0,0,16,3,3,13,1,4,3,4,1,2,3,No
+1182,35,Male,Divorced,Bachelor's Degree,Life Sciences,R&D,Manufacturing Director,3,10274,No,Rarely,2,7,7,6,4,15,2,2,18,1,1,3,2,4,2,3,No
+1184,34,Male,Single,Bachelor's Degree,Medical,R&D,Operations Analyst,2,5343,No,Frequently,1,13,9,4,9,14,0,3,20,0,3,4,3,3,2,4,No
+1185,35,Male,Married,Master's Degree,Other,R&D,Team Lead,1,2376,No,Frequently,4,2,2,2,2,2,1,2,13,1,4,4,2,4,2,3,No
+1188,43,Female,Single,Bachelor's Degree,Marketing,Sales,Sales Executive,2,5346,No,Rarely,9,4,3,1,3,7,8,2,13,0,2,1,2,2,1,3,Yes
+1190,32,Female,Divorced,High School,Life Sciences,Sales,Sales Representative,1,2827,No,None,2,1,0,0,0,1,1,3,12,3,1,3,3,3,3,3,No
+1191,56,Female,Divorced,Master's Degree,Technical Degree,R&D,Store Manager,5,19943,No,Rarely,4,5,2,4,2,28,4,2,13,1,4,4,4,3,3,3,No
+1192,29,Female,Married,High School,Medical,R&D,Team Lead,1,3131,No,Rarely,6,10,8,0,8,10,1,5,13,1,4,2,1,3,3,3,No
+1193,19,Male,Single,Associate's Degree,Life Sciences,R&D,Data Scientist,1,2552,No,Rarely,9,1,1,0,0,1,1,4,25,0,1,3,3,3,3,4,No
+1195,45,Female,Married,Bachelor's Degree,Medical,R&D,Data Scientist,1,4477,Yes,Rarely,7,3,2,0,2,7,4,2,19,1,3,1,3,2,3,3,No
+1196,37,Female,Married,Bachelor's Degree,Life Sciences,R&D,Manufacturing Director,2,6474,No,Rarely,1,14,8,3,11,14,1,2,13,1,1,4,2,2,2,3,No
+1198,20,Male,Single,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,3033,No,Rarely,3,2,2,1,2,2,1,2,12,0,1,1,1,2,2,3,No
+1200,44,Male,Single,Master's Degree,Life Sciences,R&D,Data Scientist,1,2936,Yes,Rarely,10,6,4,0,2,6,1,4,11,0,1,3,3,3,3,3,Yes
+1201,53,Female,Divorced,Associate's Degree,Medical,R&D,Store Manager,5,18606,No,Rarely,7,7,7,4,7,26,3,6,18,1,3,4,2,3,3,3,No
+1202,29,Female,Married,High School,Life Sciences,R&D,Data Scientist,1,2168,Yes,Rarely,15,5,4,1,3,6,0,2,18,1,1,2,1,2,1,3,No
+1203,22,Male,Married,Master's Degree,Life Sciences,R&D,Data Scientist,1,2853,Yes,Frequently,3,0,0,0,0,1,0,5,11,1,1,3,2,3,2,3,Yes
+1204,46,Female,Married,Bachelor's Degree,Marketing,Sales,Store Manager,4,17048,No,Rarely,2,26,15,15,9,28,8,2,23,0,2,3,1,3,3,4,No
+1206,44,Male,Single,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2290,No,None,17,0,0,0,0,6,2,3,13,0,1,4,4,3,1,3,No
+1207,33,Male,Married,Bachelor's Degree,Human Resources,HR,Human Resources,1,3600,No,Rarely,2,5,4,1,4,5,1,2,13,1,3,2,4,3,3,3,No
+1210,41,Male,Divorced,Associate's Degree,Life Sciences,R&D,Data Scientist,1,2107,No,None,5,1,0,0,0,5,6,2,17,1,1,1,1,1,2,3,Yes
+1211,30,Male,Divorced,Master's Degree,Life Sciences,Sales,Sales Executive,2,4115,No,Rarely,29,4,3,0,3,8,8,3,19,3,1,3,3,3,3,3,No
+1212,40,Male,Married,Master's Degree,Medical,Sales,Sales Executive,2,4327,No,Frequently,2,0,0,0,0,5,5,2,12,3,2,2,4,3,3,3,No
+1215,50,Female,Married,Bachelor's Degree,Medical,R&D,Store Manager,4,17856,No,Frequently,2,2,2,2,2,32,2,3,22,1,3,4,3,3,3,4,No
+1216,28,Male,Married,Master's Degree,Medical,R&D,Team Lead,1,3196,No,Rarely,19,6,5,3,3,6,1,2,12,3,3,4,3,3,2,3,No
+1217,46,Male,Married,Associate's Degree,Life Sciences,R&D,Customer Service Specialist,5,19081,No,Rarely,15,4,2,0,3,25,5,2,11,1,1,4,1,3,3,3,No
+1218,35,Male,Married,Master's Degree,Life Sciences,Sales,Sales Executive,2,8966,Yes,Rarely,17,7,7,1,7,15,3,2,15,3,1,3,4,3,3,3,No
+1219,24,Female,Married,Associate's Degree,Life Sciences,R&D,Team Lead,1,2210,No,Rarely,17,1,0,0,0,1,1,3,13,1,1,4,1,1,3,3,Yes
+1220,33,Female,Married,Bachelor's Degree,Medical,Sales,Sales Executive,2,4539,No,Frequently,25,10,7,0,1,10,1,3,12,1,3,2,1,2,3,3,No
+1221,36,Male,Divorced,Master's Degree,Life Sciences,R&D,Team Lead,1,2741,No,Rarely,6,7,7,1,7,7,1,4,14,1,1,3,3,3,1,3,No
+1224,30,Male,Divorced,Master's Degree,Life Sciences,R&D,Team Lead,2,3491,No,Rarely,7,10,7,8,9,10,1,4,13,3,1,3,1,2,3,3,No
+1225,44,Male,Single,Master's Degree,Other,R&D,Data Scientist,2,4541,No,Rarely,29,20,11,13,17,20,1,3,25,0,4,4,2,3,3,4,No
+1226,20,Male,Single,Bachelor's Degree,Marketing,Sales,Sales Representative,1,2678,No,Rarely,21,2,1,2,2,2,1,2,17,0,2,3,4,3,4,3,No
+1228,46,Male,Divorced,Master's Degree,Technical Degree,R&D,Manufacturing Director,2,7379,No,Rarely,2,6,3,1,4,12,2,3,11,1,4,4,3,2,3,3,No
+1231,42,Male,Married,Doctoral Degree,Medical,HR,Human Resources,2,6272,No,None,2,4,3,0,3,10,7,3,16,1,3,4,1,4,4,3,No
+1233,60,Male,Divorced,Master's Degree,Marketing,Sales,Sales Executive,2,5220,Yes,Rarely,7,11,7,1,9,12,0,3,18,1,2,2,2,3,4,3,No
+1234,32,Female,Married,Bachelor's Degree,Other,R&D,Team Lead,1,2743,No,Frequently,13,2,2,2,2,2,1,2,20,1,2,3,3,3,2,4,No
+1235,32,Female,Single,Associate's Degree,Life Sciences,R&D,Data Scientist,2,4998,Yes,Frequently,2,8,7,0,7,10,4,2,14,0,1,4,4,3,3,3,No
+1237,36,Female,Divorced,Bachelor's Degree,Technical Degree,R&D,Manufacturing Director,3,10252,Yes,Rarely,1,7,7,7,7,17,2,2,21,1,4,4,3,3,1,4,No
+1238,33,Male,Married,Bachelor's Degree,Medical,R&D,Data Scientist,1,2781,No,Rarely,9,14,10,4,10,15,0,5,13,1,4,1,2,3,3,3,No
+1239,40,Female,Divorced,Bachelor's Degree,Technical Degree,Sales,Sales Executive,2,6852,No,Rarely,10,5,1,1,3,7,7,2,12,1,4,4,2,4,2,3,No
+1240,25,Male,Single,Master's Degree,Life Sciences,Sales,Sales Executive,2,4950,No,Rarely,10,4,3,1,1,5,0,4,14,0,1,3,2,3,3,3,No
+1241,30,Male,Married,Bachelor's Degree,Medical,R&D,Data Scientist,1,3579,Yes,Rarely,1,11,9,5,7,12,0,2,21,1,2,4,1,3,3,4,No
+1242,42,Female,Married,Doctoral Degree,Medical,R&D,Customer Service Specialist,3,13191,Yes,Frequently,26,1,0,0,0,20,3,6,17,0,3,1,3,3,3,3,No
+1243,35,Female,Married,Associate's Degree,Marketing,Sales,Sales Executive,3,10377,Yes,None,8,13,2,4,12,16,4,6,11,1,2,3,2,2,2,3,No
+1244,27,Male,Married,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2235,Yes,Rarely,14,9,7,6,8,9,1,3,14,2,1,1,4,2,3,3,No
+1245,54,Female,Divorced,Master's Degree,Life Sciences,R&D,Manufacturing Director,3,10502,No,Frequently,1,5,4,1,4,33,7,2,17,1,1,4,1,1,3,3,No
+1246,44,Female,Married,High School,Life Sciences,R&D,Data Scientist,1,2011,No,Rarely,2,10,5,7,7,10,1,5,13,1,1,1,4,3,4,3,No
+1248,19,Female,Single,Bachelor's Degree,Medical,R&D,Data Scientist,1,1859,Yes,None,10,1,1,0,0,1,1,2,25,0,2,1,2,4,2,4,Yes
+1249,29,Female,Divorced,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,3760,No,Rarely,1,3,2,1,2,3,1,5,15,3,1,1,1,3,3,3,No
+1250,54,Male,Married,Bachelor's Degree,Life Sciences,R&D,Customer Service Specialist,4,17779,No,Rarely,3,10,9,0,9,36,3,2,14,0,1,4,1,3,3,3,No
+1251,31,Male,Married,Associate's Degree,Medical,R&D,Operations Analyst,2,6833,Yes,Rarely,11,6,5,0,1,6,1,2,12,0,3,3,4,2,3,3,No
+1252,31,Female,Single,Bachelor's Degree,Medical,R&D,Operations Analyst,2,6812,No,Rarely,24,10,9,1,8,10,1,2,19,0,3,3,2,3,2,3,No
+1254,59,Female,Single,Bachelor's Degree,Life Sciences,Sales,Sales Executive,2,5171,No,Rarely,3,6,1,0,5,13,5,2,17,0,1,3,4,3,2,3,No
+1255,43,Male,Married,Bachelor's Degree,Life Sciences,R&D,Customer Service Specialist,5,19740,No,Rarely,3,8,7,0,7,25,3,2,14,1,1,3,2,3,1,3,No
+1256,49,Male,Married,Associate's Degree,Medical,R&D,Store Manager,5,18711,No,Rarely,4,1,0,0,0,23,2,2,13,1,3,1,3,4,2,3,No
+1257,36,Male,Married,Bachelor's Degree,Technical Degree,R&D,Data Scientist,1,3692,No,Frequently,3,11,10,0,7,12,1,2,12,0,4,4,3,2,3,3,No
+1258,48,Male,Single,Associate's Degree,Technical Degree,R&D,Team Lead,1,2559,No,Rarely,2,1,0,0,0,7,5,4,11,0,4,4,3,2,4,3,No
+1259,27,Male,Divorced,Associate's Degree,Life Sciences,R&D,Data Scientist,1,2517,No,Rarely,4,5,3,0,3,5,1,2,11,3,1,1,2,3,3,3,No
+1260,29,Male,Divorced,Bachelor's Degree,Life Sciences,R&D,Operations Analyst,2,6623,Yes,Rarely,7,6,0,1,0,6,1,2,11,2,1,3,2,3,3,3,No
+1263,48,Male,Single,Bachelor's Degree,Life Sciences,R&D,Customer Service Specialist,5,18265,No,Rarely,1,1,0,0,0,25,6,3,12,0,1,4,3,4,2,3,No
+1264,29,Female,Divorced,Bachelor's Degree,Life Sciences,R&D,Customer Service Specialist,4,16124,No,Rarely,1,7,7,1,7,9,3,2,14,2,1,4,2,2,2,3,No
+1265,34,Female,Married,Bachelor's Degree,Technical Degree,R&D,Data Scientist,1,2585,No,Rarely,20,1,0,0,0,2,0,5,17,0,4,4,4,2,4,3,No
+1267,44,Male,Married,Bachelor's Degree,Marketing,Sales,Store Manager,5,18213,No,Rarely,5,22,9,3,10,26,7,5,11,1,2,2,3,3,3,3,No
+1268,33,Male,Divorced,Doctoral Degree,Marketing,Sales,Sales Executive,3,8380,Yes,Rarely,10,9,8,0,8,10,0,3,14,2,2,4,4,3,4,3,No
+1269,19,Female,Single,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2994,Yes,Rarely,25,1,0,0,1,1,1,2,12,0,1,2,4,3,4,3,No
+1270,23,Male,Married,Associate's Degree,Life Sciences,R&D,Data Scientist,1,1223,No,Rarely,1,1,0,0,1,1,1,2,22,1,1,4,4,3,3,4,No
+1273,25,Male,Single,High School,Life Sciences,Sales,Sales Representative,1,1118,Yes,Frequently,24,1,0,1,0,1,1,4,14,0,1,3,4,3,1,3,Yes
+1275,26,Male,Single,Associate's Degree,Life Sciences,R&D,Data Scientist,1,2875,Yes,Rarely,4,8,5,2,2,8,1,2,20,0,1,3,2,2,3,4,No
+1277,45,Female,Single,Bachelor's Degree,Marketing,Sales,Store Manager,5,18824,Yes,Rarely,2,24,10,1,11,26,2,2,16,0,2,1,1,3,1,3,Yes
+1278,55,Male,Divorced,High School,Medical,R&D,Operations Analyst,4,13577,Yes,None,8,33,9,15,0,34,1,3,15,1,2,4,4,3,2,3,No
+1279,21,Female,Single,Associate's Degree,Life Sciences,R&D,Team Lead,1,2625,No,Frequently,10,2,2,2,2,2,1,2,20,0,1,1,3,1,2,4,Yes
+1280,46,Female,Married,Associate's Degree,Marketing,Sales,Store Manager,5,18789,No,Rarely,4,11,4,0,8,26,2,2,14,1,2,4,3,3,2,3,No
+1281,34,Female,Single,Bachelor's Degree,Marketing,Sales,Sales Executive,2,4538,Yes,Rarely,2,3,2,0,2,4,0,3,12,0,2,3,4,3,3,3,No
+1282,51,Male,Divorced,Bachelor's Degree,Life Sciences,Sales,Store Manager,5,19847,Yes,Frequently,9,29,10,11,10,31,4,5,24,1,1,4,1,2,3,4,No
+1283,59,Male,Single,Master's Degree,Medical,R&D,Manufacturing Director,3,10512,No,Rarely,18,9,7,5,4,25,6,6,12,0,4,4,4,2,3,3,No
+1285,34,Female,Divorced,Bachelor's Degree,Medical,R&D,Team Lead,2,4444,No,Frequently,19,11,8,5,10,15,4,2,13,2,2,3,3,4,3,3,No
+1286,28,Male,Single,Master's Degree,Medical,R&D,Team Lead,1,2154,Yes,Frequently,1,4,2,0,2,5,0,2,11,0,3,4,3,2,3,3,No
+1288,44,Male,Divorced,Associate's Degree,Life Sciences,R&D,Store Manager,5,19190,No,Rarely,4,25,9,14,13,26,1,4,14,2,3,3,4,2,4,3,No
+1289,34,Male,Married,Bachelor's Degree,Life Sciences,HR,Human Resources,2,4490,No,Frequently,11,10,9,1,8,14,4,5,11,2,2,3,4,4,2,3,No
+1291,35,Male,Married,High School,Life Sciences,R&D,Data Scientist,1,3506,Yes,Rarely,6,3,2,2,2,4,0,3,14,0,3,3,4,3,3,3,No
+1292,42,Female,Married,Master's Degree,Medical,R&D,Data Scientist,2,2372,Yes,Rarely,7,1,0,0,0,18,6,2,16,0,2,2,4,3,4,3,No
+1293,43,Female,Single,Master's Degree,Marketing,Sales,Sales Executive,3,10231,No,Rarely,4,21,7,15,17,23,3,3,14,0,2,4,4,4,2,3,No
+1294,36,Female,Single,Master's Degree,Life Sciences,R&D,Manufacturing Director,2,5410,Yes,Rarely,2,16,14,5,12,18,9,2,11,0,2,3,4,3,3,3,No
+1295,44,Female,Married,Bachelor's Degree,Medical,R&D,Operations Analyst,3,7978,No,Rarely,15,10,7,0,5,10,1,2,11,1,4,1,4,3,3,3,Yes
+1296,28,Male,Married,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,3867,Yes,Frequently,2,2,2,2,2,2,1,2,12,1,4,4,2,3,2,3,No
+1297,51,Female,Single,Associate's Degree,Medical,R&D,Team Lead,1,2838,No,Frequently,6,7,0,7,7,8,0,6,14,0,3,2,2,2,2,3,No
+1298,30,Female,Single,Associate's Degree,Medical,R&D,Manufacturing Director,2,4695,Yes,None,9,8,4,1,7,10,7,3,18,0,3,3,3,3,3,3,No
+1299,29,Female,Divorced,Bachelor's Degree,Technical Degree,R&D,Team Lead,1,3339,Yes,Rarely,7,7,7,7,7,10,3,2,13,2,4,4,1,3,3,3,Yes
+1301,28,Male,Single,Bachelor's Degree,Technical Degree,R&D,Data Scientist,1,2080,No,Rarely,1,3,2,1,2,5,2,2,11,0,4,4,2,2,3,3,No
+1303,25,Female,Single,Bachelor's Degree,Medical,R&D,Data Scientist,1,2096,No,Rarely,1,2,2,2,1,2,1,3,18,0,2,4,4,2,3,3,No
+1304,32,Male,Married,Bachelor's Degree,Medical,Sales,Sales Executive,2,6209,No,Rarely,8,10,7,0,8,10,1,4,15,2,4,3,3,4,4,3,No
+1306,45,Female,Single,Bachelor's Degree,Medical,R&D,Store Manager,5,18061,No,Frequently,25,0,0,0,0,22,3,4,22,0,2,2,3,3,3,4,No
+1307,39,Female,Divorced,Master's Degree,Medical,R&D,Store Manager,4,17123,Yes,Rarely,13,19,9,15,2,21,6,4,13,2,2,3,4,3,2,3,No
+1308,58,Male,Divorced,Master's Degree,Life Sciences,R&D,Data Scientist,1,2372,No,Rarely,23,2,2,2,2,2,1,3,12,2,3,1,4,3,3,3,No
+1309,32,Male,Married,Associate's Degree,Life Sciences,R&D,Team Lead,2,4883,No,Rarely,7,10,4,1,1,10,1,3,18,1,3,4,1,3,3,3,Yes
+1310,39,Male,Single,Bachelor's Degree,Medical,R&D,Data Scientist,1,3904,No,Rarely,23,5,2,0,3,6,0,2,13,0,3,3,1,3,3,3,Yes
+1311,30,Female,Married,Bachelor's Degree,Technical Degree,R&D,Team Lead,2,4627,No,Rarely,6,9,2,6,7,10,0,6,12,1,4,4,1,3,2,3,No
+1312,36,Female,Married,Master's Degree,Technical Degree,R&D,Operations Analyst,3,7094,No,Rarely,10,7,7,1,7,10,3,0,12,0,4,4,1,3,3,3,No
+1314,46,Female,Single,Associate's Degree,Life Sciences,HR,Human Resources,1,3423,No,Rarely,1,7,6,5,7,10,6,3,12,0,3,4,3,4,3,3,No
+1315,28,Female,Married,Bachelor's Degree,Life Sciences,R&D,Team Lead,2,6674,No,None,1,9,8,7,5,10,0,6,11,3,4,3,1,3,1,3,No
+1317,50,Female,Married,Bachelor's Degree,Life Sciences,R&D,Customer Service Specialist,4,16880,Yes,Rarely,28,3,2,1,2,25,4,2,11,0,3,4,2,3,3,3,No
+1318,40,Male,Single,Master's Degree,Marketing,Sales,Sales Executive,3,9094,Yes,Rarely,25,5,4,1,0,9,2,2,12,0,2,4,3,3,2,3,Yes
+1319,52,Male,Single,Bachelor's Degree,Life Sciences,Sales,Sales Executive,3,8446,Yes,Rarely,5,8,7,7,7,10,9,2,19,0,2,2,3,2,3,3,Yes
+1321,30,Female,Married,Master's Degree,Medical,R&D,Store Manager,3,11916,Yes,Rarely,17,9,1,0,8,9,1,2,23,2,3,2,4,3,3,4,No
+1322,39,Male,Single,Associate's Degree,Life Sciences,R&D,Manufacturing Director,2,4534,No,Rarely,18,8,7,1,7,9,0,6,11,0,3,1,1,3,3,3,No
+1324,31,Female,Divorced,Master's Degree,Life Sciences,Sales,Sales Executive,3,9852,Yes,None,2,10,8,9,6,10,1,5,19,1,3,4,1,2,3,3,No
+1329,41,Male,Single,Associate's Degree,Medical,Sales,Sales Executive,2,6151,No,None,10,19,2,11,9,19,1,4,13,0,2,3,1,3,1,3,No
+1331,31,Female,Single,Bachelor's Degree,Life Sciences,Sales,Sales Representative,1,2302,Yes,Frequently,1,3,2,2,2,3,1,2,11,0,2,4,1,4,3,3,Yes
+1333,44,Male,Married,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,2362,No,Rarely,3,3,2,1,2,10,4,4,12,0,3,1,3,4,3,3,Yes
+1334,42,Male,Married,High School,Life Sciences,R&D,Store Manager,4,17861,Yes,None,2,20,8,2,10,21,0,3,13,0,3,3,4,2,3,3,No
+1336,55,Female,Married,Associate's Degree,Medical,R&D,Store Manager,5,19187,No,Rarely,2,19,9,9,11,23,4,5,14,1,3,4,4,3,1,3,No
+1338,56,Male,Single,Master's Degree,Life Sciences,HR,Store Manager,5,19717,No,Rarely,8,7,3,7,7,36,6,4,14,0,2,4,1,3,3,3,No
+1340,40,Male,Divorced,Associate's Degree,Life Sciences,R&D,Data Scientist,1,3544,No,None,16,4,2,0,0,6,9,0,16,1,3,3,2,3,3,3,No
+1344,34,Male,Divorced,Bachelor's Degree,Life Sciences,R&D,Operations Analyst,3,8500,No,Rarely,9,9,7,1,6,10,0,0,11,1,4,4,4,2,3,3,No
+1346,40,Male,Single,Bachelor's Degree,Life Sciences,R&D,Data Scientist,2,4661,No,Rarely,2,9,8,8,8,9,1,4,13,0,4,3,3,3,3,3,No
+1349,41,Female,Divorced,Bachelor's Degree,Marketing,Sales,Sales Executive,2,4103,No,Frequently,1,9,3,1,7,10,0,2,17,1,2,3,4,3,3,3,No
+1350,35,Male,Single,Master's Degree,Life Sciences,R&D,Data Scientist,2,4249,Yes,Frequently,4,9,6,1,1,9,1,3,11,0,3,3,2,3,3,3,No
+1352,51,Male,Divorced,Bachelor's Degree,Life Sciences,HR,Store Manager,4,14026,Yes,Rarely,5,33,9,0,10,33,1,2,11,1,2,3,2,3,3,3,No
+1355,38,Female,Divorced,Associate's Degree,Life Sciences,Sales,Sales Executive,2,6893,No,Rarely,2,7,7,1,7,11,3,3,15,1,3,2,4,3,3,3,No
+1356,34,Female,Single,Associate's Degree,Medical,Sales,Sales Executive,2,6125,No,Rarely,15,10,8,9,6,10,1,6,12,0,3,3,4,4,3,3,No
+1358,25,Male,Married,High School,Medical,R&D,Team Lead,1,3669,No,Rarely,19,3,2,1,2,7,3,6,11,3,4,4,3,2,3,3,No
+1360,58,Female,Married,Master's Degree,Medical,R&D,Manufacturing Director,3,10008,Yes,Rarely,7,10,9,5,9,31,7,0,14,0,3,3,4,2,2,3,Yes
+1361,40,Male,Married,Master's Degree,Life Sciences,R&D,Team Lead,1,2387,No,Rarely,1,4,2,0,3,7,3,3,22,1,2,2,3,3,3,4,No
+1362,36,Female,Married,Bachelor's Degree,Marketing,Sales,Sales Executive,2,4639,No,Frequently,7,15,7,6,13,17,2,2,16,1,2,1,4,2,4,3,No
+1363,48,Male,Single,Bachelor's Degree,Life Sciences,R&D,Manufacturing Director,3,7898,No,Rarely,4,10,9,0,8,11,1,2,11,0,4,4,3,3,3,3,No
+1364,27,Female,Married,Bachelor's Degree,Medical,Sales,Sales Representative,1,2534,No,Rarely,11,1,0,0,0,5,8,4,14,1,4,3,2,3,4,3,No
+1367,51,Female,Single,Associate's Degree,Technical Degree,R&D,Manufacturing Director,4,13142,No,Rarely,11,5,2,0,3,29,3,1,16,0,4,4,2,2,2,3,No
+1368,18,Female,Single,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,1611,No,None,1,0,0,0,0,0,1,5,15,0,4,4,3,4,3,3,No
+1369,35,Female,Married,Bachelor's Degree,Medical,R&D,Team Lead,2,5363,No,Rarely,1,9,7,0,0,10,0,0,12,1,4,4,2,3,2,3,No
+1371,27,Male,Single,High School,Life Sciences,Sales,Sales Executive,2,5071,No,Frequently,2,6,2,0,0,8,3,3,20,0,4,4,2,3,1,4,No
+1372,55,Male,Single,Master's Degree,Marketing,Sales,Sales Executive,4,13695,Yes,Rarely,13,19,7,3,8,24,6,2,17,0,2,1,3,2,4,3,Yes
+1373,56,Male,Married,Bachelor's Degree,Life Sciences,R&D,Manufacturing Director,4,13402,Yes,Rarely,23,19,16,15,9,33,4,0,12,1,2,4,1,3,3,3,No
+1374,34,Female,Divorced,High School,Technical Degree,R&D,Data Scientist,1,2029,No,None,26,5,4,0,0,5,1,2,20,3,4,4,3,3,2,4,No
+1375,40,Female,Divorced,High School,Medical,R&D,Operations Analyst,2,6377,No,Rarely,2,12,11,11,8,15,5,0,20,3,3,2,2,3,4,4,No
+1377,34,Male,Married,Bachelor's Degree,Medical,R&D,Team Lead,2,5429,No,Rarely,29,8,7,7,7,10,4,1,13,2,3,2,1,3,3,3,No
+1379,31,Female,Single,Bachelor's Degree,Life Sciences,Sales,Sales Representative,1,2785,No,Frequently,2,1,0,0,0,3,7,3,14,0,4,3,3,4,2,3,Yes
+1380,35,Female,Married,Master's Degree,Marketing,Sales,Sales Executive,2,4614,Yes,Frequently,18,4,2,3,2,5,0,0,18,1,2,4,3,2,3,3,Yes
+1382,38,Male,Divorced,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2610,No,Frequently,7,4,2,0,3,4,1,2,11,3,3,4,4,3,4,3,No
+1383,34,Female,Single,Master's Degree,Technical Degree,R&D,Operations Analyst,2,6687,No,Rarely,2,14,11,4,11,14,1,2,11,0,4,4,4,4,3,3,No
+1387,28,Male,Married,Bachelor's Degree,Life Sciences,Sales,Sales Executive,2,4724,No,Rarely,26,5,3,0,4,5,1,0,11,1,3,3,3,3,2,3,No
+1389,31,Male,Married,Master's Degree,Medical,R&D,Manufacturing Director,2,6179,Yes,Rarely,22,10,2,6,7,10,1,3,15,2,3,4,4,2,3,3,Yes
+1390,39,Male,Married,Master's Degree,Life Sciences,Sales,Sales Executive,2,6120,Yes,Rarely,21,5,4,1,4,8,3,2,12,2,4,1,4,4,2,3,No
+1391,51,Male,Married,Bachelor's Degree,Marketing,Sales,Sales Executive,3,10596,No,Frequently,2,4,2,3,2,14,2,5,11,0,2,2,2,3,3,3,No
+1392,41,Female,Divorced,Bachelor's Degree,Life Sciences,R&D,Data Scientist,2,5467,Yes,Frequently,22,6,2,3,3,12,3,4,14,2,4,4,1,2,3,3,No
+1394,37,Male,Married,High School,Life Sciences,R&D,Data Scientist,1,2996,Yes,Rarely,4,6,4,1,3,8,7,2,15,0,3,3,4,3,3,3,No
+1395,33,Male,Married,High School,Life Sciences,Sales,Sales Executive,2,9998,No,Frequently,5,5,4,1,2,8,6,2,13,0,4,2,1,4,3,3,No
+1396,32,Male,Married,High School,Marketing,Sales,Sales Executive,2,4078,Yes,Rarely,2,3,2,1,2,4,0,3,13,3,2,3,1,2,3,3,No
+1397,39,Male,Married,Associate's Degree,Life Sciences,R&D,Operations Analyst,3,10920,No,None,25,6,4,0,5,13,3,2,21,1,3,3,2,3,3,4,No
+1399,25,Male,Married,High School,Life Sciences,Sales,Sales Executive,2,6232,No,Rarely,18,3,2,1,2,6,2,3,11,0,3,1,2,2,4,3,No
+1401,52,Female,Married,Associate's Degree,Medical,R&D,Manufacturing Director,4,13247,Yes,Frequently,28,5,3,0,2,24,2,3,11,1,3,4,2,2,4,3,No
+1402,43,Female,Single,Bachelor's Degree,Medical,R&D,Data Scientist,2,4081,Yes,Rarely,6,20,7,1,8,20,1,3,14,0,3,1,1,1,2,3,No
+1403,27,Female,Married,Bachelor's Degree,Marketing,Sales,Sales Executive,2,5769,Yes,Rarely,10,6,2,4,4,6,1,3,11,0,2,4,4,3,2,3,No
+1405,27,Female,Single,Master's Degree,Life Sciences,R&D,Data Scientist,1,2394,Yes,Rarely,17,8,2,7,7,8,1,2,13,0,3,4,4,3,3,3,Yes
+1407,26,Male,Single,High School,Medical,R&D,Data Scientist,1,3904,No,Rarely,2,4,3,1,1,5,0,2,12,0,4,1,4,3,2,3,No
+1408,42,Female,Married,Bachelor's Degree,Human Resources,HR,Store Manager,4,16799,No,Rarely,10,20,7,0,9,21,0,5,14,1,3,3,3,3,3,3,No
+1409,52,Female,Married,Master's Degree,Other,R&D,Team Lead,1,2950,No,Rarely,8,5,4,0,4,12,9,2,13,0,3,3,3,1,3,3,No
+1411,37,Female,Single,Bachelor's Degree,Medical,R&D,Team Lead,1,3629,No,Rarely,11,3,2,0,2,8,4,6,18,0,3,1,1,3,3,3,No
+1412,35,Male,Single,Associate's Degree,Life Sciences,R&D,Manufacturing Director,3,9362,No,Frequently,18,2,2,2,2,10,2,2,11,0,4,3,3,3,3,3,No
+1415,25,Male,Married,Bachelor's Degree,Technical Degree,R&D,Team Lead,1,3229,No,Rarely,1,3,2,0,2,7,4,2,11,1,4,4,2,2,3,3,No
+1417,26,Male,Single,Bachelor's Degree,Other,R&D,Team Lead,1,3578,No,Rarely,7,7,7,0,7,8,0,2,12,0,1,3,4,3,4,3,No
+1419,29,Male,Single,Bachelor's Degree,Other,HR,Human Resources,3,7988,No,Rarely,17,10,9,0,9,10,1,3,13,0,3,2,1,2,2,3,No
+1420,49,Male,Single,Associate's Degree,Life Sciences,R&D,Team Lead,2,4284,No,Frequently,28,4,3,1,3,20,3,2,20,0,1,1,1,3,2,4,Yes
+1421,29,Female,Single,High School,Other,R&D,Operations Analyst,3,7553,Yes,Frequently,14,8,7,7,7,9,0,1,12,0,4,3,1,3,3,3,Yes
+1422,54,Female,Single,Bachelor's Degree,Medical,R&D,Customer Service Specialist,4,17328,No,Rarely,1,20,7,12,7,29,6,3,19,0,4,4,4,2,3,3,No
+1423,58,Female,Married,Bachelor's Degree,Medical,R&D,Customer Service Specialist,5,19701,Yes,Rarely,1,9,8,1,5,32,3,3,21,1,1,4,3,3,3,4,No
+1424,55,Male,Divorced,Master's Degree,Medical,R&D,Customer Service Specialist,4,14732,No,Rarely,1,7,7,0,0,31,2,4,13,2,4,2,4,4,4,3,No
+1425,36,Female,Single,Master's Degree,Marketing,Sales,Sales Executive,2,9278,Yes,Rarely,3,5,4,0,1,15,3,3,16,0,1,1,4,3,3,3,No
+1427,31,Female,Single,Master's Degree,Life Sciences,Sales,Sales Representative,1,1359,No,Frequently,1,1,0,0,0,1,1,3,12,0,3,2,2,3,1,3,Yes
+1428,30,Female,Divorced,Master's Degree,Marketing,Sales,Sales Executive,2,4779,No,Rarely,7,3,2,0,2,8,7,3,14,2,2,4,2,3,3,3,No
+1430,31,Female,Single,Doctoral Degree,Life Sciences,R&D,Customer Service Specialist,4,16422,No,Rarely,8,3,2,1,0,9,3,3,11,0,2,1,3,4,3,3,No
+1431,34,Male,Divorced,Master's Degree,Other,R&D,Data Scientist,1,2996,No,Frequently,1,4,3,1,3,10,5,2,14,2,3,4,3,3,3,3,No
+1433,31,Female,Single,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,1261,No,Rarely,8,1,0,0,0,1,1,3,12,0,2,1,3,4,2,3,Yes
+1434,27,Male,Married,High School,Life Sciences,R&D,Team Lead,1,2099,No,Rarely,11,5,0,1,4,6,0,3,14,0,3,2,2,4,3,3,No
+1435,36,Male,Single,Master's Degree,Life Sciences,R&D,Team Lead,2,5810,No,Rarely,4,10,4,1,8,10,1,2,16,0,4,1,3,2,2,3,No
+1436,36,Female,Married,Master's Degree,Marketing,Sales,Sales Executive,2,5647,No,Rarely,16,3,2,0,2,11,4,3,13,2,2,3,1,2,2,3,No
+1438,47,Male,Married,Bachelor's Degree,Technical Degree,R&D,Data Scientist,1,3420,No,Rarely,1,6,5,1,2,17,7,2,12,1,4,4,3,2,3,3,No
+1439,25,Male,Married,Associate's Degree,Life Sciences,Sales,Sales Representative,1,4400,No,Rarely,9,3,2,2,2,6,3,2,12,0,1,1,1,3,2,3,Yes
+1440,37,Male,Single,Associate's Degree,Technical Degree,R&D,Team Lead,1,3500,No,None,5,6,5,1,3,7,0,2,14,0,4,4,1,1,4,3,No
+1441,56,Female,Married,Associate's Degree,Life Sciences,R&D,Data Scientist,1,2066,No,Rarely,1,3,2,1,0,5,2,3,22,1,1,1,4,4,3,4,No
+1443,47,Female,Married,Master's Degree,Medical,R&D,Customer Service Specialist,4,17169,No,Rarely,2,20,17,5,6,26,3,2,19,2,3,1,2,4,3,3,No
+1445,24,Female,Married,High School,Medical,Sales,Sales Executive,2,4162,Yes,Rarely,4,5,4,0,3,5,1,3,12,2,3,4,3,3,3,3,No
+1446,32,Male,Married,Doctoral Degree,Marketing,Sales,Sales Executive,2,9204,No,Rarely,7,4,3,0,3,7,4,3,12,1,2,4,3,2,3,3,No
+1447,34,Female,Married,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,3294,No,Rarely,1,5,4,0,2,7,5,2,17,1,2,4,1,2,2,3,No
+1448,41,Male,Married,Doctoral Degree,Medical,R&D,Data Scientist,1,2127,Yes,Rarely,5,4,2,0,3,7,2,5,12,0,3,2,1,2,4,3,No
+1449,40,Male,Divorced,Master's Degree,Other,R&D,Team Lead,2,3975,No,None,9,8,7,0,7,11,3,2,11,2,3,3,3,4,3,3,No
+1453,31,Male,Divorced,Associate's Degree,Life Sciences,Sales,Sales Executive,3,10793,No,Rarely,8,13,7,9,9,13,1,5,18,1,4,1,1,3,3,3,No
+1457,46,Male,Divorced,Bachelor's Degree,Marketing,Sales,Sales Executive,3,10096,No,Rarely,9,7,7,4,3,28,4,1,11,1,1,1,1,4,3,3,Yes
+1458,39,Female,Single,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,3646,Yes,None,2,1,0,0,0,11,2,2,23,0,1,1,2,4,2,4,Yes
+1459,31,Female,Single,Doctoral Degree,Life Sciences,R&D,Manufacturing Director,3,7446,No,Frequently,1,10,8,4,7,10,1,2,11,0,2,3,1,3,4,3,Yes
+1460,45,Male,Divorced,Bachelor's Degree,Medical,R&D,Operations Analyst,3,10851,Yes,Rarely,20,7,7,0,7,24,2,2,18,1,1,2,2,3,1,3,No
+1461,31,Female,Single,Associate's Degree,Medical,HR,Human Resources,1,2109,No,Rarely,8,3,2,0,2,8,9,3,18,0,2,4,4,3,4,3,No
+1464,31,Male,Married,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,3722,Yes,Frequently,2,2,2,2,2,7,6,2,13,1,4,2,3,1,3,3,Yes
+1465,45,Male,Married,Bachelor's Degree,Technical Degree,R&D,Manufacturing Director,3,9380,Yes,Rarely,29,3,1,1,2,10,4,4,18,2,4,4,4,4,3,3,No
+1466,48,Male,Divorced,Bachelor's Degree,Marketing,Sales,Sales Executive,2,5486,No,Rarely,7,2,2,2,2,15,4,3,11,3,2,3,1,3,3,3,No
+1467,34,Female,Married,Master's Degree,Technical Degree,HR,Human Resources,1,2742,No,Rarely,9,2,2,2,2,2,1,0,15,0,4,4,4,3,3,3,Yes
+1468,40,Male,Divorced,High School,Medical,R&D,Customer Service Specialist,3,13757,No,None,8,9,8,4,8,16,2,5,11,1,2,4,3,3,2,3,No
+1469,28,Male,Single,Bachelor's Degree,Medical,Sales,Sales Executive,2,8463,No,Rarely,5,5,4,1,3,6,0,4,18,0,1,4,4,3,3,3,No
+1471,44,Male,Single,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,3162,No,None,5,5,2,0,3,7,3,5,14,0,3,3,4,3,2,3,No
+1472,53,Male,Single,Bachelor's Degree,Medical,R&D,Customer Service Specialist,4,16598,No,Rarely,2,9,8,8,8,35,4,2,12,0,2,4,2,2,4,3,No
+1473,49,Male,Married,Master's Degree,Technical Degree,R&D,Operations Analyst,2,6651,No,Rarely,5,3,2,1,2,20,2,0,14,1,4,4,2,2,3,3,No
+1474,40,Male,Divorced,Bachelor's Degree,Medical,R&D,Data Scientist,1,2345,No,Rarely,2,3,1,1,2,8,2,3,14,1,3,3,3,4,3,3,No
+1475,44,Male,Single,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,3420,No,Rarely,20,5,2,1,3,6,1,3,13,0,2,4,3,2,3,3,No
+1477,33,Male,Married,Bachelor's Degree,Medical,Sales,Sales Executive,2,4373,No,Frequently,7,4,3,0,3,5,0,2,14,2,3,4,1,3,3,3,No
+1478,34,Male,Single,Bachelor's Degree,Other,Sales,Sales Executive,2,4759,No,Rarely,3,13,9,3,12,15,3,2,18,0,1,4,4,3,1,3,No
+1479,30,Male,Married,High School,Life Sciences,Sales,Sales Executive,2,5301,No,Rarely,16,2,1,2,2,4,8,2,15,2,3,4,3,2,3,3,No
+1480,42,Female,Single,Associate's Degree,Medical,R&D,Team Lead,1,3673,No,Frequently,9,12,9,5,8,12,1,3,13,0,4,1,3,3,3,3,No
+1481,44,Female,Married,Doctoral Degree,Marketing,Sales,Sales Executive,2,4768,No,Frequently,1,1,0,0,0,11,7,4,12,1,2,1,3,2,3,3,No
+1482,30,Male,Divorced,Bachelor's Degree,Technical Degree,R&D,Data Scientist,1,1274,No,None,7,1,0,0,0,1,1,2,13,2,4,4,2,2,3,3,No
+1483,57,Male,Married,Associate's Degree,Life Sciences,R&D,Data Scientist,2,4900,No,Rarely,1,12,9,2,8,13,0,2,24,1,3,2,1,2,4,4,No
+1484,49,Male,Divorced,Master's Degree,Life Sciences,R&D,Operations Analyst,3,10466,No,Rarely,7,8,7,0,7,29,3,3,14,2,2,3,2,3,3,3,No
+1485,34,Male,Divorced,Bachelor's Degree,Medical,R&D,Customer Service Specialist,4,17007,No,Frequently,15,14,8,6,9,16,7,3,14,2,3,2,4,2,3,3,No
+1486,28,Male,Married,Bachelor's Degree,Technical Degree,Sales,Sales Representative,1,2909,No,Frequently,1,3,2,1,2,5,3,3,15,1,4,1,4,4,3,3,Yes
+1487,29,Female,Single,Bachelor's Degree,Technical Degree,Sales,Sales Executive,2,5765,No,Frequently,13,5,3,0,0,7,5,4,11,0,4,4,1,1,3,3,Yes
+1489,34,Female,Single,Master's Degree,Medical,Sales,Sales Executive,2,4599,Yes,Rarely,24,15,9,10,10,16,0,2,23,0,2,1,3,4,2,4,Yes
+1492,35,Male,Married,High School,Life Sciences,Sales,Sales Representative,1,2404,No,Rarely,7,1,0,0,0,1,1,3,13,1,3,4,1,3,3,3,No
+1494,24,Male,Single,Bachelor's Degree,Medical,R&D,Team Lead,1,3172,Yes,Frequently,9,0,0,0,0,4,2,2,11,0,1,2,3,2,3,3,Yes
+1495,24,Female,Married,Associate's Degree,Life Sciences,Sales,Sales Representative,1,2033,No,None,13,1,0,0,0,1,1,2,13,1,2,4,3,3,3,3,No
+1496,44,Male,Single,High School,Medical,R&D,Manufacturing Director,3,10209,Yes,Frequently,2,2,2,2,2,16,5,2,18,0,3,2,2,2,3,3,No
+1497,29,Male,Divorced,Bachelor's Degree,Life Sciences,Sales,Sales Executive,2,8620,No,Rarely,19,10,7,0,4,10,1,3,14,2,3,3,3,3,2,3,No
+1499,30,Male,Divorced,Bachelor's Degree,Life Sciences,HR,Human Resources,1,2064,No,Rarely,1,5,3,1,3,6,0,3,21,1,3,3,1,4,3,4,No
+1501,55,Male,Married,Master's Degree,Life Sciences,R&D,Operations Analyst,2,4035,Yes,Rarely,4,3,2,1,2,4,0,2,16,0,3,4,2,3,3,3,No
+1502,33,Female,Married,Master's Degree,Medical,R&D,Team Lead,1,3838,No,Rarely,4,5,4,0,2,8,8,5,11,0,2,1,4,3,2,3,No
+1503,47,Female,Married,Bachelor's Degree,Medical,Sales,Sales Executive,2,4591,Yes,Rarely,14,5,4,1,2,11,3,4,17,1,3,3,3,2,3,3,No
+1504,28,Male,Single,Associate's Degree,Medical,R&D,Team Lead,1,2561,No,Frequently,2,0,0,0,0,8,7,2,11,0,1,3,3,2,2,3,Yes
+1506,28,Male,Divorced,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,1563,No,Rarely,1,1,0,0,0,1,1,2,14,1,3,1,4,1,2,3,No
+1507,28,Male,Single,Bachelor's Degree,Life Sciences,Sales,Sales Executive,2,4898,No,Frequently,7,4,2,1,3,5,0,5,14,0,3,3,4,3,3,3,No
+1509,49,Female,Married,Associate's Degree,Medical,R&D,Team Lead,2,4789,No,Rarely,3,3,2,1,2,10,4,3,25,1,1,3,1,3,2,4,No
+1513,29,Female,Married,High School,Life Sciences,R&D,Team Lead,1,3180,No,Frequently,2,3,2,0,2,4,0,3,13,3,2,4,3,3,3,3,No
+1514,28,Male,Married,High School,Life Sciences,R&D,Manufacturing Director,2,6549,No,Rarely,29,8,6,1,7,8,1,2,14,2,2,3,2,2,1,3,No
+1515,33,Male,Single,Doctoral Degree,Life Sciences,R&D,Operations Analyst,2,6388,Yes,Rarely,8,0,0,0,0,14,2,6,17,0,3,4,1,3,3,3,No
+1516,32,Male,Single,Bachelor's Degree,Medical,R&D,Store Manager,3,11244,No,Rarely,10,5,2,0,0,10,2,5,25,0,4,3,2,4,3,4,No
+1520,54,Female,Divorced,Master's Degree,Medical,R&D,Store Manager,4,16032,No,Frequently,11,14,9,1,12,26,3,2,20,1,4,2,1,3,3,4,No
+1522,29,Male,Single,Master's Degree,Technical Degree,R&D,Data Scientist,1,2362,No,Rarely,1,9,7,0,7,11,6,2,13,0,1,1,3,1,2,3,Yes
+1523,44,Male,Married,Bachelor's Degree,Life Sciences,R&D,Customer Service Specialist,4,16328,No,Rarely,28,20,6,14,17,24,3,1,13,1,3,4,3,4,3,3,No
+1525,39,Female,Single,Bachelor's Degree,Life Sciences,R&D,Manufacturing Director,3,8376,No,Rarely,6,2,0,2,2,9,4,3,18,0,2,2,4,3,3,3,No
+1527,46,Female,Married,Bachelor's Degree,Life Sciences,Sales,Store Manager,4,16606,No,Rarely,3,13,12,5,1,23,8,2,12,1,2,3,4,4,3,3,No
+1529,35,Female,Single,Bachelor's Degree,Life Sciences,R&D,Operations Analyst,3,8606,No,Rarely,16,11,8,3,3,11,1,3,19,0,2,4,4,1,2,3,No
+1533,23,Male,Single,High School,Life Sciences,R&D,Team Lead,2,2272,No,Rarely,20,4,3,1,2,5,0,2,14,0,3,1,2,3,3,3,No
+1534,40,Male,Single,Master's Degree,Life Sciences,R&D,Team Lead,1,2018,No,Rarely,9,5,4,1,0,15,3,3,14,0,1,4,2,1,3,3,Yes
+1535,34,Male,Married,Bachelor's Degree,Technical Degree,Sales,Sales Executive,3,7083,Yes,Rarely,1,10,9,8,6,10,1,3,14,0,4,4,4,3,2,3,No
+1537,31,Female,Single,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,4084,No,Frequently,3,7,2,7,7,7,1,2,12,0,3,4,1,1,3,3,Yes
+1539,50,Male,Single,Doctoral Degree,Medical,R&D,Customer Service Specialist,4,14411,Yes,Frequently,22,32,6,13,9,32,1,2,13,0,4,3,4,3,1,3,No
+1541,34,Male,Married,Associate's Degree,Technical Degree,Sales,Sales Representative,1,2308,Yes,Rarely,7,11,10,5,7,12,0,4,25,1,4,4,2,3,3,4,No
+1542,42,Male,Married,Bachelor's Degree,Medical,R&D,Team Lead,1,4841,No,Rarely,2,1,0,0,0,4,4,3,14,1,2,3,2,3,2,3,No
+1543,37,Male,Married,Bachelor's Degree,Medical,R&D,Data Scientist,2,4285,No,Rarely,13,10,8,3,7,10,1,2,17,0,4,1,1,3,3,3,No
+1544,29,Female,Married,High School,Other,R&D,Operations Analyst,2,9715,No,Rarely,8,7,7,0,7,9,3,3,13,1,3,3,3,3,1,3,No
+1545,33,Male,Single,Bachelor's Degree,Life Sciences,R&D,Manufacturing Director,2,4320,No,Rarely,25,5,3,0,2,5,1,2,13,0,2,4,4,3,2,3,No
+1546,45,Male,Married,Bachelor's Degree,Technical Degree,R&D,Data Scientist,1,2132,No,Rarely,28,5,4,0,3,8,4,3,20,1,4,4,4,3,3,4,No
+1547,42,Male,Married,Bachelor's Degree,Life Sciences,R&D,Operations Analyst,3,10124,Yes,Frequently,2,20,8,13,9,24,2,3,14,1,4,4,3,1,3,3,No
+1548,40,Male,Married,Associate's Degree,Medical,Sales,Sales Executive,2,5473,No,Rarely,9,8,4,7,1,9,0,5,12,0,1,1,4,4,3,3,No
+1549,33,Male,Married,Master's Degree,Life Sciences,R&D,Team Lead,2,5207,Yes,Rarely,28,15,14,5,7,15,1,3,12,1,3,2,2,3,3,3,No
+1550,40,Male,Single,Associate's Degree,Medical,HR,Store Manager,4,16437,Yes,Rarely,6,21,7,7,7,21,1,2,21,0,4,3,4,3,3,4,No
+1551,24,Male,Divorced,Associate's Degree,Technical Degree,R&D,Team Lead,1,2296,No,Rarely,21,1,1,0,0,2,0,3,14,3,4,4,2,3,2,3,No
+1552,40,Male,Divorced,Associate's Degree,Life Sciences,R&D,Operations Analyst,2,4069,Yes,None,8,2,2,2,2,8,3,2,18,0,4,4,3,3,3,3,No
+1553,45,Male,Divorced,Master's Degree,Technical Degree,R&D,Operations Analyst,3,7441,No,Rarely,1,10,8,7,7,10,1,4,12,3,4,4,1,3,3,3,No
+1554,35,Female,Married,Master's Degree,Life Sciences,Sales,Sales Representative,1,2430,No,Rarely,28,5,3,4,2,6,0,5,23,2,3,2,1,3,2,4,No
+1555,32,Female,Married,Associate's Degree,Life Sciences,R&D,Data Scientist,2,5878,No,Rarely,5,7,1,2,5,12,3,2,12,1,2,4,1,3,2,3,No
+1556,36,Male,Single,Master's Degree,Life Sciences,Sales,Sales Representative,1,2644,Yes,Rarely,2,3,2,1,2,7,3,3,21,0,4,3,4,2,3,4,No
+1557,48,Female,Divorced,Master's Degree,Life Sciences,Sales,Sales Executive,2,6439,No,Rarely,16,8,7,7,7,18,8,2,14,1,3,3,3,3,3,3,No
+1558,29,Male,Married,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2451,No,Rarely,9,1,0,0,0,5,6,2,18,2,3,3,1,2,4,3,No
+1560,33,Male,Married,Master's Degree,Life Sciences,Sales,Sales Executive,2,6392,No,Rarely,8,2,2,2,2,8,2,6,13,1,1,1,4,1,3,3,No
+1562,30,Male,Married,Bachelor's Degree,Life Sciences,Sales,Sales Executive,2,9714,No,Rarely,1,10,8,6,7,10,1,4,11,1,1,2,4,3,2,3,Yes
+1563,38,Male,Married,Master's Degree,Human Resources,HR,Human Resources,2,6077,No,Frequently,10,6,3,1,2,10,3,2,11,0,3,3,3,3,3,3,No
+1564,35,Male,Single,Bachelor's Degree,Medical,R&D,Team Lead,1,2450,No,Rarely,1,3,0,1,2,3,1,3,19,0,1,4,2,3,2,3,No
+1568,30,Male,Married,Master's Degree,Technical Degree,Sales,Sales Executive,3,9250,No,Rarely,29,4,2,1,3,9,3,3,12,1,4,4,2,3,3,3,No
+1569,35,Female,Divorced,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,2074,Yes,Rarely,2,1,0,0,0,1,1,2,12,1,1,1,4,3,3,3,Yes
+1572,53,Female,Married,Doctoral Degree,Technical Degree,R&D,Manufacturing Director,3,10169,No,Rarely,2,33,7,1,9,34,0,4,16,1,4,3,2,3,2,3,Yes
+1573,38,Male,Married,Bachelor's Degree,Medical,R&D,Manufacturing Director,2,4855,No,Rarely,2,5,2,1,4,7,4,2,11,2,2,3,1,3,3,3,Yes
+1574,32,Male,Married,Master's Degree,Technical Degree,R&D,Data Scientist,2,4087,No,None,1,6,5,1,2,9,4,3,14,1,4,4,2,2,3,3,No
+1576,48,Female,Married,Master's Degree,Other,R&D,Data Scientist,1,2367,No,Rarely,15,8,2,7,6,10,8,3,12,1,3,3,4,2,3,3,No
+1577,34,Male,Single,Master's Degree,Medical,R&D,Data Scientist,1,2972,No,Rarely,7,1,0,0,0,1,1,4,13,0,4,1,3,1,3,3,No
+1578,55,Male,Married,Doctoral Degree,Marketing,Sales,Store Manager,5,19586,No,Rarely,26,36,6,2,13,36,1,3,21,1,1,3,3,3,2,4,No
+1580,34,Male,Married,Master's Degree,Life Sciences,R&D,Data Scientist,2,5484,No,Rarely,1,2,2,2,1,9,9,3,17,1,4,2,2,2,3,3,No
+1581,26,Female,Married,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2061,No,Rarely,3,1,0,0,0,1,1,5,21,0,4,1,1,3,3,4,No
+1582,38,Male,Married,Bachelor's Degree,Life Sciences,Sales,Sales Executive,2,9924,No,Rarely,14,9,8,7,7,10,0,3,11,1,2,3,4,3,3,3,No
+1583,38,Female,Single,Bachelor's Degree,Life Sciences,Sales,Sales Executive,2,4198,No,Rarely,16,3,2,1,2,8,2,5,12,0,2,2,2,4,3,3,No
+1585,36,Female,Single,Master's Degree,Life Sciences,Sales,Sales Executive,2,6815,No,Rarely,1,1,0,0,0,15,6,5,13,0,3,2,1,3,3,3,No
+1586,29,Male,Single,High School,Medical,R&D,Team Lead,1,4723,Yes,Rarely,3,10,9,1,5,10,1,3,18,0,1,2,4,3,3,3,No
+1587,35,Female,Single,Master's Degree,Medical,R&D,Operations Analyst,2,6142,Yes,Rarely,10,5,2,0,4,10,3,4,16,0,3,1,3,3,3,3,No
+1588,39,Male,Married,Bachelor's Degree,Medical,Sales,Sales Executive,3,8237,No,Rarely,6,7,6,7,6,11,2,3,11,1,3,4,1,3,4,3,No
+1590,29,Male,Divorced,High School,Life Sciences,R&D,Operations Analyst,2,8853,No,Frequently,2,6,4,1,3,6,1,0,19,1,4,1,4,4,3,3,No
+1591,50,Male,Married,Bachelor's Degree,Marketing,Sales,Store Manager,5,19331,Yes,Rarely,9,1,0,0,0,27,4,2,16,1,1,3,3,3,3,3,No
+1592,23,Male,Married,Bachelor's Degree,Technical Degree,R&D,Data Scientist,1,2073,No,Rarely,10,2,2,2,2,4,2,2,16,1,4,4,4,3,4,3,No
+1594,36,Male,Married,Master's Degree,Life Sciences,R&D,Team Lead,2,5562,Yes,Frequently,6,3,2,0,2,9,3,3,13,1,1,1,4,3,4,3,No
+1595,42,Male,Single,Associate's Degree,Other,R&D,Store Manager,5,19613,No,Rarely,9,1,0,0,1,24,8,2,22,0,4,4,4,3,2,4,No
+1596,35,Male,Married,Bachelor's Degree,Life Sciences,R&D,Team Lead,2,3407,No,Rarely,28,10,9,6,8,10,1,3,17,2,3,2,4,2,4,3,No
+1597,34,Male,Married,Master's Degree,Technical Degree,R&D,Operations Analyst,2,5063,No,Frequently,10,8,2,7,7,8,1,3,14,1,4,4,2,2,2,3,No
+1598,40,Female,Married,Associate's Degree,Life Sciences,Sales,Sales Executive,2,4639,No,Rarely,14,5,4,1,2,5,1,2,15,1,3,4,3,3,3,3,No
+1599,43,Male,Divorced,Bachelor's Degree,Technical Degree,R&D,Team Lead,1,4876,No,Rarely,27,6,4,0,2,8,5,0,12,1,4,4,3,3,4,3,No
+1601,35,Male,Married,Associate's Degree,Life Sciences,R&D,Team Lead,1,2690,No,Rarely,7,1,0,0,1,1,1,5,18,1,4,3,4,2,2,3,No
+1602,46,Male,Single,Master's Degree,Life Sciences,Sales,Store Manager,4,17567,No,Rarely,1,26,0,0,12,27,1,5,15,0,1,4,2,1,4,3,No
+1604,28,Male,Married,Bachelor's Degree,Medical,R&D,Team Lead,1,2408,Yes,Rarely,24,1,1,0,0,1,1,3,17,3,2,3,3,3,3,3,Yes
+1605,22,Female,Married,Associate's Degree,Other,R&D,Data Scientist,1,2814,Yes,None,26,4,2,1,3,4,1,2,14,0,3,2,2,2,2,3,No
+1606,50,Male,Married,Doctoral Degree,Medical,R&D,Operations Analyst,4,11245,Yes,Frequently,20,30,8,12,13,32,2,3,15,1,3,2,3,3,3,3,No
+1607,32,Female,Married,Master's Degree,Other,R&D,Data Scientist,1,3312,No,Rarely,5,3,2,0,2,6,3,3,17,2,4,2,4,3,4,3,No
+1608,44,Female,Divorced,Bachelor's Degree,Medical,R&D,Customer Service Specialist,5,19049,Yes,Rarely,7,22,7,1,10,23,0,4,14,1,4,2,4,2,3,3,No
+1609,30,Male,Married,Bachelor's Degree,Medical,R&D,Data Scientist,1,2141,No,Rarely,7,6,4,1,1,6,1,3,12,1,2,2,2,2,2,3,No
+1611,45,Female,Single,Doctoral Degree,Medical,R&D,Team Lead,2,5769,Yes,Rarely,5,10,7,1,4,10,1,3,14,0,1,3,1,3,1,3,No
+1612,45,Male,Married,Bachelor's Degree,Marketing,Sales,Sales Executive,2,4385,No,None,26,10,7,4,5,10,1,2,15,1,2,1,1,3,2,3,No
+1613,31,Male,Single,Master's Degree,Other,Sales,Sales Executive,2,5332,No,Frequently,2,5,2,0,3,10,7,3,13,0,3,4,4,3,3,3,No
+1614,36,Female,Married,Master's Degree,Life Sciences,R&D,Manufacturing Director,2,4663,Yes,Rarely,12,3,2,1,1,7,9,2,12,2,3,3,2,3,3,3,No
+1615,34,Male,Divorced,Master's Degree,Life Sciences,R&D,Manufacturing Director,2,4724,No,Frequently,10,9,7,7,2,9,1,3,13,1,4,3,1,3,4,3,No
+1617,49,Female,Married,Master's Degree,Life Sciences,R&D,Team Lead,1,3211,No,Rarely,25,9,6,1,4,10,1,3,14,1,3,3,4,2,3,3,No
+1618,39,Male,Married,Doctoral Degree,Medical,R&D,Manufacturing Director,2,5377,No,Rarely,10,7,7,7,7,10,2,3,13,3,1,2,4,3,3,3,No
+1619,27,Male,Divorced,Bachelor's Degree,Other,R&D,Team Lead,1,4066,No,Rarely,19,7,7,0,7,7,1,3,11,2,3,4,1,3,2,3,No
+1621,35,Male,Married,Doctoral Degree,Life Sciences,R&D,Data Scientist,2,5208,No,Rarely,18,16,15,1,10,16,1,2,11,0,3,2,4,3,4,3,No
+1622,28,Female,Divorced,Bachelor's Degree,Medical,R&D,Manufacturing Director,2,4877,No,Rarely,27,5,3,0,0,6,0,5,21,1,1,2,2,2,1,4,No
+1623,21,Male,Single,High School,Medical,R&D,Data Scientist,1,3117,No,Rarely,5,2,2,2,2,3,1,2,18,0,4,3,3,3,3,3,No
+1624,18,Female,Single,Associate's Degree,Medical,Sales,Sales Representative,1,1569,Yes,Frequently,3,0,0,0,0,0,1,2,12,0,4,2,3,4,3,3,Yes
+1625,47,Female,Married,Master's Degree,Life Sciences,HR,Store Manager,5,19658,No,Rarely,26,5,2,1,0,27,3,2,11,1,3,4,3,3,3,3,No
+1627,39,Male,Divorced,Associate's Degree,Medical,R&D,Team Lead,2,3069,No,Rarely,3,10,8,0,7,11,0,3,15,1,3,3,4,3,2,3,No
+1628,40,Female,Married,Bachelor's Degree,Life Sciences,R&D,Manufacturing Director,3,10435,No,Rarely,15,18,15,14,12,18,1,2,13,2,3,1,4,3,2,3,No
+1630,35,Female,Married,Master's Degree,Life Sciences,R&D,Operations Analyst,2,4148,No,None,8,14,11,2,9,15,1,5,12,1,3,3,4,3,3,3,No
+1631,37,Male,Married,Bachelor's Degree,Life Sciences,R&D,Manufacturing Director,2,5768,No,Rarely,19,4,3,0,2,9,3,2,17,3,3,3,1,2,3,3,No
+1633,39,Female,Single,Bachelor's Degree,Medical,R&D,Manufacturing Director,2,5042,No,Frequently,4,9,2,3,8,10,0,2,13,0,3,1,4,1,3,3,No
+1635,45,Female,Divorced,Associate's Degree,Other,R&D,Manufacturing Director,2,5770,No,Rarely,2,10,7,3,9,10,1,3,19,2,4,4,1,3,2,3,No
+1638,38,Female,Married,Associate's Degree,Medical,R&D,Manufacturing Director,3,7756,Yes,Rarely,2,5,4,0,2,10,3,6,19,1,3,4,4,4,2,3,No
+1639,35,Male,Married,Bachelor's Degree,Medical,Sales,Sales Executive,3,10306,No,Rarely,10,13,12,6,0,15,9,3,17,0,1,4,3,3,2,3,Yes
+1640,37,Female,Married,Bachelor's Degree,Medical,R&D,Data Scientist,1,3936,No,Rarely,10,8,4,7,7,8,1,2,11,1,2,2,1,1,3,3,No
+1641,40,Female,Single,Bachelor's Degree,Life Sciences,R&D,Manufacturing Director,3,7945,Yes,Rarely,16,4,2,3,3,18,6,2,15,0,4,3,4,2,3,3,No
+1642,44,Male,Married,Doctoral Degree,Human Resources,HR,Human Resources,2,5743,Yes,Frequently,1,10,7,0,2,14,4,3,11,0,4,1,3,3,3,3,No
+1644,48,Male,Married,Doctoral Degree,Medical,R&D,Store Manager,4,15202,No,Frequently,4,2,2,2,2,23,2,3,25,1,4,3,2,3,2,4,No
+1645,35,Male,Divorced,Associate's Degree,Medical,Sales,Sales Executive,2,5440,Yes,Rarely,15,2,2,2,2,7,6,2,14,2,4,1,4,2,1,3,Yes
+1646,24,Female,Single,High School,Technical Degree,R&D,Data Scientist,1,3760,Yes,Frequently,2,6,3,1,3,6,1,2,13,0,4,4,3,3,3,3,No
+1647,27,Female,Married,Bachelor's Degree,Medical,R&D,Data Scientist,1,3517,No,Rarely,8,3,2,0,2,5,7,0,17,0,3,2,1,3,4,3,No
+1648,27,Male,Single,Bachelor's Degree,Medical,R&D,Data Scientist,1,2580,No,Frequently,2,4,2,1,2,6,2,0,13,0,4,4,3,2,3,3,No
+1649,40,Male,Single,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,2166,Yes,Rarely,7,4,2,0,3,10,3,3,14,0,1,1,2,1,3,3,Yes
+1650,29,Male,Single,Bachelor's Degree,Medical,Sales,Sales Executive,2,5869,No,Rarely,10,5,2,1,4,8,9,2,11,0,3,3,3,3,2,3,No
+1651,36,Female,Married,Master's Degree,Life Sciences,R&D,Operations Analyst,3,8008,No,Rarely,5,3,2,0,2,9,4,6,12,2,3,2,3,3,3,3,No
+1653,25,Male,Divorced,High School,Life Sciences,R&D,Manufacturing Director,2,5206,No,Frequently,2,7,7,0,7,7,1,6,17,2,3,4,3,3,4,3,No
+1654,39,Male,Married,Bachelor's Degree,Medical,R&D,Manufacturing Director,2,5295,No,Rarely,12,5,4,1,0,7,4,3,21,0,2,4,3,3,3,4,No
+1655,49,Female,Married,Master's Degree,Other,R&D,Customer Service Specialist,4,16413,No,Rarely,22,4,2,1,2,27,3,2,16,2,2,1,2,3,3,3,No
+1656,50,Female,Divorced,Doctoral Degree,Life Sciences,R&D,Customer Service Specialist,3,13269,No,Rarely,17,14,11,1,11,19,5,3,15,3,3,4,3,3,2,3,No
+1657,20,Female,Single,Bachelor's Degree,Medical,Sales,Sales Representative,1,2783,No,Rarely,2,2,2,2,2,2,1,3,19,0,3,3,1,3,3,3,No
+1658,34,Female,Divorced,Bachelor's Degree,Life Sciences,R&D,Data Scientist,2,5433,No,Rarely,3,11,8,7,9,11,1,2,12,1,2,4,3,3,3,3,No
+1659,36,Male,Single,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,2013,No,Rarely,7,4,3,1,3,15,2,4,11,0,2,1,3,3,3,3,No
+1661,49,Female,Married,High School,Life Sciences,R&D,Operations Analyst,4,13966,Yes,Rarely,6,15,11,2,12,30,2,3,19,1,3,3,2,3,2,3,No
+1662,36,Female,Married,Master's Degree,Medical,R&D,Manufacturing Director,2,4374,No,None,1,3,2,1,2,4,0,6,15,0,3,4,3,3,2,3,No
+1664,36,Male,Divorced,Associate's Degree,Life Sciences,R&D,Operations Analyst,2,6842,No,Rarely,3,5,4,0,4,13,6,3,20,1,1,4,1,3,4,4,No
+1665,54,Female,Married,Doctoral Degree,Medical,R&D,Store Manager,4,17426,No,Rarely,22,10,8,4,7,36,3,6,25,1,3,2,3,3,3,4,No
+1666,43,Male,Married,Associate's Degree,Life Sciences,R&D,Customer Service Specialist,4,17603,No,Rarely,15,14,10,6,11,14,1,3,24,1,3,3,1,3,2,4,No
+1667,35,Male,Single,Master's Degree,Other,Sales,Sales Executive,2,4581,Yes,Frequently,12,11,9,6,7,13,3,2,24,0,4,4,1,4,3,4,Yes
+1668,38,Male,Married,Bachelor's Degree,Life Sciences,R&D,Data Scientist,2,4735,No,Frequently,1,13,11,2,9,19,7,4,15,2,4,4,4,4,3,3,No
+1669,29,Male,Divorced,Bachelor's Degree,Medical,Sales,Sales Executive,2,4187,Yes,Rarely,5,10,0,0,9,10,1,3,13,1,2,1,2,2,2,3,No
+1670,33,Male,Divorced,Master's Degree,Medical,Sales,Sales Executive,2,5505,No,Rarely,2,6,2,0,4,6,1,5,14,2,4,4,3,3,3,3,No
+1671,32,Male,Divorced,Bachelor's Degree,Medical,R&D,Data Scientist,2,5470,No,Rarely,2,9,5,1,6,10,0,4,13,2,2,4,3,2,3,3,No
+1673,31,Female,Married,Master's Degree,Life Sciences,Sales,Sales Executive,2,5476,No,Rarely,5,10,0,0,2,10,1,2,11,2,4,1,1,3,3,3,No
+1674,49,Female,Divorced,Bachelor's Degree,Medical,R&D,Team Lead,1,2587,Yes,Rarely,16,2,2,2,2,17,4,2,16,1,1,4,2,2,3,3,No
+1675,38,Female,Single,Bachelor's Degree,Medical,R&D,Team Lead,1,2440,No,Frequently,2,4,3,3,3,4,1,3,22,0,2,4,2,3,2,4,No
+1676,47,Female,Divorced,Master's Degree,Life Sciences,Sales,Store Manager,4,15972,No,Rarely,2,3,2,1,2,29,6,2,14,3,2,2,3,3,4,3,No
+1677,49,Male,Single,Bachelor's Degree,Life Sciences,R&D,Store Manager,4,15379,No,Rarely,1,8,7,0,0,23,4,2,14,0,3,3,1,3,3,3,No
+1678,41,Male,Single,Associate's Degree,Life Sciences,Sales,Sales Executive,3,7082,Yes,Rarely,23,2,0,0,2,21,3,2,16,0,3,4,4,3,3,3,No
+1680,20,Male,Single,High School,Life Sciences,Sales,Sales Representative,1,2728,No,Rarely,9,2,2,0,2,2,1,3,11,0,1,4,1,3,3,3,No
+1681,33,Female,Divorced,Bachelor's Degree,Life Sciences,Sales,Sales Executive,2,5368,Yes,None,16,6,5,1,2,7,1,2,25,1,4,3,3,3,3,4,No
+1682,36,Male,Married,Master's Degree,Life Sciences,R&D,Operations Analyst,2,5347,No,Rarely,26,3,2,0,2,10,6,2,14,2,3,1,2,2,3,3,No
+1683,44,Female,Divorced,Bachelor's Degree,Life Sciences,HR,Human Resources,1,3195,Yes,Rarely,1,2,2,2,2,8,4,2,18,3,4,3,1,3,3,3,No
+1684,23,Male,Single,High School,Medical,R&D,Team Lead,1,3989,Yes,Rarely,8,5,4,1,2,5,1,2,11,0,3,4,1,3,2,3,Yes
+1687,38,Female,Married,Associate's Degree,Medical,R&D,Team Lead,1,3306,No,Rarely,4,0,0,0,0,7,7,5,19,1,3,4,4,2,3,3,No
+1689,53,Male,Married,Master's Degree,Medical,R&D,Operations Analyst,3,7005,No,Rarely,24,4,3,1,2,11,3,2,15,0,4,2,3,3,4,3,No
+1691,48,Female,Married,Associate's Degree,Medical,Sales,Sales Representative,1,2655,Yes,Frequently,7,9,7,7,7,19,2,3,11,2,3,4,3,3,3,3,Yes
+1692,32,Male,Single,Master's Degree,Life Sciences,R&D,Team Lead,1,1393,No,Rarely,2,1,0,0,0,1,1,2,12,0,2,4,1,3,3,3,Yes
+1693,26,Male,Single,Bachelor's Degree,Medical,R&D,Team Lead,1,2570,No,None,7,7,7,5,7,7,1,5,20,0,4,4,3,3,3,4,No
+1694,55,Male,Divorced,Bachelor's Degree,Technical Degree,R&D,Data Scientist,1,3537,No,Rarely,22,4,2,1,2,8,5,1,12,1,4,4,4,3,2,3,No
+1696,34,Male,Married,Associate's Degree,Medical,R&D,Team Lead,2,3986,No,Rarely,5,15,10,4,13,15,1,3,14,1,4,2,3,4,2,3,No
+1697,60,Male,Divorced,Master's Degree,Medical,R&D,Operations Analyst,3,10883,No,Rarely,1,1,0,0,0,19,3,2,20,1,4,3,3,4,1,4,No
+1698,33,Male,Married,Bachelor's Degree,Medical,R&D,Team Lead,1,2028,No,Rarely,21,14,11,2,13,14,1,6,18,3,2,2,4,3,4,3,No
+1700,37,Male,Divorced,Master's Degree,Medical,Sales,Sales Executive,2,9525,No,Frequently,1,6,3,1,3,6,1,2,14,2,4,3,3,2,1,3,No
+1701,34,Female,Married,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2929,No,Rarely,19,10,9,8,7,10,1,3,12,0,4,2,2,3,2,3,No
+1702,23,Male,Divorced,Bachelor's Degree,Life Sciences,Sales,Sales Representative,1,2275,Yes,Rarely,7,3,2,0,2,3,1,2,21,1,4,3,2,3,3,4,Yes
+1703,44,Female,Married,Bachelor's Degree,Life Sciences,R&D,Operations Analyst,3,7879,Yes,Rarely,2,8,7,6,7,9,1,2,19,1,4,3,2,3,4,3,No
+1704,35,Male,Single,Master's Degree,Medical,R&D,Data Scientist,1,4930,Yes,Frequently,2,5,4,1,4,6,0,2,14,0,4,1,3,4,2,3,No
+1706,43,Male,Married,Bachelor's Degree,Medical,Sales,Sales Executive,2,7847,Yes,Rarely,2,10,9,8,8,10,1,3,17,1,4,4,1,3,3,3,No
+1707,24,Male,Married,Bachelor's Degree,Medical,R&D,Data Scientist,1,4401,No,Rarely,9,5,3,0,4,5,1,1,16,1,3,3,4,3,4,3,No
+1708,41,Male,Single,Bachelor's Degree,Marketing,Sales,Sales Executive,3,9241,No,Rarely,6,10,8,8,7,10,1,3,12,0,1,4,2,3,3,3,No
+1709,29,Female,Married,Master's Degree,Medical,R&D,Team Lead,1,2974,No,Rarely,9,5,3,1,2,9,9,2,17,1,3,4,3,3,3,3,No
+1710,36,Female,Single,Master's Degree,Life Sciences,Sales,Sales Representative,2,4502,No,Rarely,2,13,7,6,7,17,3,2,15,0,4,3,3,2,3,3,No
+1712,45,Male,Married,High School,Life Sciences,R&D,Operations Analyst,3,10748,No,None,1,23,15,14,4,25,3,3,23,1,3,3,4,2,2,4,No
+1714,24,Male,Married,High School,Human Resources,HR,Human Resources,1,1555,No,Rarely,22,1,0,0,0,1,1,2,11,1,3,4,3,3,1,3,Yes
+1716,47,Male,Married,Bachelor's Degree,Life Sciences,Sales,Sales Executive,4,12936,No,Frequently,9,23,5,14,10,25,7,3,11,0,3,3,3,1,1,3,Yes
+1718,26,Male,Married,Master's Degree,Medical,R&D,Team Lead,1,2305,No,Rarely,17,3,2,0,2,3,1,3,15,3,3,4,3,4,1,3,No
+1719,45,Female,Single,Associate's Degree,Technical Degree,R&D,Customer Service Specialist,4,16704,No,Rarely,28,21,6,8,6,21,1,2,11,0,4,4,3,3,2,3,No
+1720,32,Male,Married,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,3433,No,Frequently,10,5,2,1,3,10,6,3,13,1,3,1,1,2,3,3,No
+1721,31,Male,Married,Master's Degree,Life Sciences,R&D,Team Lead,1,3477,No,Rarely,2,5,2,0,3,6,1,2,14,1,3,2,4,4,3,3,No
+1722,41,Male,Married,Bachelor's Degree,Human Resources,HR,Human Resources,2,6430,No,None,4,3,2,1,2,10,6,4,19,1,2,3,2,3,1,3,No
+1724,40,Female,Married,Associate's Degree,Life Sciences,R&D,Manufacturing Director,2,6516,Yes,Rarely,8,1,0,0,0,18,2,3,16,1,1,2,2,3,3,3,No
+1725,24,Male,Divorced,High School,Medical,R&D,Team Lead,1,3907,No,Rarely,29,6,2,1,2,6,1,2,13,3,3,2,2,4,3,3,No
+1727,46,Male,Single,Master's Degree,Life Sciences,R&D,Operations Analyst,2,5562,No,Rarely,13,10,7,0,9,19,6,3,14,0,2,3,4,3,3,3,No
+1728,35,Male,Married,Master's Degree,Life Sciences,R&D,Manufacturing Director,2,6883,No,Rarely,27,7,7,0,7,17,2,3,16,1,3,4,2,3,3,3,No
+1729,30,Male,Married,High School,Life Sciences,R&D,Data Scientist,1,2862,No,Rarely,16,10,0,0,8,10,1,2,12,1,4,2,2,2,3,3,No
+1731,47,Male,Married,Master's Degree,Marketing,Sales,Sales Executive,2,4978,No,None,2,1,0,0,0,4,7,3,11,1,2,3,4,1,3,3,No
+1732,46,Male,Divorced,Bachelor's Degree,Life Sciences,Sales,Sales Executive,3,10368,Yes,Rarely,2,10,6,0,3,13,4,5,12,1,4,3,2,2,3,3,No
+1733,36,Male,Divorced,Doctoral Degree,Marketing,Sales,Sales Executive,2,6134,Yes,Rarely,13,2,2,2,2,16,5,3,13,3,1,2,2,3,2,3,Yes
+1734,32,Male,Single,Associate's Degree,Life Sciences,Sales,Sales Executive,2,6735,No,Rarely,1,0,0,0,0,10,6,2,15,0,2,1,2,3,1,3,Yes
+1735,23,Female,Single,High School,Medical,R&D,Team Lead,1,3295,No,Rarely,4,3,2,1,2,3,1,3,13,0,2,3,3,1,3,3,No
+1736,31,Female,Single,High School,Technical Degree,R&D,Manufacturing Director,2,5238,No,Frequently,24,5,4,1,4,9,2,3,20,0,4,4,4,2,3,4,No
+1737,39,Male,Married,Bachelor's Degree,Life Sciences,R&D,Team Lead,2,6472,Yes,None,1,9,8,5,8,9,1,2,15,1,4,4,4,3,3,3,No
+1739,32,Male,Married,Bachelor's Degree,Life Sciences,Sales,Sales Executive,3,9610,No,Rarely,19,4,3,0,2,10,3,2,13,1,3,4,3,1,1,3,No
+1740,40,Male,Single,Master's Degree,Medical,Sales,Store Manager,5,19833,No,Rarely,7,21,8,12,8,21,1,3,14,0,2,2,2,2,3,3,No
+1744,45,Female,Married,Bachelor's Degree,Life Sciences,HR,Human Resources,3,9756,No,Rarely,4,5,0,0,3,9,4,2,21,2,3,3,3,4,1,4,No
+1745,30,Female,Single,Master's Degree,Technical Degree,R&D,Data Scientist,1,4968,No,Frequently,2,9,7,0,7,10,0,2,16,0,4,4,4,3,2,3,No
+1746,24,Male,Married,Bachelor's Degree,Medical,HR,Human Resources,1,2145,No,Frequently,10,2,2,2,1,3,0,2,14,1,4,1,4,3,3,3,No
+1747,30,Female,Divorced,Bachelor's Degree,Human Resources,HR,Human Resources,1,2180,No,Frequently,8,4,2,1,2,6,6,0,11,1,4,3,3,2,2,3,Yes
+1749,31,Male,Married,Bachelor's Degree,Technical Degree,Sales,Sales Executive,2,8346,No,Rarely,5,5,2,0,2,6,1,3,19,1,4,4,3,3,3,3,No
+1751,27,Female,Single,Bachelor's Degree,Medical,R&D,Data Scientist,1,3445,No,Rarely,8,6,2,1,4,6,1,5,11,0,4,3,3,2,3,3,No
+1752,29,Female,Single,Bachelor's Degree,Marketing,Sales,Sales Representative,1,2760,No,Rarely,9,2,2,2,2,2,1,3,13,0,1,2,3,3,1,3,Yes
+1753,29,Male,Single,Bachelor's Degree,Life Sciences,R&D,Operations Analyst,2,6294,Yes,Frequently,1,3,2,0,2,10,8,5,12,0,3,4,4,4,4,3,No
+1754,30,Male,Divorced,Associate's Degree,Marketing,Sales,Sales Executive,3,7140,No,Rarely,15,7,7,1,7,12,2,2,11,1,2,3,1,3,2,3,No
+1755,34,Male,Married,Master's Degree,Medical,R&D,Data Scientist,1,2932,Yes,Rarely,2,5,0,1,2,6,0,3,14,3,4,4,1,3,4,3,No
+1756,33,Female,Single,Bachelor's Degree,Marketing,Sales,Sales Executive,2,5147,No,None,2,11,7,1,7,13,8,2,15,0,2,4,4,2,3,3,No
+1757,49,Female,Single,Master's Degree,Marketing,Sales,Sales Executive,2,4507,No,Rarely,11,5,1,0,4,8,3,1,12,0,2,4,3,4,3,3,No
+1758,33,Female,Single,Bachelor's Degree,Life Sciences,Sales,Sales Executive,3,8564,Yes,Rarely,16,0,0,0,0,11,2,2,20,0,1,1,3,2,3,4,Yes
+1760,38,Female,Married,Associate's Degree,Medical,R&D,Team Lead,1,2468,No,Frequently,2,6,1,0,5,9,4,4,14,1,2,3,2,2,2,3,No
+1761,31,Male,Married,Master's Degree,Marketing,Sales,Sales Executive,3,8161,No,Rarely,16,1,0,0,0,10,2,2,13,3,1,1,1,3,3,3,Yes
+1762,29,Female,Divorced,Bachelor's Degree,Technical Degree,R&D,Data Scientist,1,2109,No,Rarely,4,1,0,0,0,1,1,2,13,1,4,4,3,3,2,3,No
+1763,30,Male,Married,Bachelor's Degree,Life Sciences,R&D,Operations Analyst,2,5294,No,Rarely,16,7,0,1,7,10,3,3,16,1,3,3,3,3,4,3,No
+1764,32,Male,Single,Master's Degree,Technical Degree,R&D,Data Scientist,1,2718,No,None,5,7,7,0,7,12,2,3,14,0,4,4,2,3,3,3,No
+1766,38,Male,Married,Bachelor's Degree,Medical,R&D,Operations Analyst,2,5811,Yes,Rarely,18,1,0,1,0,15,3,2,16,1,4,2,3,3,1,3,No
+1767,43,Male,Married,Bachelor's Degree,Technical Degree,R&D,Data Scientist,1,2437,Yes,Frequently,17,1,0,0,0,6,9,4,16,1,3,3,4,3,2,3,Yes
+1768,42,Male,Divorced,Bachelor's Degree,Medical,R&D,Team Lead,1,2766,No,Rarely,12,5,3,0,4,7,8,6,22,3,2,2,2,2,3,4,No
+1770,55,Male,Married,Bachelor's Degree,Medical,R&D,Customer Service Specialist,5,19038,No,Rarely,2,1,0,0,0,34,8,2,12,3,1,3,2,3,2,3,No
+1771,33,Male,Divorced,Bachelor's Degree,Technical Degree,R&D,Data Scientist,2,3055,No,None,4,9,8,1,7,11,5,2,15,2,4,4,4,2,3,3,No
+1772,41,Male,Divorced,Master's Degree,Life Sciences,R&D,Team Lead,1,2289,No,Rarely,9,5,3,0,4,5,1,2,20,2,1,3,2,3,3,4,No
+1774,34,Male,Divorced,Bachelor's Degree,Life Sciences,Sales,Sales Executive,2,4001,Yes,None,10,15,14,0,7,15,1,3,14,1,3,4,3,3,3,3,No
+1775,53,Female,Married,Master's Degree,Medical,R&D,Manufacturing Director,4,12965,Yes,None,1,3,2,0,2,27,4,2,20,3,3,1,4,2,2,4,No
+1778,43,Male,Single,Bachelor's Degree,Life Sciences,HR,Human Resources,1,3539,No,Rarely,2,9,7,1,8,10,0,5,13,0,4,2,2,3,3,3,No
+1779,34,Female,Single,Associate's Degree,Life Sciences,Sales,Sales Executive,2,6029,No,Rarely,3,2,2,2,2,6,5,3,12,0,4,4,1,3,1,3,No
+1780,21,Male,Single,High School,Marketing,Sales,Sales Representative,1,2679,No,Rarely,7,1,0,1,0,1,1,3,13,0,1,2,2,3,3,3,Yes
+1782,38,Female,Married,Associate's Degree,Other,R&D,Team Lead,1,3702,No,Rarely,6,5,4,0,4,5,1,3,11,1,3,4,2,3,2,3,No
+1783,22,Female,Married,High School,Medical,R&D,Team Lead,1,2398,Yes,Rarely,8,1,0,0,0,1,1,6,17,0,1,3,3,3,3,3,Yes
+1784,31,Female,Married,Master's Degree,Marketing,Sales,Sales Executive,2,5468,No,Rarely,29,12,7,5,7,13,1,3,14,2,2,1,1,3,2,3,No
+1786,51,Female,Married,Bachelor's Degree,Technical Degree,R&D,Store Manager,3,13116,No,Rarely,3,2,2,2,2,15,2,2,11,0,4,4,4,3,3,3,No
+1787,37,Male,Married,Associate's Degree,Marketing,Sales,Sales Executive,2,4189,No,Rarely,9,5,2,0,3,5,1,2,14,2,2,2,1,3,2,3,No
+1789,46,Male,Divorced,Master's Degree,Medical,R&D,Customer Service Specialist,5,19328,Yes,Rarely,2,2,1,2,2,24,7,3,17,1,4,3,3,3,3,3,No
+1790,36,Male,Married,Bachelor's Degree,Life Sciences,R&D,Operations Analyst,3,8321,Yes,Rarely,10,12,8,5,7,15,7,1,13,1,1,4,4,3,3,3,No
+1792,44,Male,Divorced,Associate's Degree,Medical,R&D,Data Scientist,1,2342,Yes,Frequently,1,5,3,2,3,6,1,2,12,3,2,3,3,2,3,3,Yes
+1794,37,Male,Divorced,Associate's Degree,Other,HR,Human Resources,2,4071,No,Rarely,8,10,0,4,7,19,2,4,13,0,2,3,3,2,3,3,No
+1797,35,Male,Single,Bachelor's Degree,Life Sciences,Sales,Sales Executive,2,5813,Yes,Rarely,27,10,7,7,7,10,1,2,18,0,4,3,4,3,3,3,Yes
+1798,33,Male,Married,Master's Degree,Life Sciences,R&D,Data Scientist,1,3143,No,Rarely,8,10,8,7,6,14,6,1,19,1,3,4,2,3,4,3,No
+1799,28,Male,Married,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2044,No,Rarely,1,5,3,0,3,5,1,6,11,1,4,3,3,4,3,3,No
+1800,39,Male,Single,High School,Medical,R&D,Customer Service Specialist,3,13464,No,Rarely,10,4,3,2,2,9,7,3,21,0,3,3,3,3,3,4,No
+1801,46,Male,Single,Associate's Degree,Life Sciences,Sales,Sales Executive,2,7991,No,None,26,2,2,2,2,6,8,3,15,0,2,2,3,3,2,3,No
+1802,40,Female,Married,Associate's Degree,Life Sciences,R&D,Team Lead,1,3377,No,Rarely,2,4,3,0,2,7,4,5,17,1,3,3,4,2,3,3,No
+1803,42,Male,Married,Bachelor's Degree,Medical,R&D,Operations Analyst,2,5538,No,Rarely,13,0,0,0,0,10,5,2,18,2,3,2,3,2,4,3,No
+1804,35,Male,Divorced,Associate's Degree,Medical,R&D,Manufacturing Director,2,5762,No,None,2,7,7,1,7,15,2,6,14,1,4,2,3,3,3,3,No
+1805,38,Male,Divorced,Bachelor's Degree,Human Resources,HR,Human Resources,1,2592,No,None,2,11,10,3,8,13,5,3,13,3,2,1,4,3,3,3,No
+1807,34,Male,Married,Master's Degree,Life Sciences,R&D,Team Lead,2,5346,No,Frequently,9,7,1,0,7,11,4,3,17,1,1,4,3,2,3,3,Yes
+1809,37,Male,Single,Master's Degree,Medical,R&D,Manufacturing Director,2,4213,No,Rarely,10,10,3,0,8,10,1,4,15,0,1,4,2,1,3,3,Yes
+1812,39,Male,Divorced,Bachelor's Degree,Life Sciences,Sales,Sales Executive,2,4127,No,Frequently,20,2,1,2,2,7,2,6,18,1,4,3,4,3,3,3,No
+1813,43,Male,Single,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2438,No,None,9,3,2,1,2,7,4,2,13,0,3,1,3,2,3,3,No
+1814,41,Male,Single,Bachelor's Degree,Life Sciences,R&D,Operations Analyst,2,6870,No,Rarely,5,3,2,1,2,11,3,3,12,0,2,2,1,1,4,3,No
+1815,41,Female,Divorced,High School,Marketing,Sales,Sales Executive,3,10447,Yes,Rarely,4,22,14,13,5,23,0,3,13,1,1,3,4,4,3,3,No
+1816,30,Female,Single,Bachelor's Degree,Medical,R&D,Manufacturing Director,3,9667,No,Rarely,10,7,7,0,2,9,9,3,14,0,3,1,2,3,3,3,No
+1818,26,Female,Married,Associate's Degree,Medical,HR,Human Resources,1,2148,Yes,Rarely,20,5,1,1,4,6,0,3,11,0,2,4,3,3,3,3,Yes
+1821,46,Female,Married,Associate's Degree,Medical,R&D,Operations Analyst,2,8926,No,Rarely,21,9,7,3,7,13,4,2,22,1,2,4,4,4,3,4,Yes
+1822,40,Female,Divorced,Bachelor's Degree,Life Sciences,R&D,Operations Analyst,2,6513,No,Rarely,1,5,3,0,3,12,4,3,17,1,4,3,4,3,3,3,No
+1823,34,Male,Married,Associate's Degree,Technical Degree,Sales,Sales Executive,2,6799,No,Rarely,8,10,8,4,8,10,1,5,21,2,4,4,3,3,4,4,No
+1824,58,Male,Divorced,Bachelor's Degree,Medical,Sales,Store Manager,4,16291,No,None,2,16,9,14,14,37,4,0,22,1,2,2,4,2,3,4,No
+1826,35,Male,Married,Master's Degree,Medical,R&D,Team Lead,1,2705,No,Rarely,23,5,4,0,3,6,0,2,16,1,3,2,2,4,1,3,No
+1827,47,Female,Divorced,Bachelor's Degree,Life Sciences,R&D,Manufacturing Director,3,10333,Yes,Rarely,4,22,11,14,10,28,8,4,12,1,2,3,3,3,2,3,No
+1829,40,Female,Divorced,Bachelor's Degree,Life Sciences,R&D,Operations Analyst,2,4448,No,Rarely,12,7,4,7,7,15,2,3,12,1,3,2,2,3,3,3,No
+1830,54,Female,Married,Master's Degree,Medical,R&D,Data Scientist,2,6854,No,Rarely,7,7,1,1,7,14,4,2,15,1,4,4,2,2,3,3,No
+1833,31,Female,Married,Master's Degree,Marketing,Sales,Sales Executive,3,9637,No,Frequently,7,3,2,2,2,9,2,3,14,2,2,1,4,3,3,3,No
+1834,28,Female,Married,Bachelor's Degree,Medical,R&D,Data Scientist,1,3591,No,Rarely,1,3,2,1,2,3,1,3,25,1,1,3,3,3,3,4,No
+1835,38,Female,Married,Master's Degree,Marketing,Sales,Sales Representative,2,5405,Yes,Rarely,2,4,2,0,3,20,2,4,20,2,1,2,1,2,1,4,No
+1836,26,Male,Single,Bachelor's Degree,Medical,Sales,Sales Executive,2,4684,No,Rarely,10,5,3,1,2,5,1,4,13,0,4,3,1,3,3,3,No
+1837,58,Male,Married,Master's Degree,Life Sciences,R&D,Customer Service Specialist,4,15787,Yes,Frequently,15,2,2,2,2,23,2,3,14,0,3,1,2,3,3,3,No
+1839,18,Female,Single,Bachelor's Degree,Medical,R&D,Data Scientist,1,1514,No,None,14,0,0,0,0,0,1,4,16,0,3,2,3,1,3,3,No
+1842,31,Male,Married,Doctoral Degree,Human Resources,HR,Human Resources,1,2956,No,Rarely,18,1,0,0,0,2,0,4,17,0,1,4,3,3,4,3,Yes
+1844,29,Male,Divorced,Bachelor's Degree,Human Resources,HR,Human Resources,1,2335,Yes,Rarely,13,2,2,2,0,4,4,3,15,3,1,1,4,3,2,3,Yes
+1845,45,Female,Married,Master's Degree,Life Sciences,Sales,Sales Executive,2,5154,No,None,2,8,7,5,7,10,4,3,22,2,3,3,2,4,3,4,No
+1847,36,Female,Married,Master's Degree,Other,R&D,Data Scientist,2,6962,Yes,Rarely,2,1,0,0,0,15,4,2,22,1,2,4,4,3,3,4,No
+1849,43,Male,Married,Master's Degree,Life Sciences,Sales,Sales Executive,2,5675,No,Frequently,2,7,7,7,7,7,1,5,20,1,4,1,3,3,3,4,No
+1850,27,Female,Single,Associate's Degree,Life Sciences,R&D,Team Lead,1,2379,Yes,Frequently,5,5,4,0,2,6,0,3,14,0,4,4,3,2,3,3,No
+1852,29,Male,Married,High School,Medical,R&D,Team Lead,1,3812,No,Frequently,20,11,8,3,10,11,1,3,13,0,4,4,2,4,3,3,No
+1853,32,Male,Single,Master's Degree,Marketing,Sales,Sales Executive,2,4648,No,Frequently,10,0,0,0,0,4,8,2,13,0,2,4,3,4,3,3,No
+1854,42,Male,Married,Master's Degree,Technical Degree,R&D,Data Scientist,1,2936,No,None,10,6,3,3,3,10,3,1,22,2,4,4,2,2,3,4,No
+1856,47,Female,Single,Master's Degree,Life Sciences,R&D,Team Lead,1,2105,No,Rarely,9,2,2,2,0,7,4,2,12,0,3,2,3,3,3,3,No
+1857,46,Male,Divorced,Associate's Degree,Life Sciences,R&D,Manufacturing Director,3,8578,No,Rarely,2,9,8,4,7,12,3,4,14,1,4,4,3,2,3,3,No
+1858,28,Male,Divorced,Associate's Degree,Life Sciences,HR,Human Resources,1,2706,No,None,1,3,2,2,2,3,1,2,15,1,4,3,2,3,3,3,No
+1859,29,Male,Divorced,High School,Life Sciences,R&D,Operations Analyst,2,6384,No,Rarely,29,7,0,1,6,11,8,3,17,2,3,4,4,3,1,3,No
+1860,42,Male,Single,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,3968,No,Rarely,8,0,0,0,0,8,4,3,13,0,3,4,4,3,3,3,No
+1862,32,Male,Single,Master's Degree,Marketing,Sales,Sales Executive,2,9907,Yes,Rarely,2,2,2,2,2,7,7,3,12,0,2,3,3,2,2,3,Yes
+1863,46,Female,Divorced,Bachelor's Degree,Technical Degree,Sales,Sales Executive,4,13225,No,Rarely,3,19,17,2,8,25,2,5,12,1,4,4,4,3,4,3,No
+1864,27,Female,Married,High School,Medical,Sales,Sales Representative,2,3540,No,Rarely,23,9,8,5,8,9,1,5,21,1,3,2,4,3,2,4,No
+1865,29,Male,Married,High School,Medical,HR,Human Resources,1,2804,No,Rarely,6,1,0,0,0,1,1,3,11,0,2,4,4,3,2,3,No
+1866,43,Female,Married,Bachelor's Degree,Medical,R&D,Store Manager,5,19392,No,Rarely,6,16,12,6,14,21,7,2,13,0,3,1,4,3,2,3,No
+1867,48,Male,Married,Bachelor's Degree,Life Sciences,R&D,Customer Service Specialist,5,19665,No,Rarely,10,22,10,12,9,29,4,3,12,0,2,4,4,3,2,3,No
+1868,29,Male,Single,Associate's Degree,Life Sciences,R&D,Data Scientist,1,2439,Yes,Frequently,24,1,0,1,0,1,1,3,24,0,4,4,2,2,2,4,Yes
+1869,46,Female,Married,Bachelor's Degree,Life Sciences,Sales,Sales Executive,3,7314,No,Rarely,10,8,7,0,7,14,5,2,21,3,2,3,3,3,3,4,Yes
+1870,27,Female,Married,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,4774,No,Frequently,15,7,6,7,3,8,0,2,19,1,3,4,4,2,2,3,No
+1871,39,Male,Divorced,Master's Degree,Other,R&D,Data Scientist,2,3902,No,Rarely,19,2,2,2,2,7,8,2,14,3,4,4,2,3,3,3,No
+1873,55,Male,Married,Master's Degree,Technical Degree,R&D,Data Scientist,1,2662,No,Rarely,2,5,2,0,4,19,8,2,20,1,4,4,2,4,2,4,No
+1875,28,Female,Married,Bachelor's Degree,Medical,Sales,Sales Representative,1,2856,No,Rarely,3,1,0,0,0,1,1,3,19,1,2,2,4,3,3,3,No
+1876,30,Male,Single,Bachelor's Degree,Medical,Sales,Sales Representative,1,1081,No,Rarely,9,1,0,0,0,1,1,3,13,0,4,2,3,2,3,3,Yes
+1878,22,Male,Single,High School,Life Sciences,R&D,Data Scientist,1,2472,Yes,Rarely,7,1,0,0,0,1,1,2,23,0,2,4,1,3,3,4,Yes
+1880,36,Female,Married,Master's Degree,Technical Degree,Sales,Sales Executive,2,5673,Yes,Rarely,10,10,9,1,7,10,1,4,13,1,4,4,1,3,2,3,No
+1881,31,Male,Divorced,Bachelor's Degree,Life Sciences,R&D,Team Lead,2,4197,No,Rarely,20,10,8,0,2,10,1,2,11,1,3,2,1,3,3,3,No
+1882,34,Male,Married,Bachelor's Degree,Life Sciences,Sales,Sales Executive,3,9713,Yes,Rarely,4,5,3,1,0,9,2,3,13,3,4,3,4,3,3,3,No
+1883,29,Male,Single,Bachelor's Degree,Life Sciences,R&D,Team Lead,1,2062,No,Rarely,7,3,2,1,2,11,3,2,14,0,1,4,2,3,3,3,No
+1885,37,Male,Married,Master's Degree,Medical,R&D,Data Scientist,2,4284,Yes,Rarely,7,5,3,0,4,16,5,2,22,1,1,4,3,3,3,4,No
+1886,35,Female,Married,Associate's Degree,Other,R&D,Manufacturing Director,2,4788,Yes,Rarely,16,3,2,0,2,4,0,2,11,0,2,4,4,3,2,3,No
+1888,45,Female,Married,Associate's Degree,Life Sciences,R&D,Manufacturing Director,2,5906,No,Rarely,25,9,8,3,8,10,0,2,13,2,4,2,4,2,2,3,No
+1890,36,Male,Single,High School,Human Resources,HR,Human Resources,2,3886,No,Frequently,2,10,1,0,8,10,1,2,21,0,4,2,4,2,2,4,No
+1892,40,Male,Divorced,Master's Degree,Life Sciences,R&D,Store Manager,4,16823,No,Rarely,1,19,7,11,16,22,2,3,11,1,3,1,1,3,3,3,No
+1893,26,Female,Married,Associate's Degree,Life Sciences,R&D,Data Scientist,1,2933,Yes,Rarely,1,1,0,1,0,1,1,3,13,1,3,2,3,2,2,3,No
+1898,27,Female,Single,Associate's Degree,Medical,Sales,Sales Executive,2,6500,No,Rarely,2,8,7,0,7,9,0,5,14,0,3,1,2,2,4,3,No
+1900,48,Female,Divorced,Bachelor's Degree,Medical,R&D,Store Manager,4,17174,No,Frequently,22,22,17,4,7,24,3,3,11,1,4,4,2,3,3,3,No
+1903,44,Male,Married,Master's Degree,Life Sciences,R&D,Operations Analyst,2,5033,No,Rarely,1,2,0,2,2,10,2,5,15,1,3,2,4,3,4,3,No
+1905,34,Male,Married,Master's Degree,Technical Degree,R&D,Data Scientist,1,2307,Yes,None,16,5,2,3,0,5,1,2,23,1,1,4,2,3,1,4,Yes
+1907,56,Male,Single,Associate's Degree,Life Sciences,R&D,Team Lead,1,2587,No,Rarely,24,4,2,1,0,5,1,3,16,0,4,1,4,3,3,3,Yes
+1908,36,Male,Married,Associate's Degree,Marketing,Sales,Sales Executive,2,5507,No,Rarely,17,4,2,1,3,12,2,1,16,2,2,3,3,1,2,3,No
+1909,41,Female,Married,Bachelor's Degree,Marketing,Sales,Sales Executive,2,4393,No,Rarely,8,5,4,1,4,14,5,3,21,1,1,3,3,3,3,4,No
+1911,42,Male,Married,Bachelor's Degree,Medical,R&D,Customer Service Specialist,3,13348,No,Rarely,6,13,7,5,7,18,9,3,13,1,3,3,2,4,3,3,No
+1912,31,Female,Divorced,Associate's Degree,Medical,Sales,Sales Executive,2,6583,Yes,Rarely,10,5,2,1,4,8,2,2,11,1,4,3,4,3,3,3,No
+1915,34,Female,Married,High School,Medical,Sales,Sales Executive,2,8103,Yes,Rarely,3,4,2,0,1,9,3,3,12,0,4,4,3,2,2,3,No
+1916,31,Female,Divorced,Bachelor's Degree,Medical,R&D,Team Lead,1,3978,No,Rarely,4,2,2,2,2,4,8,0,12,1,3,1,2,2,4,3,No
+1918,26,Male,Married,Bachelor's Degree,Other,R&D,Team Lead,1,2544,No,Frequently,6,7,7,7,7,8,0,3,18,1,4,3,1,3,4,3,No
+1922,45,Male,Single,Master's Degree,Medical,R&D,Operations Analyst,2,5399,No,Frequently,1,4,2,0,3,12,4,3,12,0,3,2,3,3,3,3,No
+1924,33,Male,Single,Master's Degree,Marketing,Sales,Sales Executive,2,5487,No,Rarely,10,10,4,0,9,10,1,2,14,0,1,2,2,2,3,3,No
+1927,28,Male,Married,Associate's Degree,Life Sciences,Sales,Sales Executive,2,6834,Yes,Frequently,1,7,7,0,7,7,1,2,12,1,4,3,3,3,2,3,No
+1928,29,Male,Single,Bachelor's Degree,Technical Degree,Sales,Sales Representative,1,1091,No,Frequently,24,1,0,0,0,1,1,3,17,0,4,3,4,3,4,3,Yes
+1929,39,Female,Married,Master's Degree,Life Sciences,Sales,Sales Executive,2,5736,No,None,21,3,2,1,2,10,6,1,19,1,3,1,3,3,1,3,No
+1931,27,Male,Married,Master's Degree,Technical Degree,R&D,Data Scientist,1,2226,No,Rarely,2,5,3,1,2,6,1,3,11,1,4,4,3,2,3,3,No
+1932,34,Male,Married,Master's Degree,Other,R&D,Data Scientist,2,5747,Yes,Frequently,22,15,10,6,11,16,1,3,15,0,4,3,2,3,2,3,No
+1933,28,Female,Single,Associate's Degree,Marketing,Sales,Sales Executive,2,9854,Yes,Rarely,13,2,0,2,2,6,3,0,11,0,1,4,4,3,3,3,Yes
+1934,47,Male,Married,Master's Degree,Technical Degree,R&D,Data Scientist,2,5467,No,None,14,8,7,1,7,16,8,4,18,1,4,4,3,4,3,3,No
+1935,56,Female,Married,Doctoral Degree,Marketing,Sales,Sales Executive,2,5380,No,Rarely,11,0,0,0,0,6,4,3,16,1,2,4,3,3,2,3,No
+1936,39,Male,Married,Associate's Degree,Medical,R&D,Manufacturing Director,2,5151,No,Rarely,9,10,0,7,9,10,1,3,25,1,1,1,4,3,3,4,No
+1937,38,Female,Divorced,Bachelor's Degree,Medical,R&D,Data Scientist,2,2133,Yes,Frequently,8,20,11,0,7,20,1,3,16,1,2,4,3,3,2,3,No
+1938,58,Female,Married,Bachelor's Degree,Life Sciences,Sales,Store Manager,4,17875,Yes,Rarely,21,1,0,0,0,29,4,2,13,1,4,4,3,2,3,3,No
+1939,32,Female,Single,Associate's Degree,Life Sciences,R&D,Data Scientist,1,2432,Yes,Frequently,5,4,1,0,3,8,3,2,14,0,3,1,1,3,4,3,Yes
+1940,38,Male,Divorced,Associate's Degree,Life Sciences,R&D,Data Scientist,1,4771,No,Rarely,9,5,2,0,3,10,2,0,19,2,4,2,4,4,3,3,No
+1941,49,Male,Married,High School,Life Sciences,R&D,Customer Service Specialist,5,19161,No,Frequently,2,5,4,4,3,28,3,3,15,0,4,2,4,3,3,3,No
+1943,42,Male,Divorced,Master's Degree,Marketing,Sales,Sales Executive,2,5087,Yes,Rarely,12,0,0,0,0,14,3,4,12,2,1,2,3,3,3,3,No
+1944,27,Female,Married,Bachelor's Degree,Human Resources,HR,Human Resources,1,2863,No,Frequently,22,1,0,0,0,1,1,2,12,0,2,1,1,3,2,3,Yes
+1945,35,Male,Married,Master's Degree,Medical,Sales,Sales Executive,2,5561,No,Rarely,18,5,3,0,4,6,0,2,16,1,1,2,4,1,3,3,No
+1947,28,Male,Single,Bachelor's Degree,Medical,R&D,Data Scientist,1,2144,No,None,16,5,3,1,4,5,1,3,14,0,3,3,3,2,3,3,No
+1948,31,Male,Divorced,Associate's Degree,Medical,R&D,Data Scientist,1,3065,Yes,None,3,4,2,2,3,4,1,3,13,1,1,3,4,4,3,3,No
+1949,36,Male,Married,Master's Degree,Life Sciences,R&D,Team Lead,1,2810,No,None,9,5,4,0,2,5,1,3,22,0,2,1,2,3,4,4,No
+1950,34,Male,Single,Bachelor's Degree,Marketing,Sales,Sales Executive,3,9888,No,Rarely,1,14,8,2,1,14,1,3,21,0,1,1,1,2,3,4,No
+1951,34,Male,Divorced,Master's Degree,Medical,Sales,Sales Executive,3,8628,No,Rarely,13,8,7,1,1,9,1,2,18,1,3,4,3,2,3,3,No
+1952,26,Male,Single,Bachelor's Degree,Medical,R&D,Team Lead,1,2867,No,Rarely,1,7,7,7,6,8,0,6,13,0,1,3,4,2,3,3,No
+1954,29,Male,Married,Bachelor's Degree,Life Sciences,R&D,Operations Analyst,2,5373,No,Rarely,1,5,3,0,2,6,0,5,12,1,3,1,1,2,3,3,No
+1955,32,Female,Divorced,Master's Degree,Medical,R&D,Operations Analyst,2,6667,No,None,15,5,1,1,2,9,5,6,18,1,4,3,2,3,3,3,No
+1956,31,Male,Married,Bachelor's Degree,Life Sciences,R&D,Data Scientist,2,5003,No,Frequently,1,10,8,8,7,10,1,6,21,0,1,4,2,3,1,4,No
+1960,28,Male,Divorced,Bachelor's Degree,Technical Degree,R&D,Team Lead,1,2367,No,Rarely,17,4,1,0,3,6,5,2,12,1,4,3,1,2,2,3,Yes
+1961,38,Male,Single,Bachelor's Degree,Life Sciences,Sales,Sales Representative,1,2858,No,Rarely,1,1,0,0,0,20,4,3,14,0,1,1,1,2,2,3,No
+1962,35,Female,Married,Master's Degree,Life Sciences,Sales,Sales Executive,2,5204,Yes,Rarely,7,10,8,0,9,10,1,2,11,0,4,3,4,3,3,3,No
+1965,27,Male,Single,Bachelor's Degree,Marketing,Sales,Sales Executive,2,4105,No,Rarely,9,7,7,0,7,7,1,5,14,0,1,4,1,3,3,3,No
+1966,32,Male,Single,Master's Degree,Life Sciences,R&D,Manufacturing Director,2,9679,No,Rarely,5,1,0,0,0,8,8,1,24,0,4,4,2,3,2,4,No
+1967,31,Male,Married,Master's Degree,Marketing,Sales,Sales Executive,2,5617,Yes,Frequently,26,10,7,0,8,10,1,4,11,0,1,1,3,3,3,3,Yes
+1968,53,Male,Single,Master's Degree,Life Sciences,Sales,Sales Executive,3,10448,Yes,Rarely,24,2,2,2,2,15,6,2,13,0,1,1,2,2,3,3,Yes
+1969,54,Female,Married,Associate's Degree,Life Sciences,R&D,Data Scientist,2,2897,No,Rarely,9,4,3,2,3,9,3,6,11,2,3,1,3,2,3,3,No
+1970,33,Male,Divorced,Associate's Degree,Life Sciences,R&D,Operations Analyst,2,5968,No,Frequently,7,9,7,2,8,9,1,2,20,3,3,4,3,3,3,4,No
+1971,43,Male,Married,Bachelor's Degree,Life Sciences,R&D,Operations Analyst,3,7510,No,Rarely,11,10,9,0,9,10,1,1,17,1,3,1,2,3,3,3,No
+1972,38,Male,Married,Master's Degree,Other,HR,Human Resources,1,2991,Yes,Frequently,1,6,2,1,2,7,0,2,11,1,2,4,2,3,3,3,No
+1973,55,Male,Married,Master's Degree,Human Resources,HR,Store Manager,5,19636,Yes,Rarely,26,10,9,1,4,35,4,0,18,1,2,3,1,3,4,3,No
+1974,31,Female,Divorced,High School,Medical,R&D,Team Lead,1,1129,Yes,Rarely,2,1,0,0,0,1,1,4,11,3,4,4,3,3,1,3,No
+1975,39,Male,Single,Master's Degree,Marketing,Sales,Sales Executive,4,13341,No,Rarely,15,20,8,11,10,21,0,3,12,0,1,2,1,3,3,3,No
+1976,42,Male,Single,Associate's Degree,Life Sciences,R&D,Data Scientist,2,4332,No,None,23,20,9,3,7,20,1,2,12,0,3,4,4,3,2,3,No
+1979,31,Female,Married,Bachelor's Degree,Medical,R&D,Customer Service Specialist,3,11031,No,None,10,11,7,4,8,13,4,2,20,1,3,3,3,4,3,4,No
+1980,54,Female,Single,Bachelor's Degree,Medical,R&D,Manufacturing Director,2,4440,Yes,Rarely,10,5,2,1,4,9,6,3,19,0,1,3,4,3,3,3,No
+1981,24,Male,Single,Associate's Degree,Life Sciences,R&D,Operations Analyst,2,4617,No,Rarely,1,4,3,1,2,4,1,2,12,0,3,2,2,2,2,3,No
+1982,23,Male,Single,Associate's Degree,Other,R&D,Team Lead,1,2647,No,Rarely,12,5,2,1,4,5,1,6,13,0,4,4,3,4,3,3,No
+1985,40,Female,Married,Bachelor's Degree,Technical Degree,R&D,Team Lead,2,6323,No,Frequently,11,10,9,9,4,10,1,2,11,1,4,4,1,4,3,3,No
+1986,40,Female,Married,Associate's Degree,Marketing,Sales,Sales Executive,2,5677,No,Rarely,2,11,8,5,10,15,3,4,14,1,2,2,3,3,3,3,No
+1987,25,Female,Married,Bachelor's Degree,Human Resources,HR,Human Resources,1,2187,No,Rarely,2,2,0,1,2,6,4,3,14,0,2,3,3,3,3,3,No
+1989,30,Male,Married,Associate's Degree,Medical,R&D,Team Lead,1,3748,No,Rarely,1,12,8,1,7,12,1,6,13,0,2,4,3,2,3,3,No
+1992,25,Male,Divorced,High School,Other,R&D,Team Lead,1,3977,Yes,Rarely,2,2,2,0,2,7,6,2,19,1,3,4,3,2,3,3,No
+1993,47,Male,Single,Bachelor's Degree,Medical,R&D,Operations Analyst,3,8633,No,Rarely,25,17,14,12,11,25,2,3,23,0,3,1,2,3,3,4,No
+1994,33,Male,Divorced,Associate's Degree,Medical,R&D,Team Lead,1,2008,No,None,1,1,1,0,0,1,1,2,12,3,3,2,3,2,2,3,No
+1995,38,Male,Married,Master's Degree,Life Sciences,Sales,Sales Executive,2,4440,No,Rarely,1,15,13,5,8,16,0,3,15,2,2,4,1,3,3,3,No
+1996,31,Male,Married,Associate's Degree,Life Sciences,Sales,Sales Representative,1,3067,No,Rarely,2,2,2,1,2,3,0,1,19,1,3,1,3,3,3,3,No
+1997,38,Male,Married,Master's Degree,Life Sciences,R&D,Manufacturing Director,2,5321,No,Frequently,6,8,3,7,7,10,2,1,11,1,3,1,4,3,2,3,No
+1998,42,Male,Divorced,Master's Degree,Life Sciences,R&D,Data Scientist,2,5410,Yes,Rarely,18,4,3,1,2,9,6,3,17,1,1,4,3,2,3,3,No
+1999,41,Male,Married,Bachelor's Degree,Life Sciences,R&D,Data Scientist,1,2782,No,Rarely,1,5,3,1,0,12,3,3,22,1,4,4,1,3,3,4,No
+2000,47,Female,Married,High School,Medical,R&D,Customer Service Specialist,3,11957,No,None,1,13,8,5,12,14,0,3,18,2,2,3,1,1,3,3,No
+2003,35,Male,Married,Master's Degree,Medical,R&D,Team Lead,1,2660,Yes,Rarely,11,2,2,2,2,5,7,3,11,1,3,4,3,3,3,3,No
+2007,22,Male,Single,Associate's Degree,Life Sciences,R&D,Data Scientist,1,3375,No,Rarely,1,3,2,1,2,4,0,2,12,0,3,4,4,4,3,3,No
+2008,35,Male,Single,Master's Degree,Medical,R&D,Data Scientist,2,5098,No,Rarely,9,10,7,0,8,10,1,5,19,0,3,2,2,3,3,3,No
+2009,33,Female,Married,Associate's Degree,Medical,R&D,Operations Analyst,2,4878,Yes,Rarely,15,9,7,8,1,10,0,6,13,1,4,2,1,3,3,3,No
+2010,32,Female,Single,Master's Degree,Life Sciences,R&D,Team Lead,1,2837,No,Rarely,29,6,2,4,1,6,1,3,13,0,2,3,3,3,2,3,No
+2012,40,Male,Married,Master's Degree,Life Sciences,R&D,Team Lead,1,2406,No,Rarely,1,1,0,0,0,8,8,3,19,2,4,1,3,2,3,3,No
+2013,32,Male,Married,Master's Degree,Medical,Sales,Sales Representative,1,2269,No,Rarely,1,2,2,2,2,3,0,2,14,1,2,2,2,3,2,3,No
+2014,39,Male,Single,High School,Life Sciences,R&D,Data Scientist,2,4108,No,Rarely,24,7,7,1,7,18,7,2,13,0,4,1,1,3,3,3,No
+2015,38,Female,Married,Bachelor's Degree,Medical,R&D,Customer Service Specialist,3,13206,No,Rarely,10,18,16,1,11,20,3,3,12,1,3,2,1,3,1,3,No
+2016,32,Female,Married,Master's Degree,Marketing,Sales,Sales Executive,3,10422,No,Rarely,1,14,10,5,7,14,1,3,19,2,2,3,3,3,3,3,No
+2017,37,Female,Married,Bachelor's Degree,Life Sciences,R&D,Customer Service Specialist,3,13744,Yes,Rarely,10,16,11,6,8,16,1,2,25,1,4,3,1,3,4,4,No
+2018,25,Female,Divorced,Associate's Degree,Other,Sales,Sales Executive,2,4907,Yes,Rarely,8,5,3,0,4,6,0,3,22,1,3,1,2,2,3,4,No
+2019,52,Male,Divorced,Master's Degree,Life Sciences,Sales,Sales Representative,1,3482,No,None,29,9,8,0,0,16,2,3,15,2,4,1,2,2,3,3,No
+2020,44,Male,Single,Bachelor's Degree,Medical,R&D,Data Scientist,1,2436,Yes,Rarely,1,4,3,1,2,6,6,2,12,0,4,2,3,3,3,3,No
+2021,21,Male,Single,High School,Medical,Sales,Sales Representative,1,2380,Yes,Rarely,5,2,2,1,2,2,1,6,11,0,1,3,4,3,3,3,No
+2022,39,Male,Single,Bachelor's Degree,Life Sciences,R&D,Store Manager,5,19431,No,None,9,6,0,1,3,21,2,3,13,0,4,4,3,2,3,3,No
+2023,23,Male,Married,Bachelor's Degree,Marketing,Sales,Sales Representative,1,1790,No,Frequently,9,1,0,1,0,1,1,3,19,1,1,4,1,2,3,3,Yes
+2024,36,Female,Married,Bachelor's Degree,Medical,Sales,Sales Executive,3,7644,No,Rarely,3,9,7,3,4,10,0,2,19,2,4,1,3,3,2,3,No
+2025,36,Female,Divorced,Associate's Degree,Life Sciences,R&D,Manufacturing Director,2,5131,No,Frequently,4,4,2,0,2,18,7,3,13,3,2,4,2,3,3,3,No
+2026,56,Male,Divorced,Master's Degree,Life Sciences,R&D,Operations Analyst,2,6306,No,None,1,13,12,1,9,13,1,2,21,1,3,3,1,2,3,4,No
+2027,29,Male,Married,Master's Degree,Medical,R&D,Data Scientist,1,4787,Yes,Rarely,1,2,2,2,2,4,9,3,14,3,4,1,2,4,3,3,Yes
+2031,42,Male,Married,Bachelor's Degree,Life Sciences,R&D,Store Manager,5,18880,No,Rarely,2,22,6,4,14,24,5,2,11,0,3,1,1,2,3,3,No
+2032,56,Male,Married,Associate's Degree,Technical Degree,R&D,Team Lead,1,2339,No,Rarely,7,10,9,9,8,14,8,4,11,1,4,4,4,1,3,3,Yes
+2034,41,Female,Married,Master's Degree,Life Sciences,R&D,Manufacturing Director,4,13570,No,Rarely,28,20,7,0,10,21,0,3,23,1,2,1,3,3,2,4,No
+2035,34,Female,Married,Bachelor's Degree,Marketing,Sales,Sales Executive,2,6712,No,Rarely,28,8,7,1,7,8,1,2,21,2,1,4,4,3,2,4,No
+2036,36,Male,Divorced,Master's Degree,Marketing,Sales,Sales Executive,2,5406,No,None,15,15,12,11,11,15,1,4,24,1,1,4,1,2,1,4,No
+2037,41,Male,Divorced,Bachelor's Degree,Life Sciences,Sales,Sales Executive,2,8938,No,Rarely,3,5,4,0,4,14,2,5,11,1,2,3,3,3,2,3,No
+2038,32,Male,Single,Bachelor's Degree,Technical Degree,R&D,Data Scientist,1,2439,No,Rarely,2,4,2,1,2,4,1,4,14,0,4,4,4,3,3,3,No
+2040,35,Female,Single,Master's Degree,Life Sciences,HR,Human Resources,3,8837,Yes,Rarely,26,9,0,1,7,9,1,2,16,0,4,3,3,3,3,3,No
+2041,38,Female,Married,Associate's Degree,Life Sciences,Sales,Sales Executive,2,5343,No,Rarely,10,10,7,1,9,10,1,1,11,1,4,1,3,3,3,3,No
+2044,50,Male,Divorced,Master's Degree,Life Sciences,Sales,Sales Executive,2,6728,No,Frequently,1,6,3,0,1,12,7,3,12,2,3,2,4,3,3,3,Yes
+2045,36,Female,Married,Master's Degree,Marketing,Sales,Sales Executive,2,6652,No,Rarely,11,6,3,0,0,8,4,2,13,1,2,2,1,2,2,3,No
+2046,45,Female,Single,Bachelor's Degree,Life Sciences,Sales,Sales Executive,2,4850,No,Rarely,20,5,3,0,1,8,8,3,15,0,3,4,3,3,3,3,No
+2048,40,Male,Single,Master's Degree,Life Sciences,R&D,Data Scientist,1,2809,No,Rarely,2,2,2,2,2,8,2,2,14,0,3,3,4,3,2,3,No
+2049,35,Male,Married,Master's Degree,Life Sciences,R&D,Operations Analyst,2,5689,Yes,Frequently,18,10,2,0,2,10,1,2,14,2,3,3,4,4,3,3,No
+2051,40,Female,Married,Master's Degree,Medical,R&D,Data Scientist,1,2001,No,Rarely,2,5,3,0,2,20,2,2,14,3,3,3,2,3,3,3,No
+2052,35,Female,Married,Master's Degree,Life Sciences,R&D,Data Scientist,1,2977,No,Rarely,1,4,3,1,1,4,1,5,12,1,4,3,4,3,1,3,No
+2053,29,Male,Married,Associate's Degree,Other,R&D,Team Lead,2,4025,Yes,Rarely,13,4,3,0,3,10,4,2,13,1,2,4,1,3,2,3,No
+2054,29,Female,Single,Master's Degree,Medical,R&D,Data Scientist,1,3785,No,Rarely,28,5,4,0,4,5,1,3,14,0,3,4,2,1,2,3,No
+2055,50,Male,Divorced,Bachelor's Degree,Marketing,Sales,Sales Executive,3,10854,Yes,Rarely,28,3,2,2,0,20,4,3,13,1,1,4,2,3,2,3,Yes
+2056,39,Female,Married,High School,Marketing,Sales,Sales Executive,4,12031,No,Rarely,24,20,9,9,6,21,0,2,11,1,2,2,1,2,2,3,No
+2057,31,Male,Single,Bachelor's Degree,Medical,R&D,Manufacturing Director,2,9936,No,None,5,9,4,1,7,10,0,2,19,0,3,2,2,3,3,3,No
+2060,26,Female,Single,Bachelor's Degree,Other,Sales,Sales Representative,1,2966,No,Rarely,5,4,2,0,0,5,0,2,18,0,3,4,4,3,2,3,No
+2061,36,Male,Married,Associate's Degree,Medical,R&D,Team Lead,2,2571,No,Frequently,23,5,2,0,3,17,4,3,17,1,4,3,3,3,4,3,No
+2062,39,Male,Married,High School,Medical,R&D,Operations Analyst,3,9991,No,Rarely,6,7,7,1,7,9,4,5,15,1,3,4,1,3,2,3,No
+2064,27,Male,Married,Bachelor's Degree,Life Sciences,R&D,Manufacturing Director,2,6142,Yes,Rarely,4,6,2,0,3,6,1,0,20,1,2,2,2,3,4,4,No
+2065,49,Male,Married,Bachelor's Degree,Medical,Sales,Sales Executive,2,5390,No,Frequently,2,9,6,0,8,17,2,3,14,0,2,4,4,2,2,3,No
+2068,34,Male,Married,Bachelor's Degree,Medical,R&D,Team Lead,2,4404,No,Rarely,8,4,3,1,2,6,2,3,12,0,3,2,1,4,4,3,No
