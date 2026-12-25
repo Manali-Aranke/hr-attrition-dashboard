@@ -2,9 +2,60 @@
 
 An HR dashboard that shows who leaves a company, measured as a rate instead of a count.
 
-It started in 2023 as an Excel dashboard for my MSc coursework. This is the rebuild: the data, the Excel workbook, a script that reproduces every number, and the tests.
+It started in 2023 as an Excel dashboard for my MSc coursework. This is the rebuild: the pages of the Power BI report and its DAX, the data, an Excel workbook, a script that reproduces every number, and the tests.
 
-![The dashboard](docs/dashboard.png)
+**Tools:** Power BI, DAX, Power Query, Excel, Python. **Portfolio:** [manaliaranke.vercel.app](https://manaliaranke.vercel.app)
+
+## The 2026 rebuild, in Power BI
+
+![Overview page of the Power BI report](powerbi/overview.png)
+
+The report has two pages:
+
+- **Overview** shows the count and the rate side by side for each job role, then the rate by department, age band, years at the company, monthly income and overtime.
+- **Details** has tables for job role, job level with overtime, business travel, marital status and education field. The first two mark any group under 50 people.
+
+![Details page of the Power BI report](powerbi/details.png)
+
+How it is built:
+
+1. The 1,470 rows of `data/hr-sample.csv` load into one table called Staff, with the 15 columns the report uses.
+2. Power Query adds three bands: age, years at the company and monthly income. Each band has a hidden sort column so the groups stay in order.
+3. DAX measures do the counting. The main ones are below.
+4. Bars use the `Bar colour` measure. A group is orange when its rate is above the overall rate, and blue when it is not.
+5. The line under each chart title on the Overview page is a measure too, so it changes with the filters.
+6. The filters for gender, department and education field are shared by both pages. One button clears them.
+7. The figures on both pages were checked against the CSV files in `data/` and `outputs/`.
+
+```dax
+Employees = COUNTROWS ( Staff )
+
+Leavers = CALCULATE ( [Employees], Staff[Attrition] = "Yes" )
+
+Attrition rate = DIVIDE ( [Leavers], [Employees] )
+
+Overall attrition rate = CALCULATE ( [Attrition rate], ALLSELECTED ( Staff ) )
+
+Share of leavers = DIVIDE ( [Leavers], CALCULATE ( [Leavers], ALLSELECTED ( Staff ) ) )
+
+Bar colour = IF ( [Attrition rate] > [Overall attrition rate], "#F76707", "#3B5BDB" )
+
+Group size note = IF ( [Employees] < 50, "Small group: under 50 people", "50 people or more" )
+```
+
+## The 2023 original, in Excel
+
+![My 2023 dashboard in Excel](original-2023/excel-dashboard.png)
+
+How I built it:
+
+1. Put the 1,470 staff records on one sheet as an Excel table.
+2. Built eight pivot tables on that table: headline numbers, job satisfaction, gender, education, job role, department, age band and marital status.
+3. Laid out a dashboard sheet with five cards: employees, attrition, active employees, attrition rate and average age. The figures come from the pivot tables through GETPIVOTDATA formulas.
+4. Added the charts: doughnuts for gender, bars for education, a funnel for job role, a pie for department, columns for age group and a treemap for marital status.
+5. Connected three slicers (gender, department, education field) to all eight pivot tables, so one click filters the whole dashboard.
+
+The picture is from my 2023 report. That workbook is not in this repository. The one in `dashboard/` was made in 2026.
 
 ## The question
 
@@ -53,6 +104,8 @@ Two examples of how far a count can mislead:
 
 | Path | What it is |
 |---|---|
+| `powerbi/overview.png`, `powerbi/details.png` | Pictures of the two pages |
+| `original-2023/excel-dashboard.png` | Picture of the 2023 Excel dashboard |
 | `data/hr-sample.csv` | 1,470 staff records, 29 columns. Made-up people. |
 | `data/README.md` | Column list, source and licence |
 | `analysis/attrition.py` | Builds every table, the summary and the HTML dashboard. Runs 9 tests. |
