@@ -2,7 +2,7 @@
 
 An HR dashboard that shows who leaves a company, measured as a rate instead of a count.
 
-It started in 2023 as an Excel dashboard for my MSc coursework. This is the rebuild: the pages of the Power BI report and its DAX, the data, an Excel workbook, a script that reproduces every number, and the tests.
+It started in 2023 as an Excel dashboard for my MSc coursework. This is the rebuild: a Power BI report, the data, an Excel workbook, a script that reproduces every number, and the tests.
 
 **Tools:** Power BI, DAX, Power Query, Excel, Python. **Portfolio:** [manaliaranke.vercel.app](https://manaliaranke.vercel.app)
 
@@ -10,7 +10,9 @@ It started in 2023 as an Excel dashboard for my MSc coursework. This is the rebu
 
 ![Overview page of the Power BI report](powerbi/overview.png)
 
-The report has two pages:
+The report is `powerbi/hr-attrition-dashboard.pbix`. It opens in Power BI Desktop, which is free. The data is stored inside the file, so there is nothing to connect.
+
+It has two pages:
 
 - **Overview** shows the count and the rate side by side for each job role, then the rate by department, age band, years at the company, monthly income and overtime.
 - **Details** has tables for job role, job level with overtime, business travel, marital status and education field. The first two mark any group under 50 people.
@@ -104,6 +106,7 @@ Two examples of how far a count can mislead:
 
 | Path | What it is |
 |---|---|
+| `powerbi/hr-attrition-dashboard.pbix` | The Power BI report, two pages |
 | `powerbi/overview.png`, `powerbi/details.png` | Pictures of the two pages |
 | `original-2023/excel-dashboard.png` | Picture of the 2023 Excel dashboard |
 | `data/hr-sample.csv` | 1,470 staff records, 29 columns. Made-up people. |
